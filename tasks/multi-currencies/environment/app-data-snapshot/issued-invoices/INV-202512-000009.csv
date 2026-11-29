@@ -1,0 +1,33 @@
+invoice,INV-202512-000009
+bill_to,Northwind Robotics
+currency,EUR
+period,2025-12
+issued,2026-01-02
+due,2026-02-01
+trials,1616
+subtotal,6294.30
+discount_percent,0.00
+discount,0.00
+credit_applied,0.00
+total,6294.30
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,doc-understanding,"Document understanding, 491 trials",6,491,2356.80
+2,trials,vision-quick,"Vision quick check, 1125 trials",7,1125,3937.50
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+78,doc-understanding,97,4.80,465.60
+84,doc-understanding,60,4.80,288.00
+96,vision-quick,218,3.50,763.00
+107,doc-understanding,78,4.80,374.40
+110,vision-quick,192,3.50,672.00
+114,vision-quick,160,3.50,560.00
+115,doc-understanding,98,4.80,470.40
+116,vision-quick,160,3.50,560.00
+123,vision-quick,172,3.50,602.00
+128,doc-understanding,138,4.80,662.40
+140,vision-quick,133,3.50,465.50
+144,doc-understanding,20,4.80,96.00
+152,vision-quick,90,3.50,315.00

@@ -1,0 +1,11 @@
+{
+  "url": "https://ci.halcyon-ai.example/webhooks/plentiful",
+  "headers": {
+    "Content-Type": "application/json",
+    "User-Agent": "Plentiful-Webhooks/1.0",
+    "X-Plentiful-Delivery": "170",
+    "X-Plentiful-Event": "evaluation.started",
+    "X-Plentiful-Signature": "sha256=1eefa8df66fffe191892905edfeda429c2ad6aa146bb1fed7548fcfb64dc97fb"
+  },
+  "body": "{\"account_id\":3,\"delivery_id\":170,\"event\":{\"created_at\":\"2025-12-15T11:50:00Z\",\"id\":5171,\"name\":\"evaluation.started\",\"payload\":{\"evaluation_id\":109}}}"
+}

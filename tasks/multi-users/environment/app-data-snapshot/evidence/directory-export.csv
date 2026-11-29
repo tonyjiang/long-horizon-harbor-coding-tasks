@@ -1,0 +1,39 @@
+user_id,email,display_name,org_id,org_name,capacity,joined,left
+usr_71d4a61ac5,arjun@brightloop.example,Arjun Rao,org_brightloop,Brightloop Ltd,employee,2025-01-25,2026-01-30
+usr_07adc5dd60,nell@brightloop.example,Nell Castellan,org_brightloop,Brightloop Ltd,employee,2025-08-14,
+usr_e22f877e0d,dana.whitfield@halcyon-ai.example,Dana Whitfield,org_halcyon,Halcyon AI Ltd,employee,2023-11-09,
+usr_dd5f1d5d90,m.bell@halcyon-ai.example,Maya Bell,org_halcyon,Halcyon AI Ltd,employee,2024-01-15,
+usr_e44acbabc4,jun.park@halcyon-ai.example,Jun Park,org_halcyon,Halcyon AI Ltd,employee,2024-11-13,
+usr_2938850626,seun.adeyemi@halcyon-ai.example,Oluwaseun Adeyemi,org_halcyon,Halcyon AI Ltd,employee,2024-12-22,
+usr_3e35c99eb7,Marcus.Bell@Halcyon-AI.example,Marcus Bell,org_halcyon,Halcyon AI Ltd,employee,2025-03-04,
+usr_c6d9a0d8ad,rosa.lindqvist@halcyon-ai.example,Rosa Lindqvist,org_halcyon,Halcyon AI Ltd,employee,2025-08-25,2026-01-09
+usr_dbce969976,ci@halcyon-ai.example,CI service identity,org_halcyon,Halcyon AI Ltd,service,2025-10-27,
+usr_2a862340cc,bram.visser@kestreldynamics.example,Bram Visser,org_kestrel,Kestrel Dynamics B.V.,employee,2024-02-04,
+usr_f324426fbd,tariq.aziz@kestreldynamics.example,Tariq Aziz,org_kestrel,Kestrel Dynamics B.V.,employee,2025-06-02,
+usr_cda1f58988,odile.ferrand@kestreldynamics.example,Odile Ferrand,org_kestrel,Kestrel Dynamics B.V.,employee,2025-08-30,
+usr_78edfffd9d,priya.raman@meridianlabs.example,Priya Raman,org_meridian,"Meridian Labs, Inc.",employee,2023-12-31,2026-01-18
+usr_67525680fc,wei.chen@meridianlabs.example,Wei Chen,org_meridian,"Meridian Labs, Inc.",employee,2024-01-31,
+usr_022a649074,tomas.field@meridianlabs.example,Tomás Field,org_meridian,"Meridian Labs, Inc.",employee,2024-04-15,
+usr_d1451f20cf,ingrid.solberg@meridianlabs.example,Ingrid Solberg,org_meridian,"Meridian Labs, Inc.",employee,2024-08-13,
+usr_4c3e1e9951,dario.costa@meridianlabs.example,Dario Costa,org_meridian,"Meridian Labs, Inc.",contractor,2025-01-02,2026-02-28
+usr_2311035219,helen.okafor@meridianlabs.example,Helen Okafor,org_meridian,"Meridian Labs, Inc.",employee,2025-05-19,
+usr_4cbac0f82c,Noor.Haddad@meridianlabs.example,Noor Haddad,org_meridian,"Meridian Labs, Inc.",employee,2025-09-21,
+usr_ff207ec492,svc-eval-ci@meridianlabs.example,CI service identity,org_meridian,"Meridian Labs, Inc.",service,2025-10-27,
+usr_2c23f14dd0,bao.nguyen@meridianlabs.example,Bao Nguyen,org_meridian,"Meridian Labs, Inc.",employee,2025-11-12,
+usr_546ea08a37,sana.iqbal@meridianlabs.example,Sana Iqbal,org_meridian,"Meridian Labs, Inc.",employee,2025-12-01,
+usr_5f7543dec9,anders.holm@northwind-robotics.example,Anders Holm,org_northwind,Northwind Robotics AS,employee,2024-07-13,
+usr_bf7cd94a2d,lena.vogt@northwind-robotics.example,Lena Vogt,org_northwind,Northwind Robotics AS,employee,2024-09-27,
+usr_101f0c99d0,kofi.mensah+work@northwind-robotics.example,Kofi Mensah,org_northwind,Northwind Robotics AS,employee,2024-10-12,
+usr_a28efb10dd,signe.dahl@northwind-robotics.example,Signe Dahl,org_northwind,Northwind Robotics AS,employee,2024-12-28,
+usr_289c5799aa,henrik.aas@northwind-robotics.example,Henrik Aas,org_nw_maritime,Northwind Maritime AS,employee,2024-05-25,
+usr_fa45dd0983,mette.lund@northwind-robotics.example,Mette Lund,org_nw_maritime,Northwind Maritime AS,employee,2025-08-13,
+usr_a8332ad5c8,kiri@pocketinference.example,Kiri Tane,org_pocket,Pocket Inference LLC,employee,2024-07-29,
+usr_b49c69acff,sam@pocketinference.example,Sam Ortiz,org_pocket,Pocket Inference LLC,employee,2025-12-02,2026-02-10
+usr_f33489460b,imogen@quillfeather.example,Imogen Hart,org_quillfeather,Quillfeather GmbH,employee,2023-12-06,
+usr_6b162eaca3,leo@quillfeather.example,Leo Brandt,org_quillfeather,Quillfeather GmbH,employee,2024-04-27,
+usr_880c37b6d5,farid@tessellate.example,Farid Nasser,org_tessellate,Tessellate Systems Pte. Ltd.,employee,2023-12-10,
+usr_a956767c4c,yuki@tessellate.example,Yuki Sato,org_tessellate,Tessellate Systems Pte. Ltd.,employee,2024-07-29,
+usr_fab1e74e32,ravi@tessellate.example,Ravi Menon,org_tessellate,Tessellate Systems Pte. Ltd.,employee,2024-10-03,
+usr_91d0b862c8,chloe@tessellate.example,Chloe Tan,org_tessellate,Tessellate Systems Pte. Ltd.,employee,2024-12-20,2025-12-31
+usr_b60b0ba7c3,buildbot@tessellate.example,CI service identity,org_tessellate,Tessellate Systems Pte. Ltd.,service,2025-10-29,
+usr_34fed449f0,chloe@tessellate.example,Chloe Tan,org_tessellate,Tessellate Systems Pte. Ltd.,employee,2026-02-01,

@@ -1,0 +1,27 @@
+invoice,INV-202601-000021
+bill_to,Brightloop
+currency,GBP
+period,2026-01
+issued,2026-02-02
+due,2026-03-04
+trials,111
+subtotal,1085.30
+discount_percent,0.00
+discount,0.00
+credit_applied,0.00
+total,1085.30
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,reasoning-xl,"Reasoning XL, 13 trials",2,13,169.00
+2,trials,swe-long-horizon,"Long-horizon SWE, 98 trials",5,98,916.30
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+164,swe-long-horizon,23,8.75,201.25
+186,reasoning-xl,4,13.00,52.00
+196,swe-long-horizon,19,8.75,166.25
+210,swe-long-horizon,14,9.80,137.20
+218,swe-long-horizon,23,9.80,225.40
+223,swe-long-horizon,19,9.80,186.20
+246,reasoning-xl,9,13.00,117.00

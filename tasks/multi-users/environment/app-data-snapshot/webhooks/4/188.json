@@ -1,0 +1,11 @@
+{
+  "url": "https://perception-hooks.northwind-robotics.example/plentiful",
+  "headers": {
+    "Content-Type": "application/json",
+    "User-Agent": "Plentiful-Webhooks/1.0",
+    "X-Plentiful-Delivery": "188",
+    "X-Plentiful-Event": "evaluation.started",
+    "X-Plentiful-Signature": "sha256=47aa3cd02473bd0d1efe64cb253258269676cfea7f6b291a1a580eab169fad97"
+  },
+  "body": "{\"account_id\":4,\"delivery_id\":188,\"event\":{\"created_at\":\"2025-12-17T13:20:00Z\",\"id\":5497,\"name\":\"evaluation.started\",\"payload\":{\"evaluation_id\":116}}}"
+}

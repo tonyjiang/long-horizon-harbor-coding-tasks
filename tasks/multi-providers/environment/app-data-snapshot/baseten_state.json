@@ -1,0 +1,1902 @@
+{
+ "capacity": {},
+ "deployments": {
+  "dep_01138f4081": {
+   "created_at": "2026-02-01T21:32:52Z",
+   "deleted_at": "2026-02-02T01:08:02Z",
+   "deployment_id": "dep_01138f4081",
+   "metadata": {
+    "job": "1684"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_e981afc1d3",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_4af2dd68f0",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_047817a5a6": {
+   "created_at": "2026-01-15T08:11:34Z",
+   "deleted_at": "2026-01-15T09:27:07Z",
+   "deployment_id": "dep_047817a5a6",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_c7c60258dc",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_05bd5c2c12": {
+   "created_at": "2026-01-18T12:10:31Z",
+   "deleted_at": "2026-01-18T14:16:57Z",
+   "deployment_id": "dep_05bd5c2c12",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_dc597e3ecb",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_97b14ce0e8",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_06aadd16fe": {
+   "created_at": "2026-01-27T20:51:11Z",
+   "deleted_at": "2026-01-27T22:58:01Z",
+   "deployment_id": "dep_06aadd16fe",
+   "metadata": {
+    "job": "1599"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_c8e49a9a75",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_3b3c958180",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_0db136da72": {
+   "created_at": "2026-01-10T16:03:10Z",
+   "deleted_at": "2026-01-10T17:37:33Z",
+   "deployment_id": "dep_0db136da72",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_58998eed1f",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_16e053804d": {
+   "created_at": "2026-01-10T16:00:31Z",
+   "deleted_at": "2026-01-10T17:28:14Z",
+   "deployment_id": "dep_16e053804d",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_f195b0663a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_1beaf081db": {
+   "created_at": "2026-02-16T11:02:41Z",
+   "deleted_at": "2026-02-16T13:37:11Z",
+   "deployment_id": "dep_1beaf081db",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1958"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_6881e06423",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_aea519be0a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_1d7559fd24": {
+   "created_at": "2026-01-08T15:00:46Z",
+   "deleted_at": "2026-01-08T18:08:04Z",
+   "deployment_id": "dep_1d7559fd24",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_5a029b8832",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_ccdc7a14ab",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_1f335120ef": {
+   "created_at": "2026-02-09T11:33:10Z",
+   "deleted_at": "2026-02-09T13:17:40Z",
+   "deployment_id": "dep_1f335120ef",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1822"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_03e501762f",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_23e607afe0": {
+   "created_at": "2026-02-10T09:13:43Z",
+   "deleted_at": "2026-02-10T10:47:14Z",
+   "deployment_id": "dep_23e607afe0",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1835"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_a9e736d52a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_2717d8c184": {
+   "created_at": "2026-02-10T09:10:18Z",
+   "deleted_at": "2026-02-10T10:46:38Z",
+   "deployment_id": "dep_2717d8c184",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1837"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_6508d5dbc6",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_27bcdfd5d6": {
+   "created_at": "2026-02-25T19:43:55Z",
+   "deleted_at": "2026-02-25T21:09:56Z",
+   "deployment_id": "dep_27bcdfd5d6",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "2122"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_2373dce181",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_2bab090499": {
+   "created_at": "2026-02-09T17:51:15Z",
+   "deleted_at": "2026-02-09T19:26:26Z",
+   "deployment_id": "dep_2bab090499",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1834"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_36734ca196",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_37da491a2d": {
+   "created_at": "2026-02-11T15:02:51Z",
+   "deleted_at": "2026-02-11T18:17:50Z",
+   "deployment_id": "dep_37da491a2d",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1879"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_0a2ccd1dd3",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_486f77cafe",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_38167cfd00": {
+   "created_at": "2026-01-06T18:53:46Z",
+   "deleted_at": "2026-01-06T22:09:45Z",
+   "deployment_id": "dep_38167cfd00",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_1ae9af1c86",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_565749d9c3",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_3c05ff42f3": {
+   "created_at": "2026-01-29T18:51:10Z",
+   "deleted_at": "2026-01-29T21:57:55Z",
+   "deployment_id": "dep_3c05ff42f3",
+   "metadata": {
+    "job": "1634"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_48b018f766",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_369503b3cc",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_4216df98af": {
+   "created_at": "2026-02-16T18:51:11Z",
+   "deleted_at": "2026-02-16T21:26:21Z",
+   "deployment_id": "dep_4216df98af",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1966"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_d5672d77a1",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_88ed703488",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_444df5d762": {
+   "created_at": "2026-01-21T14:53:33Z",
+   "deleted_at": "2026-01-21T18:28:48Z",
+   "deployment_id": "dep_444df5d762",
+   "metadata": {
+    "job": "1495"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_fb42af1d2a",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_726f54377e",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_491df9e2cf": {
+   "created_at": "2026-01-13T13:10:22Z",
+   "deleted_at": "2026-01-13T14:46:09Z",
+   "deployment_id": "dep_491df9e2cf",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_d710545c25",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_4cc023831d": {
+   "created_at": "2026-02-10T19:11:15Z",
+   "deleted_at": "2026-02-10T21:29:38Z",
+   "deployment_id": "dep_4cc023831d",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1862"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_2486bb0591",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_cdbc15d7a3",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_4d23463665": {
+   "created_at": "2026-01-26T17:31:58Z",
+   "deleted_at": "2026-01-26T20:59:04Z",
+   "deployment_id": "dep_4d23463665",
+   "metadata": {
+    "job": "1572"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_bc4c684892",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_eb2cf97bfd",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_4e551a48be": {
+   "created_at": "2026-02-06T12:52:27Z",
+   "deleted_at": "2026-02-06T16:28:36Z",
+   "deployment_id": "dep_4e551a48be",
+   "metadata": {
+    "job": "1793"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_f95071ded5",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_6288187e32",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_4ed4f72c19": {
+   "created_at": "2026-01-20T19:22:53Z",
+   "deleted_at": "2026-01-20T21:29:27Z",
+   "deployment_id": "dep_4ed4f72c19",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_9781966297",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_c7d84566ad",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_524762ebc5": {
+   "created_at": "2026-01-14T14:23:17Z",
+   "deleted_at": "2026-01-14T15:39:43Z",
+   "deployment_id": "dep_524762ebc5",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_bed1991e9a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_53436aaf63": {
+   "created_at": "2026-02-12T17:03:31Z",
+   "deleted_at": "2026-02-12T18:56:15Z",
+   "deployment_id": "dep_53436aaf63",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1906"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_2aaa657178",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_53eae163c1": {
+   "created_at": "2026-01-28T16:52:55Z",
+   "deleted_at": "2026-01-28T18:18:58Z",
+   "deployment_id": "dep_53eae163c1",
+   "metadata": {
+    "job": "1611"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_4b2e55e141",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_1988dd13e0",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_540203bc97": {
+   "created_at": "2026-02-24T18:41:34Z",
+   "deleted_at": "2026-02-24T21:56:12Z",
+   "deployment_id": "dep_540203bc97",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2096"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_d38dfe9662",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_bb3b90ee3d",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_5516d15c4f": {
+   "created_at": "2026-01-30T13:40:13Z",
+   "deleted_at": "2026-01-30T17:16:28Z",
+   "deployment_id": "dep_5516d15c4f",
+   "metadata": {
+    "job": "1651"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_01a40f4725",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_52d9c1f837",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_58ca37404f": {
+   "created_at": "2026-02-09T11:30:10Z",
+   "deleted_at": "2026-02-09T13:18:13Z",
+   "deployment_id": "dep_58ca37404f",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1824"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_01c1de2a38",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_5af1495b5f": {
+   "created_at": "2026-02-26T21:30:30Z",
+   "deleted_at": "2026-02-27T00:27:49Z",
+   "deployment_id": "dep_5af1495b5f",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2144"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_949bc193ee",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_d1bc56e34c",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_5b31591236": {
+   "created_at": "2026-01-05T22:40:49Z",
+   "deleted_at": "2026-01-06T02:26:33Z",
+   "deployment_id": "dep_5b31591236",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_518b4e9060",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_5d145185ca": {
+   "created_at": "2026-01-23T16:10:01Z",
+   "deleted_at": "2026-01-23T17:39:16Z",
+   "deployment_id": "dep_5d145185ca",
+   "metadata": {
+    "job": "1542"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_7ccf2098e6",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_5e2ab0b8d9": {
+   "created_at": "2026-01-10T16:03:34Z",
+   "deleted_at": "2026-01-10T17:16:27Z",
+   "deployment_id": "dep_5e2ab0b8d9",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_27d466c9f7",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_5f2cc159a2": {
+   "created_at": "2026-01-26T21:22:51Z",
+   "deleted_at": "2026-01-27T00:38:50Z",
+   "deployment_id": "dep_5f2cc159a2",
+   "metadata": {
+    "job": "1583"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_28d8863758",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_d19991a974",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_5f96f0c87d": {
+   "created_at": "2026-02-04T12:42:56Z",
+   "deleted_at": "2026-02-04T14:28:31Z",
+   "deployment_id": "dep_5f96f0c87d",
+   "metadata": {
+    "job": "1759"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_8364e84b28",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_63567cc27f": {
+   "created_at": "2026-01-30T13:40:28Z",
+   "deleted_at": "2026-01-30T17:07:30Z",
+   "deployment_id": "dep_63567cc27f",
+   "metadata": {
+    "job": "1650"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_4b4ece6127",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_8426518b0b",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_6357e49387": {
+   "created_at": "2026-02-10T17:12:02Z",
+   "deleted_at": "2026-02-10T19:07:16Z",
+   "deployment_id": "dep_6357e49387",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1859"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_b4c4597667",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_d1506f547b",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_64736f8932": {
+   "created_at": "2026-01-12T10:12:45Z",
+   "deleted_at": "2026-01-12T12:38:05Z",
+   "deployment_id": "dep_64736f8932",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_e0acfa609b",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_085c0e63f0",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_69c37c93a5": {
+   "created_at": "2026-02-13T19:51:03Z",
+   "deleted_at": "2026-02-13T21:56:01Z",
+   "deployment_id": "dep_69c37c93a5",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1937"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_2afe3bf3ef",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_2aa2130000",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_6a02023119": {
+   "created_at": "2026-02-05T18:32:43Z",
+   "deleted_at": "2026-02-05T20:08:01Z",
+   "deployment_id": "dep_6a02023119",
+   "metadata": {
+    "job": "1776"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_0bf26331b6",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_6dc44c6e7d": {
+   "created_at": "2026-01-30T13:43:35Z",
+   "deleted_at": "2026-01-30T17:16:04Z",
+   "deployment_id": "dep_6dc44c6e7d",
+   "metadata": {
+    "job": "1647"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_bdd9cf9d64",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_c63be168c6",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_6e28915449": {
+   "created_at": "2026-02-10T17:12:01Z",
+   "deleted_at": "2026-02-10T19:08:45Z",
+   "deployment_id": "dep_6e28915449",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1860"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_a27cd3221c",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_0aeaec92e8",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_6e2e74df23": {
+   "created_at": "2026-01-29T12:50:44Z",
+   "deleted_at": "2026-01-29T14:18:47Z",
+   "deployment_id": "dep_6e2e74df23",
+   "metadata": {
+    "plentiful:account": "5",
+    "plentiful:job": "1630"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_85e6cf41ef",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_71b4ffb5a0": {
+   "created_at": "2026-01-07T12:23:18Z",
+   "deleted_at": "2026-01-07T13:46:26Z",
+   "deployment_id": "dep_71b4ffb5a0",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_9f343f3677",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_71d02e87b2": {
+   "created_at": "2026-01-18T12:13:51Z",
+   "deleted_at": "2026-01-18T14:18:03Z",
+   "deployment_id": "dep_71d02e87b2",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_2f3e977b8b",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_841bc2b4dc",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_761120893d": {
+   "created_at": "2026-01-10T16:00:25Z",
+   "deleted_at": "2026-01-10T17:38:24Z",
+   "deployment_id": "dep_761120893d",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_084f999331",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_776dcfc5ae": {
+   "created_at": "2026-02-26T15:43:10Z",
+   "deleted_at": "2026-02-26T18:48:21Z",
+   "deployment_id": "dep_776dcfc5ae",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2135"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_7604593cf6",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_f8eb9ce166",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_79c77111f4": {
+   "created_at": "2026-01-20T19:20:18Z",
+   "deleted_at": "2026-01-20T21:39:17Z",
+   "deployment_id": "dep_79c77111f4",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_39c6cf28dc",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_df45cb7c9e",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_79ec871e6a": {
+   "created_at": "2026-01-07T12:22:52Z",
+   "deleted_at": "2026-01-07T13:58:14Z",
+   "deployment_id": "dep_79ec871e6a",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_728c047a85",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_7b4d1aaf4a": {
+   "created_at": "2026-02-01T18:33:51Z",
+   "deleted_at": "2026-02-01T21:28:06Z",
+   "deployment_id": "dep_7b4d1aaf4a",
+   "metadata": {
+    "job": "1681"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_fe6e24cdbf",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_5484f8af9c",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_7fc8ccf26e": {
+   "created_at": "2026-02-10T19:20:03Z",
+   "deleted_at": "2026-02-10T21:27:15Z",
+   "deployment_id": "dep_7fc8ccf26e",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1863"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_49d9e9f917",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_5f4cdb44ae",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_83136bce63": {
+   "created_at": "2026-02-05T18:33:10Z",
+   "deleted_at": "2026-02-05T20:06:42Z",
+   "deployment_id": "dep_83136bce63",
+   "metadata": {
+    "job": "1782"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_24041e7e0c",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_86ded2bc20": {
+   "created_at": "2026-01-16T13:10:24Z",
+   "deleted_at": "2026-01-16T16:16:12Z",
+   "deployment_id": "dep_86ded2bc20",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_56b05c57c8",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_89b29a3ba0": {
+   "created_at": "2026-02-26T15:40:22Z",
+   "deleted_at": "2026-02-26T18:26:52Z",
+   "deployment_id": "dep_89b29a3ba0",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2134"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_6b3891c6f8",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_c44fe7dac2",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_8a36f698d4": {
+   "created_at": "2026-01-23T09:51:18Z",
+   "deleted_at": "2026-01-23T11:17:17Z",
+   "deployment_id": "dep_8a36f698d4",
+   "metadata": {
+    "job": "1535"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_72dda284cb",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_8ca0f30a71": {
+   "created_at": "2026-02-17T19:01:11Z",
+   "deleted_at": "2026-02-17T22:39:25Z",
+   "deployment_id": "dep_8ca0f30a71",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1978"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_cee6fb3680",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_54deb6adcd",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_8dcfd08489": {
+   "created_at": "2026-01-26T14:10:20Z",
+   "deleted_at": "2026-01-26T17:49:28Z",
+   "deployment_id": "dep_8dcfd08489",
+   "metadata": {
+    "job": "1570"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_fe3a7715a4",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_b56e6d7de6",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_93bfbe5739": {
+   "created_at": "2026-01-08T12:41:19Z",
+   "deleted_at": "2026-01-08T13:38:48Z",
+   "deployment_id": "dep_93bfbe5739",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_9739cc6360",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_9460e4d1dd": {
+   "created_at": "2026-02-02T19:22:54Z",
+   "deleted_at": "2026-02-02T20:37:44Z",
+   "deployment_id": "dep_9460e4d1dd",
+   "metadata": {
+    "job": "1701"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_c4108feed2",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_61f2d2836b",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_948547b4f2": {
+   "created_at": "2026-01-10T16:01:29Z",
+   "deleted_at": "2026-01-10T17:37:59Z",
+   "deployment_id": "dep_948547b4f2",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_5c3982103a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_9a7c415cbc": {
+   "created_at": "2026-02-05T18:30:23Z",
+   "deleted_at": "2026-02-05T19:59:19Z",
+   "deployment_id": "dep_9a7c415cbc",
+   "metadata": {
+    "job": "1781"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_f8c3fd2298",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_9c0aeaac58": {
+   "created_at": "2026-02-11T15:01:15Z",
+   "deleted_at": "2026-02-11T18:38:37Z",
+   "deployment_id": "dep_9c0aeaac58",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1880"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_304df32f2b",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_6881c1e283",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_9c626e9b3f": {
+   "created_at": "2026-01-07T14:01:33Z",
+   "deleted_at": "2026-01-07T15:26:13Z",
+   "deployment_id": "dep_9c626e9b3f",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_f3223a50c8",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_9c81c62dad": {
+   "created_at": "2026-02-25T19:13:54Z",
+   "deleted_at": "2026-02-25T22:48:42Z",
+   "deployment_id": "dep_9c81c62dad",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2113"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_b80f640990",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_21d35bf460",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_a1df99ffdc": {
+   "created_at": "2026-02-22T16:20:26Z",
+   "deleted_at": "2026-02-22T18:39:17Z",
+   "deployment_id": "dep_a1df99ffdc",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2052"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_66dc150977",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_848f82afd3",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_a60fce3e90": {
+   "created_at": "2026-02-04T12:43:06Z",
+   "deleted_at": "2026-02-04T14:28:01Z",
+   "deployment_id": "dep_a60fce3e90",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1756"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_50f6d78503",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_a84c6201ad": {
+   "created_at": "2026-02-24T16:11:20Z",
+   "deleted_at": "2026-02-24T19:17:45Z",
+   "deployment_id": "dep_a84c6201ad",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2091"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_c5ca299fd1",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_788357892f",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_a8e9f49b94": {
+   "created_at": "2026-01-12T15:31:39Z",
+   "deleted_at": "2026-01-12T16:09:50Z",
+   "deployment_id": "dep_a8e9f49b94",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1337"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_b32205072a",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_921eb015ad",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_a9141476e1": {
+   "created_at": "2026-02-12T17:02:12Z",
+   "deleted_at": "2026-02-12T18:47:48Z",
+   "deployment_id": "dep_a9141476e1",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1909"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_b3a6e90a7c",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_ac9f662d15": {
+   "created_at": "2026-02-22T14:11:36Z",
+   "deleted_at": "2026-02-22T16:17:48Z",
+   "deployment_id": "dep_ac9f662d15",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2046"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_b9a4ba4210",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_d5e64426f3",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_acd8ac3040": {
+   "created_at": "2026-02-24T15:13:28Z",
+   "deleted_at": "2026-02-24T16:07:47Z",
+   "deployment_id": "dep_acd8ac3040",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_8fd863ad45",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_c8064950e4",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_af4c57c72b": {
+   "created_at": "2026-02-25T15:41:53Z",
+   "deleted_at": "2026-02-25T19:19:42Z",
+   "deployment_id": "dep_af4c57c72b",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2111"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_d96cb07a6e",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_cccd659cde",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_b2d4189301": {
+   "created_at": "2026-01-15T08:12:43Z",
+   "deleted_at": "2026-01-15T09:26:58Z",
+   "deployment_id": "dep_b2d4189301",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1388"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_95ab126e3d",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_b385ba0d72": {
+   "created_at": "2026-01-16T16:11:36Z",
+   "deleted_at": "2026-01-16T19:18:45Z",
+   "deployment_id": "dep_b385ba0d72",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_44d9b02ad8",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_b39e4c733b": {
+   "created_at": "2026-02-10T17:11:44Z",
+   "deleted_at": "2026-02-10T19:19:18Z",
+   "deployment_id": "dep_b39e4c733b",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1855"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_fe072a1c3a",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_e121febd07",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_b4e3287ede": {
+   "created_at": "2026-02-26T08:50:11Z",
+   "deleted_at": "2026-02-26T11:18:50Z",
+   "deployment_id": "dep_b4e3287ede",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "2126"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_490e78dc80",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_8c6cb3d853",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_b6dca05aa7": {
+   "created_at": "2026-02-18T15:30:36Z",
+   "deleted_at": "2026-02-18T16:48:43Z",
+   "deployment_id": "dep_b6dca05aa7",
+   "metadata": {
+    "plentiful:account": "5",
+    "plentiful:job": "2000"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_267767a863",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_bc39f905d1": {
+   "created_at": "2026-01-13T16:03:44Z",
+   "deleted_at": "2026-01-13T19:17:31Z",
+   "deployment_id": "dep_bc39f905d1",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_d2415c372a",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_ee63b89d59",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_bdc8de7055": {
+   "created_at": "2026-01-23T16:10:10Z",
+   "deleted_at": "2026-01-23T17:49:49Z",
+   "deployment_id": "dep_bdc8de7055",
+   "metadata": {
+    "job": "1546"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_0f04d04e6e",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_be37e2e99a": {
+   "created_at": "2026-02-26T15:42:36Z",
+   "deleted_at": "2026-02-26T18:46:27Z",
+   "deployment_id": "dep_be37e2e99a",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2136"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_ca0cfd4288",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_ff9c9b467a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_c371d7a746": {
+   "created_at": "2026-02-19T14:10:20Z",
+   "deleted_at": "2026-02-19T16:17:07Z",
+   "deployment_id": "dep_c371d7a746",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2007"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_82d79338d3",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_3623d9fd84",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_c38019023c": {
+   "created_at": "2026-02-09T17:50:47Z",
+   "deleted_at": "2026-02-09T19:27:25Z",
+   "deployment_id": "dep_c38019023c",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "1828"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_a99219d982",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_c4bc9834f9": {
+   "created_at": "2026-01-22T09:51:26Z",
+   "deleted_at": "2026-01-22T11:49:57Z",
+   "deployment_id": "dep_c4bc9834f9",
+   "metadata": {
+    "job": "1500"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_dec1c1220d",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_88a820224a",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_c636c9ece1": {
+   "created_at": "2026-01-07T12:23:38Z",
+   "deleted_at": "2026-01-07T13:57:26Z",
+   "deployment_id": "dep_c636c9ece1",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_58b3c4b110",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_c86082ef29": {
+   "created_at": "2026-02-22T14:11:58Z",
+   "deleted_at": "2026-02-22T16:26:04Z",
+   "deployment_id": "dep_c86082ef29",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2047"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_ebc2a33391",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_6961581a72",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_cc38af4218": {
+   "created_at": "2026-01-07T13:22:26Z",
+   "deleted_at": "2026-01-07T17:06:17Z",
+   "deployment_id": "dep_cc38af4218",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_f27f7bbcc2",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_cd330d29ee": {
+   "created_at": "2026-01-23T16:12:58Z",
+   "deleted_at": "2026-01-23T17:36:18Z",
+   "deployment_id": "dep_cd330d29ee",
+   "metadata": {
+    "job": "1547"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_68a9c9e885",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_ce2b2af494": {
+   "created_at": "2026-01-08T12:42:50Z",
+   "deleted_at": "2026-01-08T13:47:21Z",
+   "deployment_id": "dep_ce2b2af494",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_dbc8217132",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_ce99904314": {
+   "created_at": "2026-02-24T15:11:58Z",
+   "deleted_at": "2026-02-24T16:26:39Z",
+   "deployment_id": "dep_ce99904314",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2087"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_5238fd5255",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_afe499c7a1",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_d5e0835357": {
+   "created_at": "2026-01-07T01:22:18Z",
+   "deleted_at": "2026-01-07T04:56:40Z",
+   "deployment_id": "dep_d5e0835357",
+   "metadata": {
+    "plentiful:account": "3",
+    "plentiful:job": "1206"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_7f9c3e7877",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_c17fd500ce",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_d652e4270e": {
+   "created_at": "2026-02-22T12:02:30Z",
+   "deleted_at": "2026-02-22T14:08:24Z",
+   "deployment_id": "dep_d652e4270e",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2043"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_5140774571",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_7813c3c26e",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_d7c22be33d": {
+   "created_at": "2026-01-10T16:00:08Z",
+   "deleted_at": "2026-01-10T17:26:55Z",
+   "deployment_id": "dep_d7c22be33d",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_feefeae0a7",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_d9e711e6c5": {
+   "created_at": "2026-01-18T10:03:44Z",
+   "deleted_at": "2026-01-18T11:56:30Z",
+   "deployment_id": "dep_d9e711e6c5",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_b78396d80e",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_27aa31adbe",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_ddbd5bee36": {
+   "created_at": "2026-01-16T19:23:30Z",
+   "deleted_at": "2026-01-16T21:49:18Z",
+   "deployment_id": "dep_ddbd5bee36",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_e07a579bb6",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_04f3910aff",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_ded208f49a": {
+   "created_at": "2026-01-12T15:31:25Z",
+   "deleted_at": "2026-01-12T17:48:41Z",
+   "deployment_id": "dep_ded208f49a",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_54f5f2401b",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_579bf46266",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_e430a6c1a4": {
+   "created_at": "2026-01-12T15:20:12Z",
+   "deleted_at": "2026-01-12T17:47:02Z",
+   "deployment_id": "dep_e430a6c1a4",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_c964a0c291",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_d21fb854ad",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_eab6054d65": {
+   "created_at": "2026-01-20T13:53:09Z",
+   "deleted_at": "2026-01-20T14:27:59Z",
+   "deployment_id": "dep_eab6054d65",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_521ffc6d97",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_4005826f4d",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_ed59c0b67f": {
+   "created_at": "2026-01-08T15:02:26Z",
+   "deleted_at": "2026-01-08T17:56:40Z",
+   "deployment_id": "dep_ed59c0b67f",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_b6fdb71808",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_121d13feae",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_f090b81399": {
+   "created_at": "2026-01-28T18:40:03Z",
+   "deleted_at": "2026-01-28T20:48:32Z",
+   "deployment_id": "dep_f090b81399",
+   "metadata": {
+    "job": "1615"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_dd1d307288",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_f3aa2db565": {
+   "created_at": "2026-01-07T01:41:45Z",
+   "deleted_at": "2026-01-07T05:17:07Z",
+   "deployment_id": "dep_f3aa2db565",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_23d682f161",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_646941f1ad",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_f410ba2a5d": {
+   "created_at": "2026-02-07T18:52:49Z",
+   "deleted_at": "2026-02-07T19:57:47Z",
+   "deployment_id": "dep_f410ba2a5d",
+   "metadata": {
+    "job": "1809"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_226bd0f880",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_f976f795bf": {
+   "created_at": "2026-01-12T10:12:10Z",
+   "deleted_at": "2026-01-12T12:36:09Z",
+   "deployment_id": "dep_f976f795bf",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_0f8cfeed36",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_12d1d7f481",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_f9c42105f2": {
+   "created_at": "2026-02-22T12:03:39Z",
+   "deleted_at": "2026-02-22T14:28:09Z",
+   "deployment_id": "dep_f9c42105f2",
+   "metadata": {
+    "plentiful:account": "2",
+    "plentiful:job": "2040"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_357bcb944b",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_c51f197478",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  },
+  "dep_fad6613f57": {
+   "created_at": "2026-01-19T12:02:43Z",
+   "deleted_at": "2026-01-19T14:37:52Z",
+   "deployment_id": "dep_fad6613f57",
+   "metadata": {},
+   "replicas": [
+    {
+     "replica_id": "rep_8562c037a8",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "H100x1",
+   "status": "DELETED"
+  },
+  "dep_ff23e31a0f": {
+   "created_at": "2026-02-04T01:03:48Z",
+   "deleted_at": "2026-02-04T03:58:16Z",
+   "deployment_id": "dep_ff23e31a0f",
+   "metadata": {
+    "job": "1741"
+   },
+   "replicas": [
+    {
+     "replica_id": "rep_25643afbe5",
+     "status": "DELETED"
+    },
+    {
+     "replica_id": "rep_de052d6ce2",
+     "status": "DELETED"
+    }
+   ],
+   "sku": "A10Gx1",
+   "status": "DELETED"
+  }
+ },
+ "seq": 272
+}

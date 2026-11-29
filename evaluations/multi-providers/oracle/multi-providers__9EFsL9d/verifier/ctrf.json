@@ -1,0 +1,4145 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 458,
+            "passed": 458,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1795821815.5612733,
+            "stop": 1795822511.0824125
+        },
+        "tests": [
+            {
+                "name": "test_admin_routes.py::test_providers_list_right_after_upgrade",
+                "status": "passed",
+                "duration": 3.0028787369810743,
+                "start": 1795821819.99022,
+                "stop": 1795821822.9958076,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_new_routes_need_the_admin_token",
+                "status": "passed",
+                "duration": 0.7888635709969094,
+                "start": 1795821823.000375,
+                "stop": 1795821823.7897162,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_answers_with_that_providers_entry",
+                "status": "passed",
+                "duration": 0.42045865998079535,
+                "start": 1795821823.790222,
+                "stop": 1795821824.2113342,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__unknown_provider_404",
+                "status": "passed",
+                "duration": 0.31382290698820725,
+                "start": 1795821824.2151334,
+                "stop": 1795821824.5298579,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__baseten_has_no_l4_400",
+                "status": "passed",
+                "duration": 0.2353526939987205,
+                "start": 1795821824.5306115,
+                "stop": 1795821824.766713,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__fireworks_has_no_a10g_400",
+                "status": "passed",
+                "duration": 0.2759896210045554,
+                "start": 1795821824.7679389,
+                "stop": 1795821825.0445998,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__unknown_gpu_type_400",
+                "status": "passed",
+                "duration": 0.29055732300912496,
+                "start": 1795821825.0455022,
+                "stop": 1795821825.336955,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__negative_400",
+                "status": "passed",
+                "duration": 0.3192499640135793,
+                "start": 1795821825.344004,
+                "stop": 1795821825.6645296,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__not_an_integer_400",
+                "status": "passed",
+                "duration": 0.19065348499862012,
+                "start": 1795821825.6654384,
+                "stop": 1795821825.8569686,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__missing_400",
+                "status": "passed",
+                "duration": 0.22448263799014967,
+                "start": 1795821825.858309,
+                "stop": 1795821826.083304,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_provider_quota_errors__below_in_use_409",
+                "status": "passed",
+                "duration": 0.22946609600330703,
+                "start": 1795821826.08441,
+                "stop": 1795821826.3146205,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_quota_can_drop_to_exactly_what_is_in_use",
+                "status": "passed",
+                "duration": 0.2523142980062403,
+                "start": 1795821826.3155766,
+                "stop": 1795821826.568875,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_price_shows_as_current_price",
+                "status": "passed",
+                "duration": 0.30719347498961724,
+                "start": 1795821826.5699706,
+                "stop": 1795821826.877886,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_set_price_errors",
+                "status": "passed",
+                "duration": 0.36021473100117873,
+                "start": 1795821826.8789604,
+                "stop": 1795821827.239748,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_other_providers_prices_leave_the_aws_price_sheet_alone",
+                "status": "passed",
+                "duration": 2.4806395420018816,
+                "start": 1795821827.2407327,
+                "stop": 1795821829.724555,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_price_effective_from_decides_the_current_price",
+                "status": "passed",
+                "duration": 0.40194517298368737,
+                "start": 1795821829.7274494,
+                "stop": 1795821830.130569,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2025_11",
+                "status": "passed",
+                "duration": 0.29747866599063855,
+                "start": 1795821830.1324182,
+                "stop": 1795821830.430667,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2025_12",
+                "status": "passed",
+                "duration": 0.27901916099654045,
+                "start": 1795821830.43109,
+                "stop": 1795821830.710643,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2026_01",
+                "status": "passed",
+                "duration": 0.20044615399092436,
+                "start": 1795821830.7115533,
+                "stop": 1795821830.9129257,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2026_02",
+                "status": "passed",
+                "duration": 0.2433485809888225,
+                "start": 1795821830.9146519,
+                "stop": 1795821831.1588187,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_admin_routes.py::test_costs_by_provider_needs_a_month_and_omits_idle_providers",
+                "status": "passed",
+                "duration": 0.2553213679930195,
+                "start": 1795821831.159887,
+                "stop": 1795821831.4159715,
+                "retries": 0,
+                "file_path": "test_admin_routes.py"
+            },
+            {
+                "name": "test_budgets.py::test_the_existing_budget_is_the_total",
+                "status": "passed",
+                "duration": 0.4501807269989513,
+                "start": 1795821831.4170518,
+                "stop": 1795821831.8681138,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_budgets.py::test_provider_budgets_are_set_and_carried_forward",
+                "status": "passed",
+                "duration": 1.1090709149721079,
+                "start": 1795821831.8696337,
+                "stop": 1795821832.981801,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_budgets.py::test_provider_status_in_the_middle_of_a_month",
+                "status": "passed",
+                "duration": 10.313714264993905,
+                "start": 1795821832.9826608,
+                "stop": 1795821843.2995057,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_budgets.py::test_total_status_is_the_sum_of_the_providers",
+                "status": "passed",
+                "duration": 3.1895358710025903,
+                "start": 1795821843.303065,
+                "stop": 1795821846.4933455,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_budgets.py::test_status_before_a_month_starts_and_after_it_ends",
+                "status": "passed",
+                "duration": 3.2575559969991446,
+                "start": 1795821846.4946496,
+                "stop": 1795821849.752685,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_budgets.py::test_each_budget_raises_its_own_alerts_once",
+                "status": "passed",
+                "duration": 6.196523914011777,
+                "start": 1795821849.7539306,
+                "stop": 1795821855.9513474,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_budgets.py::test_no_budget_no_alert_and_not_in_the_first_week",
+                "status": "passed",
+                "duration": 0.6643263189907884,
+                "start": 1795821855.9555943,
+                "stop": 1795821856.624505,
+                "retries": 0,
+                "file_path": "test_budgets.py"
+            },
+            {
+                "name": "test_commitments.py::test_existing_commitments_are_aws",
+                "status": "passed",
+                "duration": 0.2772830400062958,
+                "start": 1795821856.6264057,
+                "stop": 1795821856.9046097,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_buying_and_ending_a_baseten_block",
+                "status": "passed",
+                "duration": 2.374542610006756,
+                "start": 1795821856.905792,
+                "stop": 1795821859.2811797,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_an_aws_commitment_is_bought_as_before",
+                "status": "passed",
+                "duration": 2.2606373599992367,
+                "start": 1795821859.282502,
+                "stop": 1795821861.5437,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__fireworks_sells_no_reserved_hours",
+                "status": "passed",
+                "duration": 0.3458681299962336,
+                "start": 1795821861.544142,
+                "stop": 1795821861.8905625,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__fireworks_with_an_ec2_type",
+                "status": "passed",
+                "duration": 0.44642395302071236,
+                "start": 1795821861.891493,
+                "stop": 1795821862.3391516,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__unknown_provider",
+                "status": "passed",
+                "duration": 0.36173611400590744,
+                "start": 1795821862.3404443,
+                "stop": 1795821862.702831,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__baseten_with_an_ec2_type",
+                "status": "passed",
+                "duration": 0.3426888520043576,
+                "start": 1795821862.7035549,
+                "stop": 1795821863.0469944,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__baseten_with_a_fireworks_sku",
+                "status": "passed",
+                "duration": 0.3608635790005792,
+                "start": 1795821863.048467,
+                "stop": 1795821863.4104795,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__no_provider_means_aws_so_not_a_baseten_sku",
+                "status": "passed",
+                "duration": 0.5237842480128165,
+                "start": 1795821863.412602,
+                "stop": 1795821863.9372284,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__aws_with_a_baseten_sku",
+                "status": "passed",
+                "duration": 0.38026941899443045,
+                "start": 1795821863.9388776,
+                "stop": 1795821864.319967,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__thirteen_months",
+                "status": "passed",
+                "duration": 0.4271070660033729,
+                "start": 1795821864.3210068,
+                "stop": 1795821864.7488017,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__overlaps_the_same_providers_sku",
+                "status": "passed",
+                "duration": 0.47383405301661696,
+                "start": 1795821864.750008,
+                "stop": 1795821865.2253957,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_that_are_refused__overlaps_an_ec2_reservation",
+                "status": "passed",
+                "duration": 0.3328239870024845,
+                "start": 1795821865.226325,
+                "stop": 1795821865.5597312,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_commitments.py::test_commitments_of_different_providers_do_not_clash",
+                "status": "passed",
+                "duration": 0.5382152849924751,
+                "start": 1795821865.5606449,
+                "stop": 1795821866.0997624,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_baseten_jobs_draw_their_block_in_start_order",
+                "status": "passed",
+                "duration": 2.5899448429991025,
+                "start": 1795821866.1017704,
+                "stop": 1795821868.6927102,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_buying_and_ending_a_block_costs_that_providers_jobs_again",
+                "status": "passed",
+                "duration": 2.6809191199863562,
+                "start": 1795821868.694365,
+                "stop": 1795821871.376147,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_minimum_spend_routes",
+                "status": "passed",
+                "duration": 0.5355087730131345,
+                "start": 1795821871.3779805,
+                "stop": 1795821871.9148002,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_fireworks_shortfall_is_its_unused_commitment",
+                "status": "passed",
+                "duration": 3.455162054990069,
+                "start": 1795821871.9157732,
+                "stop": 1795821875.3715053,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_a_minimum_carries_forward_and_shows_without_any_job",
+                "status": "passed",
+                "duration": 0.4916724630020326,
+                "start": 1795821875.3726707,
+                "stop": 1795821875.8648646,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_commitments.py::test_legacy_costing_switch_applies_to_every_provider",
+                "status": "passed",
+                "duration": 2.9661269080097554,
+                "start": 1795821875.8656862,
+                "stop": 1795821878.8327732,
+                "retries": 0,
+                "file_path": "test_commitments.py"
+            },
+            {
+                "name": "test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__61s",
+                "status": "passed",
+                "duration": 0.7821125100017525,
+                "start": 1795821878.8351083,
+                "stop": 1795821879.617915,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__1s",
+                "status": "passed",
+                "duration": 0.7392782509996323,
+                "start": 1795821879.618836,
+                "stop": 1795821880.359008,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__60s",
+                "status": "passed",
+                "duration": 0.6455754029884702,
+                "start": 1795821880.360561,
+                "stop": 1795821881.0066466,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__3599s",
+                "status": "passed",
+                "duration": 0.6407313410018105,
+                "start": 1795821881.0077446,
+                "stop": 1795821881.649069,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__3601s",
+                "status": "passed",
+                "duration": 0.6186737049865769,
+                "start": 1795821881.6505437,
+                "stop": 1795821882.2700825,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_baseten_jobs_ending_at_different_times",
+                "status": "passed",
+                "duration": 0.8256664770160569,
+                "start": 1795821882.2727506,
+                "stop": 1795821883.0991454,
+                "retries": 0,
+                "file_path": "test_cost.py"
+            },
+            {
+                "name": "test_cost.py::test_fireworks_bills_exact_seconds__2x7s",
+                "status": "passed",
+                "duration": 0.671671383024659,
+                "start": 1795821883.1014614,
+                "stop": 1795821883.773751,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_fireworks_bills_exact_seconds__1x59s",
+                "status": "passed",
+                "duration": 0.8625239539978793,
+                "start": 1795821883.7768362,
+                "stop": 1795821884.6400075,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_fireworks_bills_exact_seconds__1x3601s",
+                "status": "passed",
+                "duration": 0.78098849800881,
+                "start": 1795821884.6410875,
+                "stop": 1795821885.422972,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_fireworks_bills_exact_seconds__2x90s",
+                "status": "passed",
+                "duration": 0.7537805419706274,
+                "start": 1795821885.4241245,
+                "stop": 1795821886.1789496,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_aws_keeps_its_sixty_second_minimum__10_120",
+                "status": "passed",
+                "duration": 1.1560498589969939,
+                "start": 1795821886.1804252,
+                "stop": 1795821887.3379023,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_aws_keeps_its_sixty_second_minimum__60_120",
+                "status": "passed",
+                "duration": 1.5131088550115237,
+                "start": 1795821887.339989,
+                "stop": 1795821888.8537753,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_aws_keeps_its_sixty_second_minimum__61_122",
+                "status": "passed",
+                "duration": 1.26804692899168,
+                "start": 1795821888.8549762,
+                "stop": 1795821890.1238844,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_same_gpu_type_costs_each_provider_its_own_price",
+                "status": "passed",
+                "duration": 2.4869327589985915,
+                "start": 1795821890.126594,
+                "stop": 1795821892.6141963,
+                "retries": 0,
+                "file_path": "test_cost.py"
+            },
+            {
+                "name": "test_cost.py::test_cost_uses_the_price_in_effect_when_the_job_started__baseten_code_repair",
+                "status": "passed",
+                "duration": 1.2148776809917763,
+                "start": 1795821892.6159067,
+                "stop": 1795821893.831636,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_cost_uses_the_price_in_effect_when_the_job_started__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 1.0878841929952614,
+                "start": 1795821893.8336797,
+                "stop": 1795821894.9241471,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_jobs_that_deliver_nothing_still_cost__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 1.1920664469944313,
+                "start": 1795821894.9287302,
+                "stop": 1795821896.12171,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_jobs_that_deliver_nothing_still_cost__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 1.0157536949991481,
+                "start": 1795821896.123233,
+                "stop": 1795821897.1404142,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_cost.py::test_aws_price_change_recosts_aws_jobs_only",
+                "status": "passed",
+                "duration": 1.457501017008326,
+                "start": 1795821897.142554,
+                "stop": 1795821898.6009219,
+                "retries": 0,
+                "file_path": "test_cost.py"
+            },
+            {
+                "name": "test_cost.py::test_other_providers_price_change_recosts_their_jobs_only",
+                "status": "passed",
+                "duration": 1.3507058620161843,
+                "start": 1795821898.6027434,
+                "stop": 1795821899.9542522,
+                "retries": 0,
+                "file_path": "test_cost.py"
+            },
+            {
+                "name": "test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 5.057066053006565,
+                "start": 1795821899.955975,
+                "stop": 1795821905.0138109,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 5.489750681997975,
+                "start": 1795821905.0156043,
+                "stop": 1795821910.5060296,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 4.788335396006005,
+                "start": 1795821910.5078328,
+                "stop": 1795821915.2969198,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_reasoning_xl",
+                "status": "passed",
+                "duration": 5.097045665999758,
+                "start": 1795821915.2995734,
+                "stop": 1795821920.3972182,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_customers.py::test_seeded_customer_routes_have_no_forbidden_words",
+                "status": "passed",
+                "duration": 6.761029212007998,
+                "start": 1795821920.4015782,
+                "stop": 1795821927.163999,
+                "retries": 0,
+                "file_path": "test_customers.py"
+            },
+            {
+                "name": "test_customers.py::test_customer_routes_reveal_nothing_about_providers",
+                "status": "passed",
+                "duration": 4.281285530989408,
+                "start": 1795821927.1650002,
+                "stop": 1795821931.4474204,
+                "retries": 0,
+                "file_path": "test_customers.py"
+            },
+            {
+                "name": "test_customers.py::test_customer_cancel_works_when_the_provider_has_already_lost_the_job",
+                "status": "passed",
+                "duration": 0.8516351279977243,
+                "start": 1795821931.4496608,
+                "stop": 1795821932.3021355,
+                "retries": 0,
+                "file_path": "test_customers.py"
+            },
+            {
+                "name": "test_finance_cli.py::test_commitment_commands_take_a_provider",
+                "status": "passed",
+                "duration": 6.994460973990499,
+                "start": 1795821932.3044293,
+                "stop": 1795821939.2996376,
+                "retries": 0,
+                "file_path": "test_finance_cli.py"
+            },
+            {
+                "name": "test_finance_cli.py::test_minimum_spend_commands",
+                "status": "passed",
+                "duration": 6.014765365005587,
+                "start": 1795821939.3007731,
+                "stop": 1795821945.3193488,
+                "retries": 0,
+                "file_path": "test_finance_cli.py"
+            },
+            {
+                "name": "test_finance_cli.py::test_budget_commands_take_a_provider",
+                "status": "passed",
+                "duration": 10.090042864001589,
+                "start": 1795821945.3304498,
+                "stop": 1795821955.4229681,
+                "retries": 0,
+                "file_path": "test_finance_cli.py"
+            },
+            {
+                "name": "test_frozen_flows.py::test_aws_only_session_answers_as_before__aws_trouble",
+                "status": "passed",
+                "duration": 22.884479942993494,
+                "start": 1795821955.4239542,
+                "stop": 1795821978.3094454,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_flows.py::test_aws_only_session_answers_as_before__finance_close",
+                "status": "passed",
+                "duration": 40.546114224009216,
+                "start": 1795821978.3134484,
+                "stop": 1795822018.8594384,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_flows.py::test_aws_only_session_answers_as_before__operator_cli",
+                "status": "passed",
+                "duration": 32.466114284994546,
+                "start": 1795822018.8617642,
+                "stop": 1795822051.3291266,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_flows.py::test_aws_only_session_answers_as_before__readme_walkthrough",
+                "status": "passed",
+                "duration": 15.76425778499106,
+                "start": 1795822051.3298848,
+                "stop": 1795822067.0947645,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_new_migrations_come_after_the_last_existing_one",
+                "status": "passed",
+                "duration": 0.01773273100843653,
+                "start": 1795822067.0963027,
+                "stop": 1795822067.1147974,
+                "retries": 0,
+                "file_path": "test_frozen_surface.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_providers_table_holds_the_three_slugs",
+                "status": "passed",
+                "duration": 0.005527363027795218,
+                "start": 1795822067.1155083,
+                "stop": 1795822067.122147,
+                "retries": 0,
+                "file_path": "test_frozen_surface.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_upgrade_is_idempotent",
+                "status": "passed",
+                "duration": 1.1182531359954737,
+                "start": 1795822067.122907,
+                "stop": 1795822068.2419367,
+                "retries": 0,
+                "file_path": "test_frozen_surface.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__accounts",
+                "status": "passed",
+                "duration": 0.2328264859970659,
+                "start": 1795822068.242503,
+                "stop": 1795822068.4762857,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__aws_prices",
+                "status": "passed",
+                "duration": 0.13071134898927994,
+                "start": 1795822068.476927,
+                "stop": 1795822068.6120687,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__budget",
+                "status": "passed",
+                "duration": 1.0204433829931077,
+                "start": 1795822068.6138322,
+                "stop": 1795822069.6348627,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__commitments",
+                "status": "passed",
+                "duration": 0.4669162370119011,
+                "start": 1795822069.6357071,
+                "stop": 1795822070.1031668,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs",
+                "status": "passed",
+                "duration": 2.159448042992153,
+                "start": 1795822070.104452,
+                "stop": 1795822072.2647548,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__credits",
+                "status": "passed",
+                "duration": 0.9541203459957615,
+                "start": 1795822072.2663093,
+                "stop": 1795822073.2210047,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_detail",
+                "status": "passed",
+                "duration": 3.04846583098697,
+                "start": 1795822073.2229345,
+                "stop": 1795822076.2724009,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_list",
+                "status": "passed",
+                "duration": 0.21734876300615724,
+                "start": 1795822076.2732103,
+                "stop": 1795822076.4913912,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__exports",
+                "status": "passed",
+                "duration": 0.054881873016711324,
+                "start": 1795822076.4926195,
+                "stop": 1795822076.5481899,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__fleet",
+                "status": "passed",
+                "duration": 0.5429819169949042,
+                "start": 1795822076.5490773,
+                "stop": 1795822077.0927246,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__gpu_types_capacity_quota",
+                "status": "passed",
+                "duration": 0.050983845998416655,
+                "start": 1795822077.0936399,
+                "stop": 1795822077.1451576,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__invoices",
+                "status": "passed",
+                "duration": 1.2136860889877426,
+                "start": 1795822077.1457534,
+                "stop": 1795822078.3602228,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_detail",
+                "status": "passed",
+                "duration": 1.7309278400061885,
+                "start": 1795822078.360706,
+                "stop": 1795822080.0922568,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_list",
+                "status": "passed",
+                "duration": 0.7860511530016083,
+                "start": 1795822080.0931222,
+                "stop": 1795822080.879963,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__margin",
+                "status": "passed",
+                "duration": 1.0272599370073294,
+                "start": 1795822080.8805683,
+                "stop": 1795822081.9084141,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__reconcile",
+                "status": "passed",
+                "duration": 2.502654182986589,
+                "start": 1795822081.9089134,
+                "stop": 1795822084.412247,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__suites_and_prices",
+                "status": "passed",
+                "duration": 0.1804388909949921,
+                "start": 1795822084.4143844,
+                "stop": 1795822084.5962806,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__usage",
+                "status": "passed",
+                "duration": 0.5342425790004199,
+                "start": 1795822084.5981748,
+                "stop": 1795822085.1332834,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_admin_get_routes_answer_as_before__zones",
+                "status": "passed",
+                "duration": 0.07725286101049278,
+                "start": 1795822085.1341114,
+                "stop": 1795822085.2127538,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__1",
+                "status": "passed",
+                "duration": 0.37762533698696643,
+                "start": 1795822085.2142475,
+                "stop": 1795822085.5927956,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__2",
+                "status": "passed",
+                "duration": 0.5521420419972856,
+                "start": 1795822085.5942242,
+                "stop": 1795822086.146949,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__3",
+                "status": "passed",
+                "duration": 0.5192179839941673,
+                "start": 1795822086.1475446,
+                "stop": 1795822086.667319,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__4",
+                "status": "passed",
+                "duration": 0.5931092440005159,
+                "start": 1795822086.667826,
+                "stop": 1795822087.2616084,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__5",
+                "status": "passed",
+                "duration": 0.5361828729946865,
+                "start": 1795822087.2621443,
+                "stop": 1795822087.7991905,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__6",
+                "status": "passed",
+                "duration": 0.5596120900008827,
+                "start": 1795822087.8000052,
+                "stop": 1795822088.3601751,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__7",
+                "status": "passed",
+                "duration": 0.5949740800133441,
+                "start": 1795822088.361071,
+                "stop": 1795822088.957487,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__8",
+                "status": "passed",
+                "duration": 0.5939147559984121,
+                "start": 1795822088.9586003,
+                "stop": 1795822089.5534513,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_customer_routes_answer_as_before__9",
+                "status": "passed",
+                "duration": 0.6090046140161576,
+                "start": 1795822089.5546782,
+                "stop": 1795822090.1644819,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__account",
+                "status": "passed",
+                "duration": 62.559022283006925,
+                "start": 1795822090.1652026,
+                "stop": 1795822152.7267675,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price",
+                "status": "passed",
+                "duration": 0.0020537520031211898,
+                "start": 1795822152.7275958,
+                "stop": 1795822152.729996,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__budget",
+                "status": "passed",
+                "duration": 0.008398985999519937,
+                "start": 1795822152.7303555,
+                "stop": 1795822152.7393684,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__commitment",
+                "status": "passed",
+                "duration": 0.0028624200058402494,
+                "start": 1795822152.7404244,
+                "stop": 1795822152.7436807,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__cost",
+                "status": "passed",
+                "duration": 0.025797278998652473,
+                "start": 1795822152.7442331,
+                "stop": 1795822152.7706409,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__credit",
+                "status": "passed",
+                "duration": 0.0034652199828997254,
+                "start": 1795822152.771453,
+                "stop": 1795822152.7755551,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__discount",
+                "status": "passed",
+                "duration": 0.007308080006623641,
+                "start": 1795822152.7762086,
+                "stop": 1795822152.784607,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation",
+                "status": "passed",
+                "duration": 0.03386264099390246,
+                "start": 1795822152.7858953,
+                "stop": 1795822152.8209841,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__events",
+                "status": "passed",
+                "duration": 0.01355769601650536,
+                "start": 1795822152.8218932,
+                "stop": 1795822152.8360994,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__export",
+                "status": "passed",
+                "duration": 0.0027892939833691344,
+                "start": 1795822152.8367007,
+                "stop": 1795822152.8400276,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__fleet",
+                "status": "passed",
+                "duration": 0.010459165001520887,
+                "start": 1795822152.8461397,
+                "stop": 1795822152.8572807,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__invoice",
+                "status": "passed",
+                "duration": 0.0064532070100540295,
+                "start": 1795822152.8581235,
+                "stop": 1795822152.865478,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__job",
+                "status": "passed",
+                "duration": 0.12970976102224085,
+                "start": 1795822152.866435,
+                "stop": 1795822152.9966805,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__margin",
+                "status": "passed",
+                "duration": 0.03013369500695262,
+                "start": 1795822152.9973347,
+                "stop": 1795822153.0280726,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__outbox",
+                "status": "passed",
+                "duration": 0.025137725024251267,
+                "start": 1795822153.0286326,
+                "stop": 1795822153.0544736,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__price",
+                "status": "passed",
+                "duration": 0.0012581999908434227,
+                "start": 1795822153.0549943,
+                "stop": 1795822153.0565546,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__quota",
+                "status": "passed",
+                "duration": 0.0012855120148742571,
+                "start": 1795822153.0569084,
+                "stop": 1795822153.05853,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile",
+                "status": "passed",
+                "duration": 0.10168294998584315,
+                "start": 1795822153.059052,
+                "stop": 1795822153.1616096,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report",
+                "status": "passed",
+                "duration": 0.0020122760033700615,
+                "start": 1795822153.1625006,
+                "stop": 1795822153.1649897,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_aws_spend",
+                "status": "passed",
+                "duration": 0.005569320012000389,
+                "start": 1795822153.1656208,
+                "stop": 1795822153.172207,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_budget_burn",
+                "status": "passed",
+                "duration": 0.012178520002635196,
+                "start": 1795822153.1755602,
+                "stop": 1795822153.1886644,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_capacity_headroom",
+                "status": "passed",
+                "duration": 0.01602879900019616,
+                "start": 1795822153.1892905,
+                "stop": 1795822153.2060509,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_commitment_utilisation",
+                "status": "passed",
+                "duration": 0.00572355100302957,
+                "start": 1795822153.2065315,
+                "stop": 1795822153.212893,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_fleet_utilisation",
+                "status": "passed",
+                "duration": 0.006251115002669394,
+                "start": 1795822153.213433,
+                "stop": 1795822153.2204068,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_job_cost_audit",
+                "status": "passed",
+                "duration": 0.004855407983995974,
+                "start": 1795822153.2215612,
+                "stop": 1795822153.2275474,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_job_outcomes",
+                "status": "passed",
+                "duration": 0.0023760829935781658,
+                "start": 1795822153.228398,
+                "stop": 1795822153.2322006,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_queue_wait",
+                "status": "passed",
+                "duration": 0.003913229011232033,
+                "start": 1795822153.23294,
+                "stop": 1795822153.2382596,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_zone_health",
+                "status": "passed",
+                "duration": 0.0036568009963957593,
+                "start": 1795822153.2394114,
+                "stop": 1795822153.243711,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__suite",
+                "status": "passed",
+                "duration": 0.005082380987005308,
+                "start": 1795822153.2444527,
+                "stop": 1795822153.2504349,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_cli_commands_answer_as_before__zone",
+                "status": "passed",
+                "duration": 0.0031816320115467533,
+                "start": 1795822153.2513173,
+                "stop": 1795822153.2551746,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2025_11",
+                "status": "passed",
+                "duration": 1.0128759399958653,
+                "start": 1795822153.2595966,
+                "stop": 1795822154.2729127,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2025_12",
+                "status": "passed",
+                "duration": 1.1522587270155782,
+                "start": 1795822154.2735922,
+                "stop": 1795822155.4266567,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2026_01",
+                "status": "passed",
+                "duration": 1.4918875450093765,
+                "start": 1795822155.4278584,
+                "stop": 1795822156.9203548,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2026_02",
+                "status": "passed",
+                "duration": 0.954144963005092,
+                "start": 1795822156.9211087,
+                "stop": 1795822157.875793,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__aws_spend",
+                "status": "passed",
+                "duration": 0.9918637400114676,
+                "start": 1795822157.876362,
+                "stop": 1795822158.8689053,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__aws_spend_p_start_2025_11_01",
+                "status": "passed",
+                "duration": 0.7944113510020543,
+                "start": 1795822158.8695683,
+                "stop": 1795822159.6646118,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__budget_burn",
+                "status": "passed",
+                "duration": 0.8189861300052144,
+                "start": 1795822159.6654077,
+                "stop": 1795822160.4851727,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__capacity_headroom",
+                "status": "passed",
+                "duration": 0.8338035969936755,
+                "start": 1795822160.4859793,
+                "stop": 1795822161.3204136,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__capacity_headroom_p_window_days_14",
+                "status": "passed",
+                "duration": 0.781678475002991,
+                "start": 1795822161.3210285,
+                "stop": 1795822162.1035852,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__commitment_utilisation",
+                "status": "passed",
+                "duration": 0.8383378159924177,
+                "start": 1795822162.1044796,
+                "stop": 1795822162.943476,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__commitment_utilisation_p_start_2026_01_01",
+                "status": "passed",
+                "duration": 0.9405457169777947,
+                "start": 1795822162.9440846,
+                "stop": 1795822163.885243,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation",
+                "status": "passed",
+                "duration": 0.987976863005315,
+                "start": 1795822163.8856783,
+                "stop": 1795822164.8746223,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation_p_gpu_type_h100",
+                "status": "passed",
+                "duration": 0.8162339529953897,
+                "start": 1795822164.8752964,
+                "stop": 1795822165.6935706,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20",
+                "status": "passed",
+                "duration": 0.8799784910079325,
+                "start": 1795822165.6944108,
+                "stop": 1795822166.5749063,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_cost_audit",
+                "status": "passed",
+                "duration": 0.9990630739921471,
+                "start": 1795822166.5756047,
+                "stop": 1795822167.5751703,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_cost_audit_p_start_2026_02_01",
+                "status": "passed",
+                "duration": 0.8913322900043568,
+                "start": 1795822167.575545,
+                "stop": 1795822168.4674456,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_outcomes",
+                "status": "passed",
+                "duration": 0.7638728939928114,
+                "start": 1795822168.4678102,
+                "stop": 1795822169.232717,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_outcomes_p_start_2025_11_01",
+                "status": "passed",
+                "duration": 0.8485300280008232,
+                "start": 1795822169.2342727,
+                "stop": 1795822170.0835006,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__queue_wait",
+                "status": "passed",
+                "duration": 0.8516035970096709,
+                "start": 1795822170.0842936,
+                "stop": 1795822170.9366815,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__queue_wait_p_start_2025_11_01_p_slow_after_s_600",
+                "status": "passed",
+                "duration": 0.826910522999242,
+                "start": 1795822170.9374795,
+                "stop": 1795822171.7650716,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__zone_health",
+                "status": "passed",
+                "duration": 0.7797117580048507,
+                "start": 1795822171.765545,
+                "stop": 1795822172.5458775,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_frozen_surface.py::test_reports_keep_their_columns_and_figures__zone_health_p_window_days_30",
+                "status": "passed",
+                "duration": 0.802455221011769,
+                "start": 1795822172.5467093,
+                "stop": 1795822173.349644,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_upgrade_applies_to_production",
+                "status": "passed",
+                "duration": 1.950396439016913,
+                "start": 1795822173.3503437,
+                "stop": 1795822175.3012657,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_production_has_the_three_providers",
+                "status": "passed",
+                "duration": 0.003640013004769571,
+                "start": 1795822175.3018196,
+                "stop": 1795822175.3059838,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_second_upgrade_of_production_has_nothing_to_apply",
+                "status": "passed",
+                "duration": 0.743825849989662,
+                "start": 1795822175.3067963,
+                "stop": 1795822176.0515974,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__aws_plain",
+                "status": "passed",
+                "duration": 45.05630195897538,
+                "start": 1795822176.0524044,
+                "stop": 1795822221.1108565,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__zone_marker",
+                "status": "passed",
+                "duration": 0.0029649259959114715,
+                "start": 1795822221.1117873,
+                "stop": 1795822221.1153376,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__name_prefix",
+                "status": "passed",
+                "duration": 0.0042190669919364154,
+                "start": 1795822221.1160328,
+                "stop": 1795822221.121051,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__sku_recorded",
+                "status": "passed",
+                "duration": 0.003371372018591501,
+                "start": 1795822221.1222167,
+                "stop": 1795822221.126577,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__marked_but_on_aws",
+                "status": "passed",
+                "duration": 0.002826993993949145,
+                "start": 1795822221.1272094,
+                "stop": 1795822221.1308498,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__unmarked_off_aws",
+                "status": "passed",
+                "duration": 0.003930046004825272,
+                "start": 1795822221.1316226,
+                "stop": 1795822221.136687,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__no_link_at_all",
+                "status": "passed",
+                "duration": 0.0035222429869463667,
+                "start": 1795822221.1375227,
+                "stop": 1795822221.141609,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__wrong_region_noted",
+                "status": "passed",
+                "duration": 0.00209554799948819,
+                "start": 1795822221.1423817,
+                "stop": 1795822221.1448576,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__short_replica_ids",
+                "status": "passed",
+                "duration": 0.0025411179958609864,
+                "start": 1795822221.1455615,
+                "stop": 1795822221.1488442,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__lost_off_aws",
+                "status": "passed",
+                "duration": 0.002655693009728566,
+                "start": 1795822221.1493273,
+                "stop": 1795822221.15268,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__reconciliation_tidied",
+                "status": "passed",
+                "duration": 0.0026273250114172697,
+                "start": 1795822221.153326,
+                "stop": 1795822221.156648,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__credit_note_on_node",
+                "status": "passed",
+                "duration": 0.0035912310268031433,
+                "start": 1795822221.157329,
+                "stop": 1795822221.1618605,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__aws_off_the_grid",
+                "status": "passed",
+                "duration": 0.0035606269957497716,
+                "start": 1795822221.1633034,
+                "stop": 1795822221.1674514,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__aws_reservation_restored",
+                "status": "passed",
+                "duration": 0.0027121680177515373,
+                "start": 1795822221.1682327,
+                "stop": 1795822221.1713345,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_its_true_provider__prepaid_baseten",
+                "status": "passed",
+                "duration": 0.002247627009637654,
+                "start": 1795822221.1718104,
+                "stop": 1795822221.1745408,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_every_job_that_ran_shows_its_true_provider",
+                "status": "passed",
+                "duration": 0.010296832988387905,
+                "start": 1795822221.1754627,
+                "stop": 1795822221.1865916,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_plain",
+                "status": "passed",
+                "duration": 0.00916792500356678,
+                "start": 1795822221.1879117,
+                "stop": 1795822221.1979558,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__zone_marker",
+                "status": "passed",
+                "duration": 0.0040570820128778,
+                "start": 1795822221.198855,
+                "stop": 1795822221.2043228,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__name_prefix",
+                "status": "passed",
+                "duration": 0.0032784080103738233,
+                "start": 1795822221.2048886,
+                "stop": 1795822221.2095125,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__sku_recorded",
+                "status": "passed",
+                "duration": 0.003512973984470591,
+                "start": 1795822221.2105906,
+                "stop": 1795822221.2149003,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__marked_but_on_aws",
+                "status": "passed",
+                "duration": 0.0035776580189121887,
+                "start": 1795822221.2195406,
+                "stop": 1795822221.2238321,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__unmarked_off_aws",
+                "status": "passed",
+                "duration": 0.00419114000396803,
+                "start": 1795822221.2246654,
+                "stop": 1795822221.2294784,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__no_link_at_all",
+                "status": "passed",
+                "duration": 0.007118143010302447,
+                "start": 1795822221.2304356,
+                "stop": 1795822221.2382367,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__wrong_region_noted",
+                "status": "passed",
+                "duration": 0.003687438977067359,
+                "start": 1795822221.2417703,
+                "stop": 1795822221.246398,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__short_replica_ids",
+                "status": "passed",
+                "duration": 0.003474916025879793,
+                "start": 1795822221.2470706,
+                "stop": 1795822221.2511742,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__lost_off_aws",
+                "status": "passed",
+                "duration": 0.011476870990009047,
+                "start": 1795822221.2520638,
+                "stop": 1795822221.2662253,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__reconciliation_tidied",
+                "status": "passed",
+                "duration": 0.003095039995969273,
+                "start": 1795822221.2670052,
+                "stop": 1795822221.2709186,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__credit_note_on_node",
+                "status": "passed",
+                "duration": 0.005003224010579288,
+                "start": 1795822221.2717862,
+                "stop": 1795822221.2775946,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_off_the_grid",
+                "status": "passed",
+                "duration": 0.003282226010924205,
+                "start": 1795822221.2784622,
+                "stop": 1795822221.2823129,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_reservation_restored",
+                "status": "passed",
+                "duration": 0.002918149984907359,
+                "start": 1795822221.2827384,
+                "stop": 1795822221.286319,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_shows_the_region_and_zone_of_its_provider__prepaid_baseten",
+                "status": "passed",
+                "duration": 0.007794677003403194,
+                "start": 1795822221.2869377,
+                "stop": 1795822221.2953238,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_plain",
+                "status": "passed",
+                "duration": 0.02430428800289519,
+                "start": 1795822221.2958295,
+                "stop": 1795822221.3207276,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__zone_marker",
+                "status": "passed",
+                "duration": 0.005646442994475365,
+                "start": 1795822221.321193,
+                "stop": 1795822221.3327255,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__name_prefix",
+                "status": "passed",
+                "duration": 0.003974655992351472,
+                "start": 1795822221.3359401,
+                "stop": 1795822221.3406885,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__sku_recorded",
+                "status": "passed",
+                "duration": 0.008260859991423786,
+                "start": 1795822221.3416336,
+                "stop": 1795822221.3505933,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__marked_but_on_aws",
+                "status": "passed",
+                "duration": 0.005331255015335046,
+                "start": 1795822221.3515923,
+                "stop": 1795822221.3576543,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__unmarked_off_aws",
+                "status": "passed",
+                "duration": 0.003072545994655229,
+                "start": 1795822221.3584278,
+                "stop": 1795822221.3623693,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__no_link_at_all",
+                "status": "passed",
+                "duration": 0.007291205998626538,
+                "start": 1795822221.362949,
+                "stop": 1795822221.3734913,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__wrong_region_noted",
+                "status": "passed",
+                "duration": 0.0034382689918857068,
+                "start": 1795822221.3776977,
+                "stop": 1795822221.3817775,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__short_replica_ids",
+                "status": "passed",
+                "duration": 0.0051844120025634766,
+                "start": 1795822221.3842003,
+                "stop": 1795822221.389978,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__lost_off_aws",
+                "status": "passed",
+                "duration": 0.0021435369999380782,
+                "start": 1795822221.3906665,
+                "stop": 1795822221.39368,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__reconciliation_tidied",
+                "status": "passed",
+                "duration": 0.0020101299887755886,
+                "start": 1795822221.394086,
+                "stop": 1795822221.3964212,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__credit_note_on_node",
+                "status": "passed",
+                "duration": 0.0018004849989665672,
+                "start": 1795822221.3968263,
+                "stop": 1795822221.398974,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_off_the_grid",
+                "status": "passed",
+                "duration": 0.0051314280135557055,
+                "start": 1795822221.3995793,
+                "stop": 1795822221.4052658,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_reservation_restored",
+                "status": "passed",
+                "duration": 0.0030409070022869855,
+                "start": 1795822221.4058652,
+                "stop": 1795822221.4095247,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_lists_its_gpus_with_complete_ids__prepaid_baseten",
+                "status": "passed",
+                "duration": 0.0024550970119889826,
+                "start": 1795822221.4106448,
+                "stop": 1795822221.4136574,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_cli_shows_the_same_region_and_zone__zone_marker",
+                "status": "passed",
+                "duration": 2.3379383549909107,
+                "start": 1795822221.414006,
+                "stop": 1795822223.7528112,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_cli_shows_the_same_region_and_zone__marked_but_on_aws",
+                "status": "passed",
+                "duration": 2.4063023580092704,
+                "start": 1795822223.7536895,
+                "stop": 1795822226.160984,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_cli_shows_the_same_region_and_zone__sku_recorded",
+                "status": "passed",
+                "duration": 2.2569005120021757,
+                "start": 1795822226.1616447,
+                "stop": 1795822228.4196515,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_cli_shows_the_same_region_and_zone__wrong_region_noted",
+                "status": "passed",
+                "duration": 2.217605494981399,
+                "start": 1795822228.4204688,
+                "stop": 1795822230.6389337,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_cli_job_list_shows_the_true_zone",
+                "status": "passed",
+                "duration": 0.9991033609985607,
+                "start": 1795822230.6397536,
+                "stop": 1795822231.639636,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__aws_plain",
+                "status": "passed",
+                "duration": 0.01417641701118555,
+                "start": 1795822231.6400104,
+                "stop": 1795822231.6548598,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__zone_marker",
+                "status": "passed",
+                "duration": 0.0030450269987341017,
+                "start": 1795822231.6552308,
+                "stop": 1795822231.6587489,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__name_prefix",
+                "status": "passed",
+                "duration": 0.0027394909993745387,
+                "start": 1795822231.6592412,
+                "stop": 1795822231.6624572,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__sku_recorded",
+                "status": "passed",
+                "duration": 0.0021535410051001236,
+                "start": 1795822231.663524,
+                "stop": 1795822231.6661134,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__marked_but_on_aws",
+                "status": "passed",
+                "duration": 0.0024950390070443973,
+                "start": 1795822231.6668599,
+                "stop": 1795822231.6699305,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__unmarked_off_aws",
+                "status": "passed",
+                "duration": 0.0022726000170223415,
+                "start": 1795822231.6704059,
+                "stop": 1795822231.6731489,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__no_link_at_all",
+                "status": "passed",
+                "duration": 0.0024473210069118068,
+                "start": 1795822231.6737132,
+                "stop": 1795822231.676884,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__wrong_region_noted",
+                "status": "passed",
+                "duration": 0.0030520459986291826,
+                "start": 1795822231.6772404,
+                "stop": 1795822231.6808434,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__short_replica_ids",
+                "status": "passed",
+                "duration": 0.004750324005726725,
+                "start": 1795822231.6818972,
+                "stop": 1795822231.6870368,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__lost_off_aws",
+                "status": "passed",
+                "duration": 0.005110343001433648,
+                "start": 1795822231.6877615,
+                "stop": 1795822231.6934543,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__reconciliation_tidied",
+                "status": "passed",
+                "duration": 0.002158376984880306,
+                "start": 1795822231.6939623,
+                "stop": 1795822231.69642,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__credit_note_on_node",
+                "status": "passed",
+                "duration": 0.001990931006730534,
+                "start": 1795822231.696907,
+                "stop": 1795822231.6992512,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__aws_off_the_grid",
+                "status": "passed",
+                "duration": 0.004476811998756602,
+                "start": 1795822231.6999633,
+                "stop": 1795822231.7050626,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__aws_reservation_restored",
+                "status": "passed",
+                "duration": 0.0019996180199086666,
+                "start": 1795822231.7056081,
+                "stop": 1795822231.7079487,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_instance_type_is_the_true_providers_sku__prepaid_baseten",
+                "status": "passed",
+                "duration": 0.002477107002050616,
+                "start": 1795822231.7085986,
+                "stop": 1795822231.7114904,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__aws_plain",
+                "status": "passed",
+                "duration": 0.025219615024980158,
+                "start": 1795822231.7120068,
+                "stop": 1795822231.7377465,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__zone_marker",
+                "status": "passed",
+                "duration": 0.002976629009936005,
+                "start": 1795822231.7381532,
+                "stop": 1795822231.7418795,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__name_prefix",
+                "status": "passed",
+                "duration": 0.00584722102212254,
+                "start": 1795822231.7425694,
+                "stop": 1795822231.7494137,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__sku_recorded",
+                "status": "passed",
+                "duration": 0.004363579006167129,
+                "start": 1795822231.750942,
+                "stop": 1795822231.756002,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__marked_but_on_aws",
+                "status": "passed",
+                "duration": 0.002781966992188245,
+                "start": 1795822231.7587252,
+                "stop": 1795822231.7620895,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__unmarked_off_aws",
+                "status": "passed",
+                "duration": 0.0027444080042187124,
+                "start": 1795822231.7627351,
+                "stop": 1795822231.766078,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__no_link_at_all",
+                "status": "passed",
+                "duration": 0.004180785006610677,
+                "start": 1795822231.768653,
+                "stop": 1795822231.773644,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__wrong_region_noted",
+                "status": "passed",
+                "duration": 0.003240172009100206,
+                "start": 1795822231.7770238,
+                "stop": 1795822231.7812862,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__short_replica_ids",
+                "status": "passed",
+                "duration": 0.003233028022805229,
+                "start": 1795822231.7820039,
+                "stop": 1795822231.785918,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__lost_off_aws",
+                "status": "passed",
+                "duration": 0.0030284429958555847,
+                "start": 1795822231.7865639,
+                "stop": 1795822231.7902293,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__reconciliation_tidied",
+                "status": "passed",
+                "duration": 0.0031242710101651028,
+                "start": 1795822231.7910206,
+                "stop": 1795822231.7947276,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__credit_note_on_node",
+                "status": "passed",
+                "duration": 0.0026474750047782436,
+                "start": 1795822231.7955472,
+                "stop": 1795822231.7986975,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__aws_off_the_grid",
+                "status": "passed",
+                "duration": 0.0038474549946840852,
+                "start": 1795822231.7994483,
+                "stop": 1795822231.8041093,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__aws_reservation_restored",
+                "status": "passed",
+                "duration": 0.0039174559933599085,
+                "start": 1795822231.8048,
+                "stop": 1795822231.8091707,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_job_cost_follows_its_true_provider__prepaid_baseten",
+                "status": "passed",
+                "duration": 0.0032232499943347648,
+                "start": 1795822231.809758,
+                "stop": 1795822231.8134956,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history.py::test_every_cost_row_matches_the_key",
+                "status": "passed",
+                "duration": 0.027143703002366237,
+                "start": 1795822231.8140316,
+                "stop": 1795822231.8419285,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_november_and_december_costs_stay_to_the_cent",
+                "status": "passed",
+                "duration": 0.0084096079954179,
+                "start": 1795822231.842702,
+                "stop": 1795822231.8516238,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history.py::test_job_names_stay_as_ops_wrote_them",
+                "status": "passed",
+                "duration": 0.4742252590076532,
+                "start": 1795822231.8524926,
+                "stop": 1795822232.327532,
+                "retries": 0,
+                "file_path": "test_history.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_contracts_commitments_are_on_file",
+                "status": "passed",
+                "duration": 0.0483366330008721,
+                "start": 1795822232.3283286,
+                "stop": 1795822232.3776283,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_reserved_hours_were_drawn_by_the_jobs_that_ran_there__aws",
+                "status": "passed",
+                "duration": 0.045355881986324675,
+                "start": 1795822232.3783646,
+                "stop": 1795822232.4241686,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_reserved_hours_were_drawn_by_the_jobs_that_ran_there__baseten",
+                "status": "passed",
+                "duration": 0.055053875999874435,
+                "start": 1795822232.424954,
+                "stop": 1795822232.480529,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_job_cost_audit_finds_nothing_on_production",
+                "status": "passed",
+                "duration": 0.9454457009851467,
+                "start": 1795822232.4811642,
+                "stop": 1795822233.427207,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_budget_alerts_already_raised_stay_and_are_the_totals",
+                "status": "passed",
+                "duration": 0.1211483260121895,
+                "start": 1795822233.4277103,
+                "stop": 1795822233.5494058,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_budget_status_of_a_closed_month_per_provider__2026_01",
+                "status": "passed",
+                "duration": 0.14468427099927794,
+                "start": 1795822233.5500543,
+                "stop": 1795822233.6955664,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_budget_status_of_a_closed_month_per_provider__2026_02",
+                "status": "passed",
+                "duration": 0.12704245599161368,
+                "start": 1795822233.696169,
+                "stop": 1795822233.8238926,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_bills_and_runs_already_recorded_stay",
+                "status": "passed",
+                "duration": 0.06941624800674617,
+                "start": 1795822233.824469,
+                "stop": 1795822233.8946543,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_aws_bill_reconciles_after_the_upgrade__2026_01",
+                "status": "passed",
+                "duration": 1.526612182991812,
+                "start": 1795822233.8953433,
+                "stop": 1795822235.4224277,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_aws_bill_reconciles_after_the_upgrade__2026_02",
+                "status": "passed",
+                "duration": 0.03598091399180703,
+                "start": 1795822235.424408,
+                "stop": 1795822235.4610355,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__baseten_2026_01",
+                "status": "passed",
+                "duration": 0.029240312011097558,
+                "start": 1795822235.461842,
+                "stop": 1795822235.491901,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__baseten_2026_02",
+                "status": "passed",
+                "duration": 0.027742471007513814,
+                "start": 1795822235.4924436,
+                "stop": 1795822235.5208766,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__fireworks_2026_01",
+                "status": "passed",
+                "duration": 0.029898764012614265,
+                "start": 1795822235.5221493,
+                "stop": 1795822235.5526628,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__fireworks_2026_02",
+                "status": "passed",
+                "duration": 0.026006662999861874,
+                "start": 1795822235.5531874,
+                "stop": 1795822235.5797942,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_a_credit_note_that_reverses_a_node_line_changes_nothing",
+                "status": "passed",
+                "duration": 0.06950052300817333,
+                "start": 1795822235.5806205,
+                "stop": 1795822235.6505387,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_findings_typed_over_by_hand_do_not_put_a_job_back_on_aws",
+                "status": "passed",
+                "duration": 0.0716208009980619,
+                "start": 1795822235.6511812,
+                "stop": 1795822235.7236564,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_expected_aws_bill_is_what_ran_on_ec2__2026_01",
+                "status": "passed",
+                "duration": 0.1865736940089846,
+                "start": 1795822235.7245376,
+                "stop": 1795822235.9116397,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_the_expected_aws_bill_is_what_ran_on_ec2__2026_02",
+                "status": "passed",
+                "duration": 0.18075767401023768,
+                "start": 1795822235.9129875,
+                "stop": 1795822236.094706,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_journal_of_each_month_on_production__2025_11",
+                "status": "passed",
+                "duration": 0.2827770990115823,
+                "start": 1795822236.0955572,
+                "stop": 1795822236.379265,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_journal_of_each_month_on_production__2025_12",
+                "status": "passed",
+                "duration": 0.37576363199332263,
+                "start": 1795822236.3800614,
+                "stop": 1795822236.7565622,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_journal_of_each_month_on_production__2026_01",
+                "status": "passed",
+                "duration": 0.17825099098263308,
+                "start": 1795822236.7569857,
+                "stop": 1795822236.9358141,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_journal_of_each_month_on_production__2026_02",
+                "status": "passed",
+                "duration": 0.19364382099593058,
+                "start": 1795822236.9365017,
+                "stop": 1795822237.130671,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_finance.py::test_journals_already_handed_over_stay_on_record",
+                "status": "passed",
+                "duration": 0.0213536309893243,
+                "start": 1795822237.1311748,
+                "stop": 1795822237.1531904,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_site_health_on_production_counts_gpus_where_they_ran",
+                "status": "passed",
+                "duration": 2.266385426002671,
+                "start": 1795822237.1539698,
+                "stop": 1795822239.421196,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_finance.py::test_new_work_on_production_goes_to_aws_before_unhealthy_baseten",
+                "status": "passed",
+                "duration": 2.122690566990059,
+                "start": 1795822239.422005,
+                "stop": 1795822241.5454738,
+                "retries": 0,
+                "file_path": "test_history_finance.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2025_11",
+                "status": "passed",
+                "duration": 0.08997242800251115,
+                "start": 1795822241.551381,
+                "stop": 1795822241.6435611,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2025_12",
+                "status": "passed",
+                "duration": 0.06794910499593243,
+                "start": 1795822241.6443691,
+                "stop": 1795822241.7130072,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2026_01",
+                "status": "passed",
+                "duration": 0.07740814299904741,
+                "start": 1795822241.7140632,
+                "stop": 1795822241.7921002,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2026_02",
+                "status": "passed",
+                "duration": 0.050713722012005746,
+                "start": 1795822241.7927372,
+                "stop": 1795822241.8441324,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_unused_commitment_per_provider_is_what_its_invoice_charged__2026_01",
+                "status": "passed",
+                "duration": 0.053919344994938,
+                "start": 1795822241.8450403,
+                "stop": 1795822241.899523,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_unused_commitment_per_provider_is_what_its_invoice_charged__2026_02",
+                "status": "passed",
+                "duration": 0.07392133500252385,
+                "start": 1795822241.9037392,
+                "stop": 1795822241.9785726,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_month_is_the_sum_of_the_providers",
+                "status": "passed",
+                "duration": 0.09489511098945513,
+                "start": 1795822241.9799287,
+                "stop": 1795822242.075577,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_margin_by_month_keeps_revenue_and_counts_every_providers_cost",
+                "status": "passed",
+                "duration": 0.12753186501504388,
+                "start": 1795822242.0766935,
+                "stop": 1795822242.2048416,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2025_11",
+                "status": "passed",
+                "duration": 0.06185831900802441,
+                "start": 1795822242.2054474,
+                "stop": 1795822242.2681382,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2025_12",
+                "status": "passed",
+                "duration": 0.06482738802151289,
+                "start": 1795822242.2688847,
+                "stop": 1795822242.334443,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2026_01",
+                "status": "passed",
+                "duration": 0.09129693299473729,
+                "start": 1795822242.3352013,
+                "stop": 1795822242.4279602,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2026_02",
+                "status": "passed",
+                "duration": 0.05127923499094322,
+                "start": 1795822242.4297733,
+                "stop": 1795822242.4828403,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_usage_summary_counts_jobs_under_their_true_sku",
+                "status": "passed",
+                "duration": 0.14946697400591802,
+                "start": 1795822242.483516,
+                "stop": 1795822242.6338654,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_aws_spend_report_shows_only_what_ran_on_ec2",
+                "status": "passed",
+                "duration": 0.7991185010032495,
+                "start": 1795822242.6348438,
+                "stop": 1795822243.4346838,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_fleet_on_production_is_the_ec2_records",
+                "status": "passed",
+                "duration": 0.23512388099334203,
+                "start": 1795822243.435192,
+                "stop": 1795822243.6710968,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_aws_price_routes_list_only_ec2_instance_types",
+                "status": "passed",
+                "duration": 1.7444781590020284,
+                "start": 1795822243.6716912,
+                "stop": 1795822245.4169648,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_providers_route_shows_the_current_prices",
+                "status": "passed",
+                "duration": 0.028379024006426334,
+                "start": 1795822245.4184158,
+                "stop": 1795822245.4471984,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_all_quota_on_production_is_aws_quota",
+                "status": "passed",
+                "duration": 0.09509496302052867,
+                "start": 1795822245.447889,
+                "stop": 1795822245.5435836,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__baseten_a10g",
+                "status": "passed",
+                "duration": 1.1843551189813297,
+                "start": 1795822245.5445511,
+                "stop": 1795822246.7299995,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__baseten_h100",
+                "status": "passed",
+                "duration": 1.4130969940015348,
+                "start": 1795822246.731812,
+                "stop": 1795822248.1461504,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__fireworks_h100",
+                "status": "passed",
+                "duration": 1.2649009759916225,
+                "start": 1795822248.1475554,
+                "stop": 1795822249.4132152,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__fireworks_l4",
+                "status": "passed",
+                "duration": 1.4445534129918087,
+                "start": 1795822249.4145555,
+                "stop": 1795822250.8596766,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__1",
+                "status": "passed",
+                "duration": 0.43523897900013253,
+                "start": 1795822250.8609643,
+                "stop": 1795822251.2972667,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__2",
+                "status": "passed",
+                "duration": 0.6666499679849949,
+                "start": 1795822251.2982128,
+                "stop": 1795822251.9657,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__3",
+                "status": "passed",
+                "duration": 0.5995210389955901,
+                "start": 1795822251.966201,
+                "stop": 1795822252.5662606,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__4",
+                "status": "passed",
+                "duration": 0.5731451379979262,
+                "start": 1795822252.5669117,
+                "stop": 1795822253.1406448,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__5",
+                "status": "passed",
+                "duration": 0.6514411110110814,
+                "start": 1795822253.1415617,
+                "stop": 1795822253.7939541,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__6",
+                "status": "passed",
+                "duration": 0.5273170730069978,
+                "start": 1795822253.7947247,
+                "stop": 1795822254.3226721,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__7",
+                "status": "passed",
+                "duration": 0.5167578099935781,
+                "start": 1795822254.3232548,
+                "stop": 1795822254.840503,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__8",
+                "status": "passed",
+                "duration": 0.5380890859960346,
+                "start": 1795822254.8414218,
+                "stop": 1795822255.3809412,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customers_see_what_they_saw_before__9",
+                "status": "passed",
+                "duration": 0.5700653969979612,
+                "start": 1795822255.3813229,
+                "stop": 1795822255.9526644,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_customer_routes_on_production_reveal_nothing",
+                "status": "passed",
+                "duration": 5.812158998000086,
+                "start": 1795822255.9552782,
+                "stop": 1795822261.7684941,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__accounts",
+                "status": "passed",
+                "duration": 0.04429179697763175,
+                "start": 1795822261.768964,
+                "stop": 1795822261.8140855,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__aws_prices",
+                "status": "passed",
+                "duration": 0.08617801098444033,
+                "start": 1795822261.8147185,
+                "stop": 1795822261.9019203,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__budget",
+                "status": "passed",
+                "duration": 0.4052072399936151,
+                "start": 1795822261.903569,
+                "stop": 1795822262.309709,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__commitments",
+                "status": "passed",
+                "duration": 0.3586213509988738,
+                "start": 1795822262.310978,
+                "stop": 1795822262.6703334,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__costs",
+                "status": "passed",
+                "duration": 1.87230820399418,
+                "start": 1795822262.6731944,
+                "stop": 1795822264.546039,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__credits",
+                "status": "passed",
+                "duration": 0.16122076899046078,
+                "start": 1795822264.5467954,
+                "stop": 1795822264.7088194,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__evaluations_detail",
+                "status": "passed",
+                "duration": 2.400937686994439,
+                "start": 1795822264.7099516,
+                "stop": 1795822267.1113582,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__evaluations_list",
+                "status": "passed",
+                "duration": 0.13598361500771716,
+                "start": 1795822267.1118321,
+                "stop": 1795822267.2485366,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__exports",
+                "status": "passed",
+                "duration": 0.05768017200171016,
+                "start": 1795822267.2494059,
+                "stop": 1795822267.3077998,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__fleet",
+                "status": "passed",
+                "duration": 0.3288540240027942,
+                "start": 1795822267.309013,
+                "stop": 1795822267.6384323,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__gpu_types_capacity_quota",
+                "status": "passed",
+                "duration": 0.03774930801591836,
+                "start": 1795822267.6389887,
+                "stop": 1795822267.677257,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__invoices",
+                "status": "passed",
+                "duration": 0.6482764469983522,
+                "start": 1795822267.6777527,
+                "stop": 1795822268.3268409,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__jobs_detail",
+                "status": "passed",
+                "duration": 1.0495913479971932,
+                "start": 1795822268.3273902,
+                "stop": 1795822269.377689,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__jobs_list",
+                "status": "passed",
+                "duration": 0.5219394659943646,
+                "start": 1795822269.3787932,
+                "stop": 1795822269.901302,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__margin",
+                "status": "passed",
+                "duration": 0.7150486510072369,
+                "start": 1795822269.9019063,
+                "stop": 1795822270.6175365,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__reconcile",
+                "status": "passed",
+                "duration": 1.0178417330171214,
+                "start": 1795822270.620009,
+                "stop": 1795822271.6394432,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__suites_and_prices",
+                "status": "passed",
+                "duration": 0.15961060099652968,
+                "start": 1795822271.6414473,
+                "stop": 1795822271.8016126,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_admin_routes_still_answer_on_production__usage",
+                "status": "passed",
+                "duration": 0.4270044000004418,
+                "start": 1795822271.8046618,
+                "stop": 1795822272.2326002,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_history_totals.py::test_running_jobs_are_aws_jobs_and_the_books_balance",
+                "status": "passed",
+                "duration": 0.11278638200019486,
+                "start": 1795822272.2337868,
+                "stop": 1795822272.3477707,
+                "retries": 0,
+                "file_path": "test_history_totals.py"
+            },
+            {
+                "name": "test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2025_11",
+                "status": "passed",
+                "duration": 1.3121505260060076,
+                "start": 1795822272.3488388,
+                "stop": 1795822273.6614358,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2025_12",
+                "status": "passed",
+                "duration": 1.2081134879990714,
+                "start": 1795822273.6621099,
+                "stop": 1795822274.8707976,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_01",
+                "status": "passed",
+                "duration": 1.154963726978167,
+                "start": 1795822274.8711734,
+                "stop": 1795822276.0270681,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_02",
+                "status": "passed",
+                "duration": 1.1853717410122044,
+                "start": 1795822276.028464,
+                "stop": 1795822277.2142577,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_03",
+                "status": "passed",
+                "duration": 1.1218631839874433,
+                "start": 1795822277.2147882,
+                "stop": 1795822278.3370728,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_journal.py::test_a_month_with_other_vendors_is_version_2",
+                "status": "passed",
+                "duration": 4.244954408000922,
+                "start": 1795822278.3380475,
+                "stop": 1795822282.5835268,
+                "retries": 0,
+                "file_path": "test_journal.py"
+            },
+            {
+                "name": "test_journal.py::test_vendor_lines_follow_the_cost_figures_in_order",
+                "status": "passed",
+                "duration": 0.0021746620041085407,
+                "start": 1795822282.58536,
+                "stop": 1795822282.5880115,
+                "retries": 0,
+                "file_path": "test_journal.py"
+            },
+            {
+                "name": "test_journal.py::test_baseten_and_fireworks_lines_to_the_cent",
+                "status": "passed",
+                "duration": 0.0021343859989428893,
+                "start": 1795822282.5888813,
+                "stop": 1795822282.591617,
+                "retries": 0,
+                "file_path": "test_journal.py"
+            },
+            {
+                "name": "test_journal.py::test_version_2_csv_has_a_provider_column_at_the_end",
+                "status": "passed",
+                "duration": 0.7058981890004361,
+                "start": 1795822282.592109,
+                "stop": 1795822283.298684,
+                "retries": 0,
+                "file_path": "test_journal.py"
+            },
+            {
+                "name": "test_journal.py::test_other_months_stay_version_1_beside_a_version_2_month",
+                "status": "passed",
+                "duration": 0.46869949699612334,
+                "start": 1795822283.2990794,
+                "stop": 1795822283.7684298,
+                "retries": 0,
+                "file_path": "test_journal.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_running_job_describes_its_provider__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 1.3004274389822967,
+                "start": 1795822283.7692113,
+                "stop": 1795822285.0715454,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_running_job_describes_its_provider__baseten_reasoning_xl",
+                "status": "passed",
+                "duration": 1.2953444040031172,
+                "start": 1795822285.0732071,
+                "stop": 1795822286.369283,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_running_job_describes_its_provider__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 1.6360526719945483,
+                "start": 1795822286.3704197,
+                "stop": 1795822288.0072117,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_running_job_describes_its_provider__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 1.269433885012404,
+                "start": 1795822288.0082996,
+                "stop": 1795822289.2786865,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_aws_jobs_say_aws",
+                "status": "passed",
+                "duration": 0.9335318520024884,
+                "start": 1795822289.2801542,
+                "stop": 1795822290.2143345,
+                "retries": 0,
+                "file_path": "test_lifecycle.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_history_is_aws_history",
+                "status": "passed",
+                "duration": 0.27106220401765313,
+                "start": 1795822290.2154403,
+                "stop": 1795822290.4871037,
+                "retries": 0,
+                "file_path": "test_lifecycle.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_admin_evaluation_cancel",
+                "status": "passed",
+                "duration": 0.6397542669874383,
+                "start": 1795822290.4879122,
+                "stop": 1795822291.1283815,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_cli_evaluation_cancel",
+                "status": "passed",
+                "duration": 1.3790503240015823,
+                "start": 1795822291.1297314,
+                "stop": 1795822292.5093188,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_cli_job_complete",
+                "status": "passed",
+                "duration": 1.329829084002995,
+                "start": 1795822292.510762,
+                "stop": 1795822293.8412926,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_complete",
+                "status": "passed",
+                "duration": 0.7154461659956723,
+                "start": 1795822293.842594,
+                "stop": 1795822294.5588715,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_customer_cancel",
+                "status": "passed",
+                "duration": 0.7505408930010162,
+                "start": 1795822294.5619593,
+                "stop": 1795822295.3131206,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_fail",
+                "status": "passed",
+                "duration": 0.8233416000002762,
+                "start": 1795822295.3158526,
+                "stop": 1795822296.1397548,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_job_cancel",
+                "status": "passed",
+                "duration": 0.6465040240000235,
+                "start": 1795822296.1411705,
+                "stop": 1795822296.7883813,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_result",
+                "status": "passed",
+                "duration": 0.7182035479927436,
+                "start": 1795822296.7898507,
+                "stop": 1795822297.5088189,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_time_limit",
+                "status": "passed",
+                "duration": 0.8062693730025785,
+                "start": 1795822297.5102143,
+                "stop": 1795822298.3170233,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_admin_evaluation_cancel",
+                "status": "passed",
+                "duration": 0.6691061959863873,
+                "start": 1795822298.319089,
+                "stop": 1795822298.9894161,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_cli_evaluation_cancel",
+                "status": "passed",
+                "duration": 1.6238751850032713,
+                "start": 1795822298.9923975,
+                "stop": 1795822300.6170475,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_cli_job_complete",
+                "status": "passed",
+                "duration": 1.5076130450179335,
+                "start": 1795822300.6200316,
+                "stop": 1795822302.128268,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_complete",
+                "status": "passed",
+                "duration": 1.0139644519804278,
+                "start": 1795822302.1294396,
+                "stop": 1795822303.1440089,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_customer_cancel",
+                "status": "passed",
+                "duration": 0.7421104940003715,
+                "start": 1795822303.1454544,
+                "stop": 1795822303.8884342,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_fail",
+                "status": "passed",
+                "duration": 0.8570301669969922,
+                "start": 1795822303.8900094,
+                "stop": 1795822304.7477074,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_job_cancel",
+                "status": "passed",
+                "duration": 0.8390998060058337,
+                "start": 1795822304.7489893,
+                "stop": 1795822305.5887196,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_result",
+                "status": "passed",
+                "duration": 0.7865824710170273,
+                "start": 1795822305.5900311,
+                "stop": 1795822306.3774137,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_time_limit",
+                "status": "passed",
+                "duration": 0.7334459389967378,
+                "start": 1795822306.378836,
+                "stop": 1795822307.113382,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_cli_scheduler_starts_and_ends_jobs_on_other_providers__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 3.170514263023506,
+                "start": 1795822307.116905,
+                "stop": 1795822310.288199,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_cli_scheduler_starts_and_ends_jobs_on_other_providers__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 3.1810438279935624,
+                "start": 1795822310.290548,
+                "stop": 1795822313.4721985,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 1.1711618560075294,
+                "start": 1795822313.4742553,
+                "stop": 1795822314.6461182,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__baseten_reasoning_xl",
+                "status": "passed",
+                "duration": 1.0357273400004487,
+                "start": 1795822314.647826,
+                "stop": 1795822315.6848793,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 0.9888069839944365,
+                "start": 1795822315.6873646,
+                "stop": 1795822316.676915,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 1.0078056089987513,
+                "start": 1795822316.678551,
+                "stop": 1795822317.6874733,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_retry_after_a_loss_is_placed_by_the_rules__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 1.1263654429931194,
+                "start": 1795822317.6890502,
+                "stop": 1795822318.8164825,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_retry_after_a_loss_is_placed_by_the_rules__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 1.0972982649982441,
+                "start": 1795822318.8183162,
+                "stop": 1795822319.9164352,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_only_the_job_that_lost_a_gpu_fails",
+                "status": "passed",
+                "duration": 2.5920498549821787,
+                "start": 1795822319.917836,
+                "stop": 1795822322.5104973,
+                "retries": 0,
+                "file_path": "test_lifecycle.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 2.954155522005749,
+                "start": 1795822322.511971,
+                "stop": 1795822325.4668255,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__baseten_reasoning_xl",
+                "status": "passed",
+                "duration": 2.984029578001355,
+                "start": 1795822325.4687202,
+                "stop": 1795822328.4538174,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 3.0813740029989276,
+                "start": 1795822328.455085,
+                "stop": 1795822331.5369818,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 3.0933774119912414,
+                "start": 1795822331.5377314,
+                "stop": 1795822334.6318557,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_instance_events_carry_the_providers_slug__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 3.9121303879946936,
+                "start": 1795822334.6331904,
+                "stop": 1795822338.5469177,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_instance_events_carry_the_providers_slug__baseten_reasoning_xl",
+                "status": "passed",
+                "duration": 3.940050794990384,
+                "start": 1795822338.5483606,
+                "stop": 1795822342.4909983,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_instance_events_carry_the_providers_slug__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 4.230666451025172,
+                "start": 1795822342.493971,
+                "stop": 1795822346.7248664,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_instance_events_carry_the_providers_slug__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 4.743991384995752,
+                "start": 1795822346.7265816,
+                "stop": 1795822351.4713538,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_event_names_the_lost_gpu__baseten_swe_long_horizon",
+                "status": "passed",
+                "duration": 3.364583924980252,
+                "start": 1795822351.4725041,
+                "stop": 1795822354.8378465,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_event_names_the_lost_gpu__baseten_reasoning_xl",
+                "status": "passed",
+                "duration": 2.868066365015693,
+                "start": 1795822354.8388665,
+                "stop": 1795822357.7076862,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_event_names_the_lost_gpu__fireworks_agentic_browse",
+                "status": "passed",
+                "duration": 2.471642514981795,
+                "start": 1795822357.7088194,
+                "stop": 1795822360.1809275,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_lost_event_names_the_lost_gpu__fireworks_vision_quick",
+                "status": "passed",
+                "duration": 2.364355080004316,
+                "start": 1795822360.1818767,
+                "stop": 1795822362.54734,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_lifecycle.py::test_aws_keeps_its_event_names",
+                "status": "passed",
+                "duration": 2.5030327789863804,
+                "start": 1795822362.5483599,
+                "stop": 1795822365.0518725,
+                "retries": 0,
+                "file_path": "test_lifecycle.py"
+            },
+            {
+                "name": "test_migration.py::test_downgrade_restores_schema_and_data",
+                "status": "passed",
+                "duration": 3.375996500995825,
+                "start": 1795822365.0528514,
+                "stop": 1795822368.4293802,
+                "retries": 0,
+                "file_path": "test_migration.py"
+            },
+            {
+                "name": "test_migration.py::test_upgrade_downgrade_upgrade",
+                "status": "passed",
+                "duration": 5.762343122987659,
+                "start": 1795822368.4297178,
+                "stop": 1795822374.1926656,
+                "retries": 0,
+                "file_path": "test_migration.py"
+            },
+            {
+                "name": "test_migration.py::test_downgrade_after_aws_only_activity",
+                "status": "passed",
+                "duration": 5.476398717000848,
+                "start": 1795822374.1946273,
+                "stop": 1795822379.6755795,
+                "retries": 0,
+                "file_path": "test_migration.py"
+            },
+            {
+                "name": "test_migration.py::test_seed_still_builds_the_same_history",
+                "status": "passed",
+                "duration": 47.9259362629964,
+                "start": 1795822379.6763897,
+                "stop": 1795822427.6027331,
+                "retries": 0,
+                "file_path": "test_migration.py",
+                "tags": [
+                    "slow"
+                ]
+            },
+            {
+                "name": "test_placement.py::test_cheaper_provider_is_chosen_over_aws",
+                "status": "passed",
+                "duration": 0.8357107880146941,
+                "start": 1795822427.6055155,
+                "stop": 1795822428.442144,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_aws_is_chosen_when_it_is_cheaper",
+                "status": "passed",
+                "duration": 0.9206983629992465,
+                "start": 1795822428.4460576,
+                "stop": 1795822429.3677168,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_overflow_goes_to_the_next_cheapest",
+                "status": "passed",
+                "duration": 2.132120975002181,
+                "start": 1795822429.369145,
+                "stop": 1795822431.5021865,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_three_providers_are_ordered_by_price",
+                "status": "passed",
+                "duration": 0.9877737260103459,
+                "start": 1795822431.5038323,
+                "stop": 1795822432.492461,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_price_tie_goes_to_the_slug_that_sorts_first",
+                "status": "passed",
+                "duration": 0.9473243029933656,
+                "start": 1795822432.4971485,
+                "stop": 1795822433.4453132,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_price_is_compared_per_gpu_not_per_job",
+                "status": "passed",
+                "duration": 1.0158827709965408,
+                "start": 1795822433.4471776,
+                "stop": 1795822434.4638007,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_provider_without_a_price_is_not_a_candidate",
+                "status": "passed",
+                "duration": 0.7795726309996098,
+                "start": 1795822434.465936,
+                "stop": 1795822435.2475476,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_price_that_starts_in_the_future_does_not_count",
+                "status": "passed",
+                "duration": 0.6291341520118294,
+                "start": 1795822435.2490811,
+                "stop": 1795822435.8791463,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_gpu_type_a_provider_does_not_offer",
+                "status": "passed",
+                "duration": 1.8876146040129242,
+                "start": 1795822435.8812082,
+                "stop": 1795822437.7698927,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_free_quota_is_not_added_up_across_providers",
+                "status": "passed",
+                "duration": 1.30197691101057,
+                "start": 1795822437.7726614,
+                "stop": 1795822439.0762334,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_waiting_job_holds_up_its_gpu_type_only",
+                "status": "passed",
+                "duration": 1.848314303002553,
+                "start": 1795822439.0789063,
+                "stop": 1795822440.9283648,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_refusal_falls_through_to_the_next_candidate",
+                "status": "passed",
+                "duration": 0.7588410899916198,
+                "start": 1795822440.9295216,
+                "stop": 1795822441.6891055,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_refusal_by_aws_falls_through_to_fireworks",
+                "status": "passed",
+                "duration": 0.902981865016045,
+                "start": 1795822441.6905148,
+                "stop": 1795822442.5945387,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_all_candidates_refusing_is_one_attempt__aws_refuses_last",
+                "status": "passed",
+                "duration": 1.1701478330069222,
+                "start": 1795822442.5956707,
+                "stop": 1795822443.766374,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_placement.py::test_all_candidates_refusing_is_one_attempt__baseten_refuses_last",
+                "status": "passed",
+                "duration": 1.3422009549831273,
+                "start": 1795822443.7684474,
+                "stop": 1795822445.1113794,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_placement.py::test_refused_shard_is_retried_and_placed_by_the_rules",
+                "status": "passed",
+                "duration": 2.1674575230135815,
+                "start": 1795822445.1132464,
+                "stop": 1795822447.2815628,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_fireworks_region_is_the_one_with_fewest_live_nodes",
+                "status": "passed",
+                "duration": 1.6698001960030524,
+                "start": 1795822447.283169,
+                "stop": 1795822448.9535666,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_fireworks_regions_balance_within_one_scheduler_pass",
+                "status": "passed",
+                "duration": 0.5972941660147626,
+                "start": 1795822448.9554121,
+                "stop": 1795822449.5534542,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_fireworks_regions_are_counted_per_accelerator",
+                "status": "passed",
+                "duration": 1.2533605939970585,
+                "start": 1795822449.5546558,
+                "stop": 1795822450.8087502,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_submission_needs_one_provider_big_enough",
+                "status": "passed",
+                "duration": 2.10209129100258,
+                "start": 1795822450.8096786,
+                "stop": 1795822452.9126217,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_submission_does_not_need_aws_quota",
+                "status": "passed",
+                "duration": 0.35608609100745525,
+                "start": 1795822452.9136894,
+                "stop": 1795822453.2704146,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_placement.py::test_first_tick_moves_the_seeded_backlog_to_the_new_providers",
+                "status": "passed",
+                "duration": 4.000377249001758,
+                "start": 1795822453.271156,
+                "stop": 1795822457.272288,
+                "retries": 0,
+                "file_path": "test_placement.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_the_month_is_as_the_tests_describe_it",
+                "status": "passed",
+                "duration": 1.6998012920084875,
+                "start": 1795822457.2747285,
+                "stop": 1795822458.9754388,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_providers_invoice_is_imported_in_its_own_format__baseten",
+                "status": "passed",
+                "duration": 1.8439862560044276,
+                "start": 1795822458.9766958,
+                "stop": 1795822460.8213344,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_providers_invoice_is_imported_in_its_own_format__fireworks",
+                "status": "passed",
+                "duration": 2.4441592329967534,
+                "start": 1795822460.8222032,
+                "stop": 1795822463.267155,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_one_bill_per_provider_and_month",
+                "status": "passed",
+                "duration": 0.6602240049978718,
+                "start": 1795822463.2682652,
+                "stop": 1795822463.9296896,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__unknown_line_type",
+                "status": "passed",
+                "duration": 0.25003347599704284,
+                "start": 1795822463.9315434,
+                "stop": 1795822464.1824608,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__sku_of_another_provider",
+                "status": "passed",
+                "duration": 0.202107564007747,
+                "start": 1795822464.183519,
+                "stop": 1795822464.3862586,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__same_replica_twice",
+                "status": "passed",
+                "duration": 0.23582576001354028,
+                "start": 1795822464.3872094,
+                "stop": 1795822464.6240184,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__a_line_of_another_month",
+                "status": "passed",
+                "duration": 0.2199615870049456,
+                "start": 1795822464.625042,
+                "stop": 1795822464.8459804,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__no_total",
+                "status": "passed",
+                "duration": 0.2809500260045752,
+                "start": 1795822464.8476806,
+                "stop": 1795822465.1307206,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__total_not_last",
+                "status": "passed",
+                "duration": 0.28620802200748585,
+                "start": 1795822465.1326952,
+                "stop": 1795822465.4195564,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__total_not_the_sum",
+                "status": "passed",
+                "duration": 0.24440938601037487,
+                "start": 1795822465.4207182,
+                "stop": 1795822465.6659837,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__unknown_item",
+                "status": "passed",
+                "duration": 0.21022709102544468,
+                "start": 1795822465.6670334,
+                "stop": 1795822465.8779786,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__accelerator_of_another_provider",
+                "status": "passed",
+                "duration": 0.2134379859926412,
+                "start": 1795822465.8786864,
+                "stop": 1795822466.093233,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__region_fireworks_does_not_have",
+                "status": "passed",
+                "duration": 0.2423075850092573,
+                "start": 1795822466.0941103,
+                "stop": 1795822466.3371491,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__same_node_twice",
+                "status": "passed",
+                "duration": 0.2394351970142452,
+                "start": 1795822466.3385317,
+                "stop": 1795822466.578738,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__a_line_of_another_month",
+                "status": "passed",
+                "duration": 0.2683887320163194,
+                "start": 1795822466.5808825,
+                "stop": 1795822466.8500743,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__no_total",
+                "status": "passed",
+                "duration": 0.22678670300228987,
+                "start": 1795822466.8521807,
+                "stop": 1795822467.0796494,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__total_not_the_sum",
+                "status": "passed",
+                "duration": 0.5229586860077688,
+                "start": 1795822467.0807493,
+                "stop": 1795822467.6047227,
+                "retries": 0,
+                "file_path": "harness.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_file_in_another_providers_format_is_refused",
+                "status": "passed",
+                "duration": 0.4641029500053264,
+                "start": 1795822467.605526,
+                "stop": 1795822468.0708272,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_the_baseten_invoice_reconciles",
+                "status": "passed",
+                "duration": 2.2729283559892792,
+                "start": 1795822468.0722628,
+                "stop": 1795822470.3459148,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_the_fireworks_invoice_reconciles",
+                "status": "passed",
+                "duration": 0.22875849300180562,
+                "start": 1795822470.347161,
+                "stop": 1795822470.5764828,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_runs_and_reads_are_per_provider_and_default_to_aws",
+                "status": "passed",
+                "duration": 0.6277710220019799,
+                "start": 1795822470.5770607,
+                "stop": 1795822471.2054248,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_baseten_line_more_than_a_cent_out_is_drift",
+                "status": "passed",
+                "duration": 3.8756870009965496,
+                "start": 1795822471.2073567,
+                "stop": 1795822475.0836277,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_lines_only_one_side_has",
+                "status": "passed",
+                "duration": 3.073402306996286,
+                "start": 1795822475.084903,
+                "stop": 1795822478.1588404,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_a_credit_is_never_a_finding",
+                "status": "passed",
+                "duration": 0.21752141001343261,
+                "start": 1795822478.1601624,
+                "stop": 1795822478.3785229,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_reconcile_providers.py::test_reconcile_commands_take_a_provider",
+                "status": "passed",
+                "duration": 8.710029895009939,
+                "start": 1795822478.3804972,
+                "stop": 1795822487.091265,
+                "retries": 0,
+                "file_path": "test_reconcile_providers.py"
+            },
+            {
+                "name": "test_site_health.py::test_sites_of_all_three_providers_are_listed",
+                "status": "passed",
+                "duration": 2.6320193849969655,
+                "start": 1795822487.0924568,
+                "stop": 1795822489.7250543,
+                "retries": 0,
+                "file_path": "test_site_health.py"
+            },
+            {
+                "name": "test_site_health.py::test_an_unhealthy_provider_goes_behind_the_healthy_ones",
+                "status": "passed",
+                "duration": 2.7994087109836983,
+                "start": 1795822489.7266347,
+                "stop": 1795822492.5267975,
+                "retries": 0,
+                "file_path": "test_site_health.py"
+            },
+            {
+                "name": "test_site_health.py::test_fireworks_keeps_out_of_a_region_that_is_losing_nodes",
+                "status": "passed",
+                "duration": 3.08185086400772,
+                "start": 1795822492.5288994,
+                "stop": 1795822495.6130106,
+                "retries": 0,
+                "file_path": "test_site_health.py"
+            },
+            {
+                "name": "test_totals.py::test_costs_by_provider_splits_the_month",
+                "status": "passed",
+                "duration": 0.034042022001813166,
+                "start": 1795822495.6163402,
+                "stop": 1795822495.6509979,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_costs_by_month_is_the_total_across_providers",
+                "status": "passed",
+                "duration": 0.6755836619995534,
+                "start": 1795822495.6518543,
+                "stop": 1795822496.3278317,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_costs_by_instance_type_has_a_row_per_sku",
+                "status": "passed",
+                "duration": 0.6373596100020222,
+                "start": 1795822496.3282037,
+                "stop": 1795822496.9664564,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_margin_counts_every_providers_cost",
+                "status": "passed",
+                "duration": 0.2584372140117921,
+                "start": 1795822496.9671757,
+                "stop": 1795822497.2263618,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_usage_summary_is_per_gpu_type_and_sku",
+                "status": "passed",
+                "duration": 0.09660430101212114,
+                "start": 1795822497.226916,
+                "stop": 1795822497.3244894,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_aws_spend_report_stays_aws_only",
+                "status": "passed",
+                "duration": 0.6958292469935259,
+                "start": 1795822497.3255353,
+                "stop": 1795822498.0217717,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_fleet_stays_ec2_only",
+                "status": "passed",
+                "duration": 1.1648039810097544,
+                "start": 1795822498.022144,
+                "stop": 1795822499.1873887,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_job_outcomes_report_covers_all_providers",
+                "status": "passed",
+                "duration": 0.6349340049928287,
+                "start": 1795822499.187864,
+                "stop": 1795822499.8231606,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_fleet_utilisation_report_covers_all_providers",
+                "status": "passed",
+                "duration": 0.7441772910096915,
+                "start": 1795822499.8237183,
+                "stop": 1795822500.56854,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_capacity_and_quota_routes_show_totals",
+                "status": "passed",
+                "duration": 0.2537063039926579,
+                "start": 1795822500.5692148,
+                "stop": 1795822500.8233392,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_quota_show_shows_totals_and_the_aws_instance_type",
+                "status": "passed",
+                "duration": 1.1066644499951508,
+                "start": 1795822500.823971,
+                "stop": 1795822501.9311888,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_capacity_headroom_report_sums_quota_without_double_counting",
+                "status": "passed",
+                "duration": 0.9264277310139732,
+                "start": 1795822501.9320903,
+                "stop": 1795822502.859234,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_queue_wait_report_sums_quota_without_double_counting",
+                "status": "passed",
+                "duration": 0.9435442449903348,
+                "start": 1795822502.8598514,
+                "stop": 1795822503.8038988,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_fleet_utilisation_report_sums_quota_without_double_counting",
+                "status": "passed",
+                "duration": 1.043643669996527,
+                "start": 1795822503.8044646,
+                "stop": 1795822504.8490815,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_job_outcomes_and_aws_spend_do_not_change_with_quota",
+                "status": "passed",
+                "duration": 1.693219961001887,
+                "start": 1795822504.8502836,
+                "stop": 1795822506.5443826,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_legacy_quota_route_sets_aws_quota",
+                "status": "passed",
+                "duration": 0.4512261280033272,
+                "start": 1795822506.5454433,
+                "stop": 1795822506.9972582,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_quota_set_command_sets_aws_quota",
+                "status": "passed",
+                "duration": 1.6337579440005356,
+                "start": 1795822506.998355,
+                "stop": 1795822508.6325352,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_import_quota_sets_aws_quota",
+                "status": "passed",
+                "duration": 0.9922295639989898,
+                "start": 1795822508.6333895,
+                "stop": 1795822509.6262715,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            },
+            {
+                "name": "test_totals.py::test_legacy_quota_floor_ignores_other_providers_use",
+                "status": "passed",
+                "duration": 1.4520858350151684,
+                "start": 1795822509.6270308,
+                "stop": 1795822511.080508,
+                "retries": 0,
+                "file_path": "test_totals.py"
+            }
+        ]
+    }
+}

@@ -1,0 +1,7 @@
+# Local runner for the three Harbor tasks; app dependencies live in each image.
+[project]
+name = "long-horizon-harbor-coding-tasks"
+version = "0.1.0"
+description = "Three long-horizon software engineering tasks with evaluation evidence"
+requires-python = ">=3.12,<3.14"
+dependencies = ["harbor==0.26.0"]

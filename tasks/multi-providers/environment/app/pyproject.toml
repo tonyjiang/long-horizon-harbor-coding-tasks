@@ -1,0 +1,13 @@
+[project]
+name = "plentiful"
+version = "0.9.4"
+description = "Plentiful.ai control plane: evaluations, the GPU jobs behind them, billing and costs."
+requires-python = ">=3.12"
+dependencies = ["flask>=3.0", "click>=8.1", "pyyaml>=6.0"]
+
+[project.scripts]
+plentiful = "plentiful.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: seeds the whole four-month history; about half a minute in all"]

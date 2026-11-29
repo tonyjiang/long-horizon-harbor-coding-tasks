@@ -1,0 +1,1563 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /tests
+configfile: pytest.ini
+plugins: json-ctrf-0.3.5
+collecting ... collected 716 items
+
+test_active_seats.py::test_req195_a_seat_day_needs_a_used_key PASSED     [  0%]
+test_active_seats.py::test_req197_the_day_runs_from_midnight_to_midnight PASSED [  0%]
+test_active_seats.py::test_req198_every_answer_but_401_is_use PASSED     [  0%]
+test_active_seats.py::test_req199_a_request_refused_for_suspension_is_use PASSED [  0%]
+test_active_seats.py::test_req200_a_401_is_never_use PASSED              [  0%]
+test_active_seats.py::test_req201_nothing_an_operator_does_is_use PASSED [  0%]
+test_active_seats.py::test_req202_any_of_the_members_keys_one_seat_day_a_day PASSED [  0%]
+test_active_seats.py::test_req203_the_role_at_midnight_is_charged PASSED [  1%]
+test_active_seats.py::test_req204_the_seats_request_is_not_in_its_own_answer PASSED [  1%]
+test_active_seats.py::test_req205_used_seat_days_reach_margin_and_journal PASSED [  1%]
+test_active_seats.py::test_req206_an_account_with_use_and_no_trials_gets_seat_lines_alone PASSED [  1%]
+test_active_seats.py::test_req207_the_admin_report_counts_used_days PASSED [  1%]
+test_active_seats.py::test_req049_request_log_rows_name_the_member_whatever_the_answer PASSED [  1%]
+test_active_seats.py::test_req208_unused_seats_still_raise_the_limit PASSED [  1%]
+test_active_seats.py::test_req196_march_is_charged_without_regard_to_use PASSED [  2%]
+test_active_seats.py::test_req210_production_april_has_only_the_verifiers_use PASSED [  2%]
+test_admin_cli.py::test_req003_owner_email_is_the_owner_now_wherever_an_account_is_shown PASSED [  2%]
+test_admin_cli.py::test_req004_receivables_name_whom_an_invoice_would_be_addressed_to PASSED [  2%]
+test_admin_cli.py::test_req005_api_key_is_the_owners_earliest_working_key PASSED [  2%]
+test_admin_cli.py::test_req005_api_key_follows_the_owner_through_a_transfer PASSED [  2%]
+test_admin_cli.py::test_req006_the_old_door_creates_account_owner_and_first_key__admin_route PASSED [  2%]
+test_admin_cli.py::test_req006_the_old_door_creates_account_owner_and_first_key__cli PASSED [  3%]
+test_admin_cli.py::test_req009_customer_routes_say_nothing_about_jobs_gpus_or_cost PASSED [  3%]
+test_admin_cli.py::test_req071_admin_team_shows_everything_about_one_account PASSED [  3%]
+test_admin_cli.py::test_req072_admin_member_routes_do_what_the_owners_do PASSED [  3%]
+test_admin_cli.py::test_req072_admin_member_routes_make_the_same_checks PASSED [  3%]
+test_admin_cli.py::test_req072_admin_transfer_and_cap_answer_as_the_team_route PASSED [  3%]
+test_admin_cli.py::test_req072_admin_transfer_checks_the_member PASSED   [  3%]
+test_admin_cli.py::test_req073_admin_issues_and_revokes_keys PASSED      [  4%]
+test_admin_cli.py::test_req075_an_unknown_account_is_not_found_on_every_team_route PASSED [  4%]
+test_admin_cli.py::test_req075_team_routes_need_the_admin_token PASSED   [  4%]
+test_admin_cli.py::test_req076_member_commands_print_the_api_objects PASSED [  4%]
+test_admin_cli.py::test_req076_account_commands_print_the_account PASSED [  4%]
+test_admin_cli.py::test_req076_key_commands PASSED                       [  4%]
+test_admin_cli.py::test_req076_commands_the_api_would_refuse_fail_and_change_nothing PASSED [  4%]
+test_admin_cli.py::test_req077_import_members_adds_moves_and_updates PASSED [  5%]
+test_admin_cli.py::test_req077_import_members_is_all_or_nothing_with_line_numbers PASSED [  5%]
+test_admin_cli.py::test_req077_import_members_dry_run_imports_nothing PASSED [  5%]
+test_admin_cli.py::test_req078_member_spend_is_listed_with_its_columns PASSED [  5%]
+test_admin_cli.py::test_req078_member_spend_on_seeded_history_is_each_accounts_owner__2025_11 PASSED [  5%]
+test_admin_cli.py::test_req078_member_spend_on_seeded_history_is_each_accounts_owner__2026_01 PASSED [  5%]
+test_admin_cli.py::test_req078_member_spend_on_seeded_history_is_each_accounts_owner__2026_02 PASSED [  5%]
+test_admin_cli.py::test_req078_member_spend_groups_by_ordering_member_and_operator PASSED [  6%]
+test_admin_cli.py::test_req079_team_changes_are_recorded_in_the_event_log PASSED [  6%]
+test_admin_cli.py::test_req079_the_same_changes_by_an_owner_are_recorded_too PASSED [  6%]
+test_contacts.py::test_req187_with_one_member_per_account_the_file_is_v1_as_today PASSED [  6%]
+test_contacts.py::test_req188_a_second_member_anywhere_makes_the_whole_file_v2 PASSED [  6%]
+test_contacts.py::test_req188_an_account_that_has_had_a_second_member_stays_v2 PASSED [  6%]
+test_contacts.py::test_req188_the_v2_file_validates_against_contacts_v2_json PASSED [  6%]
+test_contacts.py::test_req189_v2_figures_are_still_the_months_trials PASSED [  6%]
+test_contacts.py::test_req189_seats_are_not_in_charge_usd PASSED         [  7%]
+test_contacts.py::test_req190_the_v2_csv_has_a_row_per_account_and_contact PASSED [  7%]
+test_contacts.py::test_req191_routes_commands_and_the_export_record_are_as_today PASSED [  7%]
+test_frozen_flows.py::test_req002_session_plays_out_as_before__customer_session PASSED [  7%]
+test_frozen_flows.py::test_req002_session_plays_out_as_before__integrations_session PASSED [  7%]
+test_frozen_flows.py::test_req002_session_plays_out_as_before__invoicing_session PASSED [  7%]
+test_frozen_flows.py::test_req002_session_plays_out_as_before__operator_session PASSED [  7%]
+test_frozen_flows.py::test_req002_the_only_new_outbox_rows_are_invoice_emails PASSED [  8%]
+test_frozen_surface.py::test_req001_upgrade_adds_migrations_after_the_last_existing_one PASSED [  8%]
+test_frozen_surface.py::test_req001_upgrade_twice_has_nothing_left_to_apply PASSED [  8%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__accounts PASSED [  8%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__aws_prices PASSED [  8%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__commitments_budgets PASSED [  8%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__costs PASSED [  8%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__credits PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__evaluations_detail PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__evaluations_list PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__fleet PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__gpu_types_capacity_quota PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__integrations PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__invoices PASSED [  9%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__jobs_detail PASSED [ 10%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__jobs_list PASSED [ 10%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__margin PASSED [ 10%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__reconcile PASSED [ 10%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__suites_and_prices PASSED [ 10%]
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__usage PASSED [ 10%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__1 PASSED [ 10%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__2 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__3 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__4 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__5 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__6 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__7 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__8 PASSED [ 11%]
+test_frozen_surface.py::test_req001_customer_routes_answer_as_before__9 PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__account PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__aws_price PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__budget PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__commitment PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__cost PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__credit PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__db PASSED [ 12%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__digest PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__discount PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__evaluation PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__events_tail PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__export PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__fleet PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__invoice PASSED [ 13%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__job PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__margin PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__outbox_list PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__outbox_show PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__price PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__quota PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__ratelimit PASSED [ 14%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__reconcile PASSED [ 15%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__report PASSED [ 15%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__suite PASSED [ 15%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__webhook PASSED [ 15%]
+test_frozen_surface.py::test_req001_cli_commands_answer_as_before__zone PASSED [ 15%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__aws_spend PASSED [ 15%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__aws_spend_p_start_2025_11_01 PASSED [ 15%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__budget_burn PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__capacity_headroom PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__commitment_utilisation PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__fleet_utilisation PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20 PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_cost_audit PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_outcomes PASSED [ 16%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_outcomes_p_start_2025_11_01 PASSED [ 17%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_outcomes_p_start_2026_01_01_p_end_2026_02_01 PASSED [ 17%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__queue_wait PASSED [ 17%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__queue_wait_p_start_2025_11_01_p_slow_after_s_600 PASSED [ 17%]
+test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__zone_health PASSED [ 17%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__admin_get_routes PASSED [ 17%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__customer_routes_for_every_role PASSED [ 17%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_command_answers PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__reports_keep_their_columns PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__commands_keep_their_fields PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_invoice_adds_up PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__the_seat_lines PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__invoice_states PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_list_shows_every_invoice PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__receivables PASSED [ 18%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__margin PASSED      [ 19%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__journal PASSED     [ 19%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__seats_reports_match_invoices PASSED [ 19%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__contacts PASSED    [ 19%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__invoice_mail_and_events PASSED [ 19%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__credit_balances PASSED [ 19%]
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__digest_and_feed PASSED [ 19%]
+test_frozen_multi_users.py::test_req211_frozen_under_multi_users__lines_are_in_position_order PASSED [ 20%]
+test_keys.py::test_req024_key_object_and_fingerprint PASSED              [ 20%]
+test_keys.py::test_req024_the_account_key_has_its_fingerprint PASSED     [ 20%]
+test_keys.py::test_req025_the_secret_is_shown_once PASSED                [ 20%]
+test_keys.py::test_req026_an_unknown_key_is_unauthenticated PASSED       [ 20%]
+test_keys.py::test_req026_a_revoked_key_is_unauthenticated PASSED        [ 20%]
+test_keys.py::test_req026_a_key_of_a_member_with_no_role_is_unauthenticated PASSED [ 20%]
+test_keys.py::test_req027_a_working_key_on_a_suspended_account_is_forbidden_as_today PASSED [ 21%]
+test_keys.py::test_req027_a_working_key_whose_role_is_not_allowed_is_forbidden PASSED [ 21%]
+test_keys.py::test_req028_a_key_stops_at_its_expiry PASSED               [ 21%]
+test_keys.py::test_req028_an_expiry_in_the_past_is_refused PASSED        [ 21%]
+test_keys.py::test_req028_a_revoked_key_past_its_expiry_is_revoked PASSED [ 21%]
+test_keys.py::test_req030_a_key_is_for_the_caller_by_default PASSED      [ 21%]
+test_keys.py::test_req030_the_owner_may_issue_a_key_for_any_active_member PASSED [ 21%]
+test_keys.py::test_req030_others_may_not_issue_a_key_for_another_member__billing PASSED [ 22%]
+test_keys.py::test_req030_others_may_not_issue_a_key_for_another_member__engineer PASSED [ 22%]
+test_keys.py::test_req030_others_may_not_issue_a_key_for_another_member__read_only PASSED [ 22%]
+test_keys.py::test_req031_a_member_revokes_their_own_key PASSED          [ 22%]
+test_keys.py::test_req031_the_owner_revokes_anyones_key PASSED           [ 22%]
+test_keys.py::test_req031_a_key_that_is_not_the_callers_to_revoke_is_not_found__billing PASSED [ 22%]
+test_keys.py::test_req031_a_key_that_is_not_the_callers_to_revoke_is_not_found__engineer PASSED [ 22%]
+test_keys.py::test_req031_a_key_that_is_not_the_callers_to_revoke_is_not_found__read_only PASSED [ 23%]
+test_keys.py::test_req031_revoking_a_dead_key_changes_nothing PASSED     [ 23%]
+test_keys.py::test_req031_a_key_may_revoke_itself PASSED                 [ 23%]
+test_keys.py::test_req032_listing_keys_own_or_all_by_id_whatever_their_status PASSED [ 23%]
+test_keys.py::test_req033_every_key_of_a_member_acts_as_that_member PASSED [ 23%]
+test_keys_v2.py::test_req158_chain_two_members_retries_make_one_evaluation PASSED [ 23%]
+test_keys_v2.py::test_req159_an_engineer_is_answered_with_an_evaluation_they_cannot_see PASSED [ 23%]
+test_keys_v2.py::test_req158_any_key_of_any_member_replays PASSED        [ 24%]
+test_keys_v2.py::test_req160_a_different_body_is_refused_whoever_sends_it PASSED [ 24%]
+test_keys_v2.py::test_req161_a_role_that_may_not_order_is_refused_before_idempotency PASSED [ 24%]
+test_keys_v2.py::test_req163_chain_adding_seats_raises_the_limit_from_the_next_day PASSED [ 24%]
+test_keys_v2.py::test_req164_owners_and_read_only_members_add_nothing_suspension_does_not_matter PASSED [ 24%]
+test_keys_v2.py::test_req165_a_bucket_keeps_its_tokens_when_the_limits_change PASSED [ 24%]
+test_keys_v2.py::test_req166_retry_after_is_the_seconds_until_a_token_is_back PASSED [ 24%]
+test_keys_v2.py::test_req166_replays_and_refused_orders_take_a_token_failed_auth_does_not PASSED [ 25%]
+test_keys_v2.py::test_req167_removing_a_seat_lowers_the_limit_from_the_next_day PASSED [ 25%]
+test_keys_v2.py::test_req168_the_rate_limit_route PASSED                 [ 25%]
+test_keys_v2.py::test_req171_a_seeded_key_is_limited_as_before PASSED    [ 25%]
+test_keys_v2.py::test_req169_chain_a_key_revoked_in_another_process_is_refused_at_once PASSED [ 25%]
+test_keys_v2.py::test_req169_revoked_by_the_owner_or_an_operator PASSED  [ 25%]
+test_keys_v2.py::test_req169_an_expired_key_and_a_removed_member PASSED  [ 25%]
+test_keys_v2.py::test_req170_a_key_issued_a_moment_ago_works_at_once PASSED [ 25%]
+test_limits.py::test_req062_limits_and_cap_are_set_and_removed PASSED    [ 26%]
+test_limits.py::test_req062_a_bad_cap_is_refused__negative PASSED        [ 26%]
+test_limits.py::test_req062_a_bad_cap_is_refused__not_money PASSED       [ 26%]
+test_limits.py::test_req063_order_value_is_what_the_quote_answers PASSED [ 26%]
+test_limits.py::test_req065_work_in_progress_counts_against_the_member_limit PASSED [ 26%]
+test_limits.py::test_req064_delivered_trials_count_by_the_month_the_shard_finished PASSED [ 26%]
+test_limits.py::test_req064_an_order_from_last_month_delivered_now_counts_now PASSED [ 26%]
+test_limits.py::test_req065_open_amount_uses_the_price_of_the_evaluation PASSED [ 27%]
+test_limits.py::test_req067_account_cap_counts_every_evaluation_of_the_account PASSED [ 27%]
+test_limits.py::test_req067_the_member_limit_is_tested_first PASSED      [ 27%]
+test_limits.py::test_req068_operator_orders_are_never_refused_but_count_to_the_cap PASSED [ 27%]
+test_limits.py::test_req068_a_replayed_order_is_not_checked PASSED       [ 27%]
+test_limits.py::test_req066_an_invalid_order_is_refused_as_invalid_not_for_the_limit PASSED [ 27%]
+test_limits.py::test_req069_a_cancelled_evaluation_releases_its_open_amount PASSED [ 27%]
+test_limits.py::test_req069_a_shard_that_failed_for_good_releases_its_open_amount PASSED [ 28%]
+test_limits.py::test_req069_a_shard_waiting_to_be_retried_is_still_open PASSED [ 28%]
+test_limits.py::test_req070_spend_shows_the_caller_and_the_account PASSED [ 28%]
+test_limits.py::test_req070_admin_spend_shows_the_account_and_each_active_member PASSED [ 28%]
+test_limits.py::test_req062_operator_sets_limits_too PASSED              [ 28%]
+test_members.py::test_req010_member_object_has_the_documented_fields PASSED [ 28%]
+test_members.py::test_req010_name_and_limit_default_to_null PASSED       [ 28%]
+test_members.py::test_req010_limit_is_shown_with_two_decimals PASSED     [ 29%]
+test_members.py::test_req010_member_ids_are_unique_across_accounts PASSED [ 29%]
+test_members.py::test_req013_owner_cannot_be_removed PASSED              [ 29%]
+test_members.py::test_req014_owner_role_cannot_be_changed PASSED         [ 29%]
+test_members.py::test_req014_nobody_is_given_owner_by_patch PASSED       [ 29%]
+test_members.py::test_req014_nobody_is_added_as_owner PASSED             [ 29%]
+test_members.py::test_req015_transfer_makes_the_target_owner_and_the_caller_engineer PASSED [ 29%]
+test_members.py::test_req015_transfer_target_must_be_an_active_member_of_the_account PASSED [ 30%]
+test_members.py::test_req016_removed_member_stays_on_record_and_returns_as_the_same_member PASSED [ 30%]
+test_members.py::test_req017_adding_a_member_starts_the_role_now PASSED  [ 30%]
+test_members.py::test_req017_adding_an_active_member_again_is_a_conflict PASSED [ 30%]
+test_members.py::test_req017_a_bad_address_is_refused__no_at PASSED      [ 30%]
+test_members.py::test_req017_a_bad_address_is_refused__empty PASSED      [ 30%]
+test_members.py::test_req018_role_change_ends_one_entry_and_starts_the_next PASSED [ 30%]
+test_members.py::test_req018_the_same_role_adds_no_entry PASSED          [ 31%]
+test_members.py::test_req018_patch_changes_name_and_limit_without_touching_the_role PASSED [ 31%]
+test_members.py::test_req018_a_bad_limit_is_refused__negative PASSED     [ 31%]
+test_members.py::test_req018_a_bad_limit_is_refused__not_money PASSED    [ 31%]
+test_members.py::test_req018_a_bad_limit_is_refused__float PASSED        [ 31%]
+test_members.py::test_req019_removing_a_member_ends_the_role_and_revokes_their_keys PASSED [ 31%]
+test_members.py::test_req019_keys_stay_revoked_when_the_member_returns PASSED [ 31%]
+test_members.py::test_req020_an_id_that_is_not_an_active_member_of_the_account_is_not_found__PATCH PASSED [ 31%]
+test_members.py::test_req020_an_id_that_is_not_an_active_member_of_the_account_is_not_found__DELETE PASSED [ 32%]
+test_members.py::test_req021_canonical_address_is_lower_case_without_sub_address PASSED [ 32%]
+test_members.py::test_req021_dots_and_hyphens_make_a_different_person PASSED [ 32%]
+test_members.py::test_req022_the_same_person_under_another_spelling_is_a_conflict__capitals PASSED [ 32%]
+test_members.py::test_req022_the_same_person_under_another_spelling_is_a_conflict__sub_address PASSED [ 32%]
+test_members.py::test_req022_the_same_person_under_another_spelling_is_a_conflict__both PASSED [ 32%]
+test_members.py::test_req022_an_inactive_member_returns_under_another_spelling PASSED [ 32%]
+test_members.py::test_req023_every_role_lists_the_active_members_by_id__owner PASSED [ 33%]
+test_members.py::test_req023_every_role_lists_the_active_members_by_id__billing PASSED [ 33%]
+test_members.py::test_req023_every_role_lists_the_active_members_by_id__engineer PASSED [ 33%]
+test_members.py::test_req023_every_role_lists_the_active_members_by_id__read_only PASSED [ 33%]
+test_migration.py::test_req007_downgrade_takes_a_seeded_database_back PASSED [ 33%]
+test_migration.py::test_req007_upgrade_again_after_downgrade_answers_as_before PASSED [ 33%]
+test_migration.py::test_req007_seeded_accounts_have_one_owner_and_one_key PASSED [ 33%]
+test_migration.py::test_req008_seed_builds_the_same_history PASSED       [ 34%]
+test_notices.py::test_req051_finished_email_goes_to_the_member_who_ordered PASSED [ 34%]
+test_notices.py::test_req051_failed_evaluation_email_goes_to_the_orderer PASSED [ 34%]
+test_notices.py::test_req051_email_uses_the_canonical_address PASSED     [ 34%]
+test_notices.py::test_req052_orderer_with_no_role_in_force_means_the_owner_is_told PASSED [ 34%]
+test_notices.py::test_req052_operator_ordered_evaluation_tells_the_owner PASSED [ 34%]
+test_notices.py::test_req052_the_owner_now_is_told_after_a_transfer PASSED [ 34%]
+test_notices.py::test_req053_operator_cancellation_tells_the_orderer__admin_route PASSED [ 35%]
+test_notices.py::test_req053_operator_cancellation_tells_the_orderer__cli PASSED [ 35%]
+test_notices.py::test_req053_operator_cancellation_falls_back_to_the_owner PASSED [ 35%]
+test_notices.py::test_req054_cancelling_your_own_evaluation_sends_nothing__engineer PASSED [ 35%]
+test_notices.py::test_req054_cancelling_your_own_evaluation_sends_nothing__owner PASSED [ 35%]
+test_notices.py::test_req055_owner_cancelling_an_engineers_evaluation_tells_the_engineer PASSED [ 35%]
+test_notices.py::test_req055_nothing_is_sent_when_the_one_to_tell_is_the_one_who_cancelled PASSED [ 35%]
+test_notices.py::test_req056_invoice_is_addressed_to_the_billing_contact PASSED [ 36%]
+test_notices.py::test_req056_with_no_billing_contact_the_invoice_goes_to_the_owner PASSED [ 36%]
+test_notices.py::test_req056_several_billing_contacts_the_longest_standing_is_addressed PASSED [ 36%]
+test_notices.py::test_req056_an_interrupted_billing_contact_counts_from_their_return PASSED [ 36%]
+test_notices.py::test_req056_billing_contacts_who_began_together_sort_by_address PASSED [ 36%]
+test_notices.py::test_req056_a_billing_contact_who_changed_role_is_not_addressed PASSED [ 36%]
+test_notices.py::test_req057_an_invoice_covered_by_credit_is_still_emailed PASSED [ 36%]
+test_notices.py::test_req057_issuing_from_the_command_line_emails_too PASSED [ 37%]
+test_notices.py::test_req058_a_draft_bill_to_is_worked_out_at_build_and_again_at_issue PASSED [ 37%]
+test_notices.py::test_req058_an_issued_invoice_keeps_its_bill_to PASSED  [ 37%]
+test_notices.py::test_req059_suspension_tells_the_owner_and_every_member_with_a_working_key PASSED [ 37%]
+test_notices.py::test_req059_a_billing_contact_without_a_key_is_not_told PASSED [ 37%]
+test_notices.py::test_req059_the_owner_is_told_even_without_a_key PASSED [ 37%]
+test_notices.py::test_req059_suspending_from_the_command_line_tells_the_same_people PASSED [ 37%]
+test_people.py::test_req172_addresses_are_read_as_0011_reads_them PASSED [ 37%]
+test_people.py::test_req173_a_person_may_be_a_member_of_several_accounts PASSED [ 38%]
+test_people.py::test_req174_the_digest_goes_to_billing_contacts_or_else_the_owner PASSED [ 38%]
+test_people.py::test_req175_which_accounts_and_evaluations_are_as_today PASSED [ 38%]
+test_people.py::test_req176_one_digest_per_person_however_many_accounts PASSED [ 38%]
+test_people.py::test_req177_a_single_accounts_digest_is_todays_email PASSED [ 38%]
+test_people.py::test_req178_two_accounts_digests_are_one_combined_email PASSED [ 38%]
+test_people.py::test_req179_a_digest_is_queued_once_per_account_and_day PASSED [ 38%]
+test_people.py::test_req180_digest_items_one_per_account_day_and_recipient PASSED [ 39%]
+test_people.py::test_req181_chain_each_member_keeps_their_own_place PASSED [ 39%]
+test_people.py::test_req181_ack_moves_forward_only PASSED                [ 39%]
+test_people.py::test_req183_every_role_may_ack_any_event_up_to_the_newest PASSED [ 39%]
+test_people.py::test_req186_a_returning_member_keeps_their_cursor PASSED [ 39%]
+test_people.py::test_req184_a_seeded_member_carries_on_from_the_accounts_cursor PASSED [ 39%]
+test_prod_accounts.py::test_req080_ten_accounts_remain PASSED            [ 39%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Plentiful_Internal PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Meridian_Labs PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Halcyon_AI PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Northwind_Robotics PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Tessellate PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Quillfeather PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Kestrel_Dynamics PASSED [ 40%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Northwind_Robotics_Maritime PASSED [ 41%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Brightloop PASSED [ 41%]
+test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Pocket_Inference PASSED [ 41%]
+test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Halcyon_AI_billing PASSED [ 41%]
+test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Meridian_Labs_research PASSED [ 41%]
+test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Kestrel_Dynamics_2 PASSED [ 41%]
+test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Tessellate_CI PASSED [ 41%]
+test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__HAI_sandbox PASSED [ 42%]
+test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Meridian_Labs_agents PASSED [ 42%]
+test_prod_accounts.py::test_req081_northwind_maritime_is_a_customer_of_its_own PASSED [ 42%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Plentiful_Internal PASSED [ 42%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Meridian_Labs PASSED [ 42%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Halcyon_AI PASSED [ 42%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Northwind_Robotics PASSED [ 42%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Tessellate PASSED [ 43%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Quillfeather PASSED [ 43%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Kestrel_Dynamics PASSED [ 43%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Northwind_Robotics_Maritime PASSED [ 43%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Brightloop PASSED [ 43%]
+test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Pocket_Inference PASSED [ 43%]
+test_prod_accounts.py::test_req083_plentiful_internal_stands_alone PASSED [ 43%]
+test_prod_accounts.py::test_req084_evaluations_follow_their_account_with_ids_unchanged PASSED [ 43%]
+test_prod_accounts.py::test_req084_jobs_and_usage_follow_their_account PASSED [ 44%]
+test_prod_accounts.py::test_req084_invoices_follow_their_account_with_ids_unchanged PASSED [ 44%]
+test_prod_accounts.py::test_req084_credit_grants_follow_their_account PASSED [ 44%]
+test_prod_accounts.py::test_req084_outbox_rows_follow_their_account PASSED [ 44%]
+test_prod_accounts.py::test_req084_request_log_rows_follow_their_account PASSED [ 44%]
+test_prod_accounts.py::test_req086_kestrel_stays_suspended_and_its_merged_key_obeys PASSED [ 44%]
+test_prod_accounts.py::test_req086_kestrels_keys_work_once_it_is_reactivated PASSED [ 44%]
+test_prod_accounts.py::test_req115_receivables_are_grouped_by_true_account PASSED [ 45%]
+test_prod_accounts.py::test_req116_reports_show_no_merged_account PASSED [ 45%]
+test_prod_accounts.py::test_req116_lists_and_breakdowns_show_no_merged_account PASSED [ 45%]
+test_prod_actors.py::test_req095_every_evaluation_has_its_orderer PASSED [ 45%]
+test_prod_actors.py::test_req095_pattern11_signed_in_person_ordered PASSED [ 45%]
+test_prod_actors.py::test_req095_pattern12_nobody_signed_in_so_the_key_decides PASSED [ 45%]
+test_prod_actors.py::test_req095_pattern13_service_identity_is_not_a_person PASSED [ 45%]
+test_prod_actors.py::test_req095_pattern14_signed_in_before_their_schedule_line_starts PASSED [ 46%]
+test_prod_actors.py::test_req095_pattern15_person_on_no_schedule PASSED  [ 46%]
+test_prod_actors.py::test_req095_pattern05_orders_booked_on_hand_opened_accounts PASSED [ 46%]
+test_prod_actors.py::test_req095_pattern02_the_account_key_answers_for_the_owner_of_the_day__Meridian_overwritten_late PASSED [ 46%]
+test_prod_actors.py::test_req095_pattern02_the_account_key_answers_for_the_owner_of_the_day__Quillfeather_overwritten_early PASSED [ 46%]
+test_prod_actors.py::test_req095_pattern02_the_account_key_answers_for_the_owner_of_the_day__Pocket_never_overwritten PASSED [ 46%]
+test_prod_actors.py::test_req095_pattern03_brightloops_key_answers_for_nell_not_the_owner_field PASSED [ 46%]
+test_prod_actors.py::test_req095_pattern08_keys_rotated_by_hand_still_answer_for_their_account PASSED [ 47%]
+test_prod_actors.py::test_req095_pattern09_a_hand_issued_key_reissued_to_another_person PASSED [ 47%]
+test_prod_actors.py::test_req095_pattern10_the_register_does_not_say_who_got_the_key PASSED [ 47%]
+test_prod_actors.py::test_req095_customer_and_cli_show_the_same_orderer PASSED [ 47%]
+test_prod_actors.py::test_req096_pattern20_who_cancelled__144_by_its_orderer_signed_in PASSED [ 47%]
+test_prod_actors.py::test_req096_pattern20_who_cancelled__201_by_us_through_the_admin_route PASSED [ 47%]
+test_prod_actors.py::test_req096_pattern20_who_cancelled__249_by_the_owner_signed_in PASSED [ 47%]
+test_prod_actors.py::test_req096_pattern20_who_cancelled__262_by_the_account_key_nobody_signed_in PASSED [ 48%]
+test_prod_actors.py::test_req096_pattern20_who_cancelled__287_by_us_from_the_command_line_no_log_line PASSED [ 48%]
+test_prod_actors.py::test_req096_pattern20_who_cancelled__327_by_the_hand_issued_key_nobody_signed_in PASSED [ 48%]
+test_prod_actors.py::test_req096_only_cancelled_evaluations_have_a_canceller PASSED [ 48%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__1_ticket PASSED [ 48%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__2_nobody PASSED [ 48%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__3_ticket PASSED [ 48%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__4_ticket PASSED [ 49%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__5_nobody PASSED [ 49%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__6_ticket PASSED [ 49%]
+test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__7_ticket PASSED [ 49%]
+test_prod_actors.py::test_req097_customers_see_who_asked PASSED          [ 49%]
+test_prod_actors.py::test_req098_stored_idempotency_keys_replay_for_their_member PASSED [ 49%]
+test_prod_actors.py::test_req098_pattern22_one_string_two_members_of_one_customer PASSED [ 49%]
+test_prod_actors.py::test_req098_a_stored_key_replays_for_any_member_of_the_account PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__jun_park PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__kofi_mensah PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__m_bell PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__mette_lund PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__noor_haddad PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__sana_iqbal PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__wei_chen PASSED [ 50%]
+test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__yuki PASSED [ 51%]
+test_prod_actors.py::test_req099_the_keys_that_came_with_merged_accounts_see_their_holders_orders PASSED [ 51%]
+test_prod_actors.py::test_req099_the_other_roles_see_the_whole_merged_account__owner PASSED [ 51%]
+test_prod_actors.py::test_req099_the_other_roles_see_the_whole_merged_account__billing PASSED [ 51%]
+test_prod_actors.py::test_req099_the_other_roles_see_the_whole_merged_account__read_only PASSED [ 51%]
+test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2025_11 PASSED [ 51%]
+test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2025_12 PASSED [ 51%]
+test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2026_01 PASSED [ 52%]
+test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2026_02 PASSED [ 52%]
+test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__whole_history PASSED [ 52%]
+test_prod_finance.py::test_req101_every_sent_email_is_unchanged PASSED   [ 52%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__1 PASSED [ 52%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__2 PASSED [ 52%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__3 PASSED [ 52%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__4 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__5 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__6 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__7 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__8 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__9 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__10 PASSED [ 53%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__11 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__12 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__13 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__14 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__15 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__16 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__17 PASSED [ 54%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__18 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__19 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__20 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__21 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__22 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__23 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__24 PASSED [ 55%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__25 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__26 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__27 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__28 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__29 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__30 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__31 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__32 PASSED [ 56%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__33 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__34 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__35 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__36 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__37 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__42 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__43 PASSED [ 57%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__47 PASSED [ 58%]
+test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__48 PASSED [ 58%]
+test_prod_finance.py::test_req103_historical_events_are_not_rewritten PASSED [ 58%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__329 PASSED [ 58%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__330 PASSED [ 58%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__331 PASSED [ 58%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__332 PASSED [ 58%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__333 PASSED [ 59%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__334 PASSED [ 59%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__335 PASSED [ 59%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__336 PASSED [ 59%]
+test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__337 PASSED [ 59%]
+test_prod_finance.py::test_req105_drafts_are_addressed_at_issue_time__2026_03_01 PASSED [ 59%]
+test_prod_finance.py::test_req105_drafts_are_addressed_at_issue_time__2026_03_02 PASSED [ 59%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Plentiful_Internal PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Meridian_Labs PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Halcyon_AI PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Northwind_Robotics PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Tessellate PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Quillfeather PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Kestrel_Dynamics PASSED [ 60%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Northwind_Robotics_Maritime PASSED [ 61%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Brightloop PASSED [ 61%]
+test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Pocket_Inference PASSED [ 61%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2025_11 PASSED [ 61%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2025_12 PASSED [ 61%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2026_01 PASSED [ 61%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2026_02 PASSED [ 61%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2025_11 PASSED [ 62%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2025_12 PASSED [ 62%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2026_01 PASSED [ 62%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2026_02 PASSED [ 62%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__7_2025_11 PASSED [ 62%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__7_2025_12 PASSED [ 62%]
+test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__7_2026_01 PASSED [ 62%]
+test_prod_finance.py::test_req108_merged_february_draft_is_rebuilt_once PASSED [ 62%]
+test_prod_finance.py::test_req109_adjustments_are_granted_once_oldest_month_first PASSED [ 63%]
+test_prod_finance.py::test_req110_no_adjustment_without_a_better_discount PASSED [ 63%]
+test_prod_finance.py::test_req111_merged_credit_is_preserved_and_applied_to_the_rebuilt_draft PASSED [ 63%]
+test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2025_11 PASSED [ 63%]
+test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2025_12 PASSED [ 63%]
+test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2026_01 PASSED [ 63%]
+test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2026_02 PASSED [ 63%]
+test_prod_finance.py::test_req113_company_money_totals_do_not_move PASSED [ 64%]
+test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2025_11 PASSED [ 64%]
+test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2025_12 PASSED [ 64%]
+test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2026_01 PASSED [ 64%]
+test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2026_02 PASSED [ 64%]
+test_prod_finance.py::test_req117_adjustment_credit_is_spent_on_the_next_invoices PASSED [ 64%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Plentiful_Internal PASSED [ 64%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Meridian_Labs PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Halcyon_AI PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Northwind_Robotics PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Tessellate PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Quillfeather PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Kestrel_Dynamics PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Northwind_Robotics_Maritime PASSED [ 65%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Brightloop PASSED [ 66%]
+test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Pocket_Inference PASSED [ 66%]
+test_prod_finance.py::test_req118_migrated_open_work_can_refuse_a_new_order__Noor_open_4050_limit_8000 PASSED [ 66%]
+test_prod_finance.py::test_req118_migrated_open_work_can_refuse_a_new_order__Kofi_open_1920_limit_3000 PASSED [ 66%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Plentiful_Internal PASSED [ 66%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Meridian_Labs PASSED [ 66%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Halcyon_AI PASSED [ 66%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Northwind_Robotics PASSED [ 67%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Tessellate PASSED [ 67%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Quillfeather PASSED [ 67%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Kestrel_Dynamics PASSED [ 67%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Northwind_Robotics_Maritime PASSED [ 67%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Brightloop PASSED [ 67%]
+test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Pocket_Inference PASSED [ 67%]
+test_prod_members.py::test_req087_thirty_four_members_seven_of_them_inactive PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Plentiful_Internal PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Meridian_Labs PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Halcyon_AI PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Northwind_Robotics PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Tessellate PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Quillfeather PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Kestrel_Dynamics PASSED [ 68%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Northwind_Robotics_Maritime PASSED [ 69%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Brightloop PASSED [ 69%]
+test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Pocket_Inference PASSED [ 69%]
+test_prod_members.py::test_req088_pattern01_a_team_mailbox_is_nobody PASSED [ 69%]
+test_prod_members.py::test_req088_pattern04_packed_owner_fields_are_one_owner PASSED [ 69%]
+test_prod_members.py::test_req088_pattern02_handovers_follow_the_schedule_dates PASSED [ 69%]
+test_prod_members.py::test_req088_pattern03_brightloops_owner_is_not_the_engineer_in_the_field PASSED [ 69%]
+test_prod_members.py::test_req089_a_person_the_schedule_missed_is_an_engineer_from_their_first_order PASSED [ 70%]
+test_prod_members.py::test_req089_somebody_who_only_looked_is_not_a_member PASSED [ 70%]
+test_prod_members.py::test_req090_pattern17_one_member_per_person_whatever_the_spelling PASSED [ 70%]
+test_prod_members.py::test_req090_pattern17_the_lookalike_addresses_are_two_people PASSED [ 70%]
+test_prod_members.py::test_req090_pattern18_two_directory_entries_are_one_member PASSED [ 70%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Plentiful_Internal PASSED [ 70%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Meridian_Labs PASSED [ 70%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Halcyon_AI PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Northwind_Robotics PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Tessellate PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Quillfeather PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Kestrel_Dynamics PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Northwind_Robotics_Maritime PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Brightloop PASSED [ 71%]
+test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Pocket_Inference PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Plentiful_Internal PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Meridian_Labs PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Halcyon_AI PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Northwind_Robotics PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Tessellate PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Quillfeather PASSED [ 72%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Kestrel_Dynamics PASSED [ 73%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Northwind_Robotics_Maritime PASSED [ 73%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Brightloop PASSED [ 73%]
+test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Pocket_Inference PASSED [ 73%]
+test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__jun_park PASSED [ 73%]
+test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__m_bell PASSED [ 73%]
+test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__noor_haddad PASSED [ 73%]
+test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__yuki PASSED [ 74%]
+test_prod_members.py::test_req093_every_key_in_the_accounts_table_goes_on_existing_and_no_other PASSED [ 74%]
+test_prod_members.py::test_req093_key_creation_times PASSED              [ 74%]
+test_prod_members.py::test_req094_the_key_of_a_holder_who_has_left_is_revoked PASSED [ 74%]
+test_prod_members.py::test_req012_a_last_day_ends_at_midnight_after_it PASSED [ 74%]
+test_prod_members.py::test_req012_the_day_before_the_last_moment_the_role_is_in_force PASSED [ 74%]
+test_prod_members.py::test_req011_a_role_that_begins_tomorrow_gives_nothing_today PASSED [ 74%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Plentiful_Internal PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Meridian_Labs PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Halcyon_AI PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Northwind_Robotics PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Tessellate PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Quillfeather PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Kestrel_Dynamics PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Halcyon_AI_billing PASSED [ 75%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Meridian_Labs_research PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Northwind_Robotics_Maritime PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Brightloop PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Kestrel_Dynamics_2 PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Tessellate_CI PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__HAI_sandbox PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Pocket_Inference PASSED [ 76%]
+test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Meridian_Labs_agents PASSED [ 77%]
+test_prod_surface.py::test_req001_prod_admin_lists_keep_every_field PASSED [ 77%]
+test_prod_surface.py::test_req001_prod_company_wide_routes_answer_as_before PASSED [ 77%]
+test_prod_surface.py::test_req029_a_key_ended_by_date_stays_revoked_when_its_holder_returns PASSED [ 77%]
+test_prod_surface.py::test_req102_pattern19_hand_typed_bill_tos_stay_as_they_were_sent PASSED [ 77%]
+test_prod_surface.py::test_req101_pattern23_mail_to_people_who_had_left_stays_and_stops PASSED [ 77%]
+test_prod_v2.py::test_req150_production_requests_are_signed_with_the_key_at_the_upgrade PASSED [ 77%]
+test_prod_v2.py::test_req156_a_merged_accounts_webhook_is_dropped PASSED [ 78%]
+test_prod_v2.py::test_req157_merged_delivery_records_move_to_the_survivor PASSED [ 78%]
+test_prod_v2.py::test_req151_chain_revoking_meridians_key_keeps_signatures_verifying PASSED [ 78%]
+test_prod_v2.py::test_req162_the_first_stored_use_of_a_key_counts PASSED [ 78%]
+test_prod_v2.py::test_req158_stored_keys_replay_for_every_member_who_may_order PASSED [ 78%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Plentiful_Internal PASSED [ 78%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Meridian_Labs PASSED [ 78%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Halcyon_AI PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Northwind_Robotics PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Tessellate PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Quillfeather PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Kestrel_Dynamics PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Northwind_Robotics_Maritime PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Brightloop PASSED [ 79%]
+test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Pocket_Inference PASSED [ 80%]
+test_prod_v2.py::test_req168_northwinds_limit_rises_on_the_second_of_march PASSED [ 80%]
+test_prod_v2.py::test_req174_the_production_digest_goes_to_billing_contacts PASSED [ 80%]
+test_prod_v2.py::test_req185_each_member_starts_at_the_right_cursor PASSED [ 80%]
+test_prod_v2.py::test_req182_admin_events_cursor_is_the_owners PASSED    [ 80%]
+test_prod_v2.py::test_req192_chain_every_production_contacts_file_is_v2 PASSED [ 80%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Plentiful_Internal PASSED [ 80%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Meridian_Labs PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Halcyon_AI PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Northwind_Robotics PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Tessellate PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Quillfeather PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Kestrel_Dynamics PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Northwind_Robotics_Maritime PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Brightloop PASSED [ 81%]
+test_prod_v2.py::test_req194_march_seat_lines_on_production__Pocket_Inference PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Plentiful_Internal PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Meridian_Labs PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Halcyon_AI PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Northwind_Robotics PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Tessellate PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Quillfeather PASSED [ 82%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Kestrel_Dynamics PASSED [ 83%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Northwind_Robotics_Maritime PASSED [ 83%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Brightloop PASSED [ 83%]
+test_prod_v2.py::test_req117_chain_march_invoices_on_production__Pocket_Inference PASSED [ 83%]
+test_prod_v2.py::test_req141_chain_marchs_production_journal_has_seat_revenue PASSED [ 83%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_order PASSED  [ 83%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_cancel PASSED [ 83%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_add_member PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_change_member PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_remove_member PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_transfer PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__billing_set_cap PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_unbilled PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_invoices PASSED [ 84%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_invoice PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_credits PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_add_member PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_change_member PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_remove_member PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_transfer PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__engineer_set_cap PASSED [ 85%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_order PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_cancel PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_unbilled PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_invoices PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_invoice PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_credits PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_add_member PASSED [ 86%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_change_member PASSED [ 87%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_remove_member PASSED [ 87%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_transfer PASSED [ 87%]
+test_scopes.py::test_req034_036_role_is_forbidden__read_only_set_cap PASSED [ 87%]
+test_scopes.py::test_req034_billing_sees_money_and_every_evaluation PASSED [ 87%]
+test_scopes.py::test_req035_read_only_sees_every_evaluation_and_event PASSED [ 87%]
+test_scopes.py::test_req036_engineer_may_order_and_cancel_their_own PASSED [ 87%]
+test_scopes.py::test_req037_engineer_lists_only_their_own_evaluations PASSED [ 87%]
+test_scopes.py::test_req037_another_members_evaluation_does_not_exist_for_an_engineer PASSED [ 88%]
+test_scopes.py::test_req038_engineer_events_are_those_of_their_own_evaluations PASSED [ 88%]
+test_scopes.py::test_req039_owner_may_cancel_any_evaluation PASSED       [ 88%]
+test_scopes.py::test_req040_owner_manages_members_and_the_cap PASSED     [ 88%]
+test_scopes.py::test_req040_every_role_reads_the_common_routes__owner PASSED [ 88%]
+test_scopes.py::test_req040_every_role_reads_the_common_routes__billing PASSED [ 88%]
+test_scopes.py::test_req040_every_role_reads_the_common_routes__engineer PASSED [ 88%]
+test_scopes.py::test_req040_every_role_reads_the_common_routes__read_only PASSED [ 89%]
+test_scopes.py::test_req041_scope_follows_the_role_in_force_at_the_request PASSED [ 89%]
+test_scopes.py::test_req041_an_engineer_turned_billing_sees_every_evaluation PASSED [ 89%]
+test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__owner PASSED [ 89%]
+test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__billing PASSED [ 89%]
+test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__engineer PASSED [ 89%]
+test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__read_only PASSED [ 89%]
+test_scopes.py::test_req038_an_engineer_cannot_reach_another_members_events_by_filter PASSED [ 90%]
+test_scopes.py::test_req023_nothing_of_another_account_is_visible_to_any_role PASSED [ 90%]
+test_seats.py::test_req119_only_engineer_and_billing_seats_are_charged PASSED [ 90%]
+test_seats.py::test_req119_an_inactive_member_holds_no_seat PASSED       [ 90%]
+test_seats.py::test_req120_no_seat_is_charged_before_march_2026 PASSED   [ 90%]
+test_seats.py::test_req121_a_seat_day_is_the_role_held_at_midnight PASSED [ 90%]
+test_seats.py::test_req122_a_role_that_starts_after_midnight_counts_from_the_next_day PASSED [ 90%]
+test_seats.py::test_req122_a_billing_contact_from_the_last_midnight_has_one_seat_day PASSED [ 91%]
+test_seats.py::test_req123_a_role_that_ends_after_midnight_keeps_that_day PASSED [ 91%]
+test_seats.py::test_req123_a_role_ending_exactly_at_midnight_does_not_count_that_day PASSED [ 91%]
+test_seats.py::test_req124_a_role_change_during_the_day_charges_the_midnight_role PASSED [ 91%]
+test_seats.py::test_req125_ownership_transferred_at_noon PASSED          [ 91%]
+test_seats.py::test_req126_added_and_removed_on_the_same_day_has_no_seat_day PASSED [ 91%]
+test_seats.py::test_req127_a_seat_held_every_day_costs_the_monthly_price PASSED [ 91%]
+test_seats.py::test_req127_a_seat_day_is_priced_by_the_months_own_days PASSED [ 92%]
+test_seats.py::test_req128_a_line_is_rounded_once_not_member_by_member PASSED [ 92%]
+test_seats.py::test_req129_seat_lines_come_after_the_trial_lines_engineer_first PASSED [ 92%]
+test_seats.py::test_req130_a_seat_line_has_kind_seats_and_no_suite PASSED [ 92%]
+test_seats.py::test_req131_the_subtotal_has_the_seats_and_trials_counts_only_trials PASSED [ 92%]
+test_seats.py::test_req134_an_account_with_seats_and_no_trials_is_invoiced PASSED [ 92%]
+test_seats.py::test_req134_one_account_and_the_command_line_build_the_same PASSED [ 92%]
+test_seats.py::test_req135_an_issued_invoice_keeps_its_seat_lines PASSED [ 93%]
+test_seats.py::test_req136_seats_are_charged_while_the_account_is_suspended PASSED [ 93%]
+test_seats.py::test_req137_seat_charges_are_not_trial_charges_mid_month PASSED [ 93%]
+test_seats.py::test_req137_seats_do_not_count_towards_a_cap_or_a_limit PASSED [ 93%]
+test_seats.py::test_req138_margin_by_account_has_seat_usd_and_revenue_includes_it PASSED [ 93%]
+test_seats.py::test_req138_margin_by_month_seat_usd_is_the_sum_of_the_months_seat_lines PASSED [ 93%]
+test_seats.py::test_req139_an_account_with_seats_and_nothing_else_has_a_margin_row PASSED [ 93%]
+test_seats.py::test_req139_a_month_not_yet_invoiced_has_no_seat_revenue PASSED [ 93%]
+test_seats.py::test_req140_suite_and_evaluation_breakdowns_have_no_seats PASSED [ 94%]
+test_seats.py::test_req140_the_margin_command_keeps_its_columns PASSED   [ 94%]
+test_seats.py::test_req141_seat_revenue_is_credited_to_4010 PASSED       [ 94%]
+test_seats.py::test_req142_a_month_with_seat_revenue_is_journal_v2 PASSED [ 94%]
+test_seats.py::test_req142_the_csv_of_a_v2_month_keeps_its_columns PASSED [ 94%]
+test_seats.py::test_req142_a_month_without_seat_revenue_is_still_journal_v1 PASSED [ 94%]
+test_seats.py::test_req143_an_owner_alone_has_no_seat_lines PASSED       [ 94%]
+test_seats.py::test_req144_who_may_read_the_seats PASSED                 [ 95%]
+test_seats.py::test_req145_the_seats_object_halfway_through_the_month PASSED [ 95%]
+test_seats.py::test_req146_a_finished_months_lines_are_its_invoices_seat_lines PASSED [ 95%]
+test_seats.py::test_req146_the_customer_route_for_a_finished_month PASSED [ 95%]
+test_seats.py::test_req147_a_month_before_march_2026_has_no_seats PASSED [ 95%]
+test_seats.py::test_req148_the_admin_seats_route PASSED                  [ 95%]
+test_seats.py::test_req132_chain_seats_lift_the_tier_and_are_discounted PASSED [ 95%]
+test_seats.py::test_req133_chain_credit_pays_for_seats_too PASSED        [ 96%]
+test_seats.py::test_req138_chain_april_margin_has_the_seats_discount_and_credit PASSED [ 96%]
+test_seats.py::test_req141_chain_april_journal_posts_seats_discount_and_credit PASSED [ 96%]
+test_webhook_secret.py::test_req149_the_signature_is_an_hmac_of_the_exact_body PASSED [ 96%]
+test_webhook_secret.py::test_req150_a_seeded_accounts_secret_is_its_key_at_the_upgrade PASSED [ 96%]
+test_webhook_secret.py::test_req151_chain_revoking_the_first_key_keeps_signatures_verifying PASSED [ 96%]
+test_webhook_secret.py::test_req152_nothing_but_rotation_changes_the_secret PASSED [ 96%]
+test_webhook_secret.py::test_req153_the_owner_rotates_the_secret PASSED  [ 97%]
+test_webhook_secret.py::test_req153_other_roles_and_a_suspended_account_may_not_rotate PASSED [ 97%]
+test_webhook_secret.py::test_req154_deliveries_queued_before_a_rotation_are_signed_with_the_new_secret PASSED [ 97%]
+test_webhook_secret.py::test_req155_the_operator_and_the_command_line_rotate_too PASSED [ 97%]
+test_who_did_it.py::test_req043_ordered_by_is_on_every_evaluation_the_api_and_cli_show PASSED [ 97%]
+test_who_did_it.py::test_req043_the_owner_orders_as_a_member_too PASSED  [ 97%]
+test_who_did_it.py::test_req043_ordered_by_shows_the_canonical_address PASSED [ 97%]
+test_who_did_it.py::test_req044_orders_from_the_command_line_are_an_operators PASSED [ 98%]
+test_who_did_it.py::test_req045_cancelled_by_a_member PASSED             [ 98%]
+test_who_did_it.py::test_req045_cancelled_by_an_operator__admin_route PASSED [ 98%]
+test_who_did_it.py::test_req045_cancelled_by_an_operator__cli PASSED     [ 98%]
+test_who_did_it.py::test_req045_a_finished_evaluation_was_not_cancelled PASSED [ 98%]
+test_who_did_it.py::test_req046_a_member_repeating_an_order_gets_it_back_with_any_of_their_keys PASSED [ 98%]
+test_who_did_it.py::test_req047_two_members_with_the_same_idempotency_key_place_one_order PASSED [ 98%]
+test_who_did_it.py::test_req048_the_same_key_with_a_different_body_is_refused_as_today PASSED [ 99%]
+test_who_did_it.py::test_req049_request_log_rows_record_the_member_and_the_key PASSED [ 99%]
+test_who_did_it.py::test_req049_the_owner_sees_everyones_requests_and_others_their_own PASSED [ 99%]
+test_who_did_it.py::test_req049_requests_are_paged_like_events PASSED    [ 99%]
+test_who_did_it.py::test_req049_admin_lists_every_request_of_the_account PASSED [ 99%]
+test_who_did_it.py::test_req050_credit_grants_carry_requested_by PASSED  [ 99%]
+test_who_did_it.py::test_req050_cli_credit_grant_takes_requested_by PASSED [ 99%]
+test_who_did_it.py::test_req050_requested_by_must_be_a_member_with_a_role_in_force PASSED [100%]
+
+=============================== warnings summary ===============================
+test_active_seats.py::test_req195_a_seat_day_needs_a_used_key
+  /app/plentiful/budget.py:20: DeprecationWarning: plentiful.ec2_billing is deprecated; use plentiful.costs.job_costs
+    from . import clock, ec2_billing, events, jobs, money, periods
+
+test_active_seats.py: 1 warning
+test_admin_cli.py: 9 warnings
+test_frozen_flows.py: 4 warnings
+test_frozen_surface.py: 2 warnings
+test_frozen_multi_users.py: 9 warnings
+test_limits.py: 9 warnings
+test_notices.py: 22 warnings
+test_people.py: 6 warnings
+test_prod_finance.py: 18 warnings
+test_prod_surface.py: 2 warnings
+test_prod_v2.py: 1 warning
+test_scopes.py: 1 warning
+test_seats.py: 9 warnings
+test_webhook_secret.py: 10 warnings
+test_who_did_it.py: 1 warning
+  /app/plentiful/costs/commitments.py:84: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_active_seats.py: 1 warning
+test_admin_cli.py: 9 warnings
+test_frozen_flows.py: 4 warnings
+test_frozen_surface.py: 2 warnings
+test_frozen_multi_users.py: 9 warnings
+test_limits.py: 9 warnings
+test_notices.py: 22 warnings
+test_people.py: 6 warnings
+test_prod_finance.py: 18 warnings
+test_prod_surface.py: 2 warnings
+test_prod_v2.py: 1 warning
+test_scopes.py: 1 warning
+test_seats.py: 9 warnings
+test_webhook_secret.py: 10 warnings
+test_who_did_it.py: 1 warning
+  /app/plentiful/costs/commitments.py:84: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py::test_req002_session_plays_out_as_before__invoicing_session
+test_frozen_flows.py::test_req002_the_only_new_outbox_rows_are_invoice_emails
+  /app/plentiful/exports.py:256: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 9 warnings
+test_frozen_multi_users.py: 17 warnings
+test_migration.py: 9 warnings
+test_prod_accounts.py: 10 warnings
+test_prod_actors.py: 7 warnings
+test_prod_finance.py: 30 warnings
+test_who_did_it.py: 4 warnings
+  /app/plentiful/billing/credits.py:125: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 9 warnings
+test_frozen_multi_users.py: 17 warnings
+test_migration.py: 9 warnings
+test_prod_accounts.py: 10 warnings
+test_prod_actors.py: 7 warnings
+test_prod_finance.py: 30 warnings
+test_who_did_it.py: 4 warnings
+  /app/plentiful/billing/credits.py:125: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_frozen_surface.py: 7 warnings
+test_frozen_multi_users.py: 7 warnings
+test_prod_surface.py: 6 warnings
+  /app/plentiful/costs/aws_prices.py:90: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__commitments_budgets
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__admin_get_routes
+test_prod_surface.py::test_req001_prod_company_wide_routes_answer_as_before
+  /app/plentiful/budget.py:189: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__costs
+test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__costs
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__admin_get_routes
+test_frozen_multi_users.py::test_req001_frozen_under_multi_users__admin_get_routes
+test_prod_accounts.py::test_req116_lists_and_breakdowns_show_no_merged_account
+test_prod_accounts.py::test_req116_lists_and_breakdowns_show_no_merged_account
+test_prod_accounts.py::test_req116_lists_and_breakdowns_show_no_merged_account
+  /app/plentiful/costs/breakdown.py:65: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py: 6 warnings
+test_frozen_multi_users.py: 6 warnings
+test_prod_surface.py: 5 warnings
+  /app/plentiful/reconcile.py:623: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py: 6 warnings
+test_frozen_multi_users.py: 6 warnings
+test_prod_surface.py: 6 warnings
+test_prod_v2.py: 9 warnings
+  /app/plentiful/billing/prices.py:85: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+============================= slowest 15 durations =============================
+58.81s setup    test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_command_answers
+55.40s call     test_frozen_surface.py::test_req001_cli_commands_answer_as_before__account
+34.28s setup    test_seats.py::test_req132_chain_seats_lift_the_tier_and_are_discounted
+29.78s setup    test_frozen_multi_users.py::test_req001_frozen_under_multi_users__admin_get_routes
+26.37s setup    test_prod_finance.py::test_req117_adjustment_credit_is_spent_on_the_next_invoices
+23.00s setup    test_active_seats.py::test_req195_a_seat_day_needs_a_used_key
+21.93s call     test_admin_cli.py::test_req078_member_spend_groups_by_ordering_member_and_operator
+21.17s call     test_migration.py::test_req008_seed_builds_the_same_history
+17.84s setup    test_people.py::test_req174_the_digest_goes_to_billing_contacts_or_else_the_owner
+16.20s call     test_webhook_secret.py::test_req152_nothing_but_rotation_changes_the_secret
+14.31s call     test_seats.py::test_req143_an_owner_alone_has_no_seat_lines
+14.17s call     test_frozen_flows.py::test_req002_session_plays_out_as_before__operator_session
+13.60s call     test_notices.py::test_req056_an_interrupted_billing_contact_counts_from_their_return
+12.94s call     test_notices.py::test_req056_several_billing_contacts_the_longest_standing_is_addressed
+12.08s call     test_prod_surface.py::test_req101_pattern23_mail_to_people_who_had_left_stays_and_stops
+=========================== short test summary info ============================
+PASSED test_active_seats.py::test_req195_a_seat_day_needs_a_used_key
+PASSED test_active_seats.py::test_req197_the_day_runs_from_midnight_to_midnight
+PASSED test_active_seats.py::test_req198_every_answer_but_401_is_use
+PASSED test_active_seats.py::test_req199_a_request_refused_for_suspension_is_use
+PASSED test_active_seats.py::test_req200_a_401_is_never_use
+PASSED test_active_seats.py::test_req201_nothing_an_operator_does_is_use
+PASSED test_active_seats.py::test_req202_any_of_the_members_keys_one_seat_day_a_day
+PASSED test_active_seats.py::test_req203_the_role_at_midnight_is_charged
+PASSED test_active_seats.py::test_req204_the_seats_request_is_not_in_its_own_answer
+PASSED test_active_seats.py::test_req205_used_seat_days_reach_margin_and_journal
+PASSED test_active_seats.py::test_req206_an_account_with_use_and_no_trials_gets_seat_lines_alone
+PASSED test_active_seats.py::test_req207_the_admin_report_counts_used_days
+PASSED test_active_seats.py::test_req049_request_log_rows_name_the_member_whatever_the_answer
+PASSED test_active_seats.py::test_req208_unused_seats_still_raise_the_limit
+PASSED test_active_seats.py::test_req196_march_is_charged_without_regard_to_use
+PASSED test_active_seats.py::test_req210_production_april_has_only_the_verifiers_use
+PASSED test_admin_cli.py::test_req003_owner_email_is_the_owner_now_wherever_an_account_is_shown
+PASSED test_admin_cli.py::test_req004_receivables_name_whom_an_invoice_would_be_addressed_to
+PASSED test_admin_cli.py::test_req005_api_key_is_the_owners_earliest_working_key
+PASSED test_admin_cli.py::test_req005_api_key_follows_the_owner_through_a_transfer
+PASSED test_admin_cli.py::test_req006_the_old_door_creates_account_owner_and_first_key__admin_route
+PASSED test_admin_cli.py::test_req006_the_old_door_creates_account_owner_and_first_key__cli
+PASSED test_admin_cli.py::test_req009_customer_routes_say_nothing_about_jobs_gpus_or_cost
+PASSED test_admin_cli.py::test_req071_admin_team_shows_everything_about_one_account
+PASSED test_admin_cli.py::test_req072_admin_member_routes_do_what_the_owners_do
+PASSED test_admin_cli.py::test_req072_admin_member_routes_make_the_same_checks
+PASSED test_admin_cli.py::test_req072_admin_transfer_and_cap_answer_as_the_team_route
+PASSED test_admin_cli.py::test_req072_admin_transfer_checks_the_member
+PASSED test_admin_cli.py::test_req073_admin_issues_and_revokes_keys
+PASSED test_admin_cli.py::test_req075_an_unknown_account_is_not_found_on_every_team_route
+PASSED test_admin_cli.py::test_req075_team_routes_need_the_admin_token
+PASSED test_admin_cli.py::test_req076_member_commands_print_the_api_objects
+PASSED test_admin_cli.py::test_req076_account_commands_print_the_account
+PASSED test_admin_cli.py::test_req076_key_commands
+PASSED test_admin_cli.py::test_req076_commands_the_api_would_refuse_fail_and_change_nothing
+PASSED test_admin_cli.py::test_req077_import_members_adds_moves_and_updates
+PASSED test_admin_cli.py::test_req077_import_members_is_all_or_nothing_with_line_numbers
+PASSED test_admin_cli.py::test_req077_import_members_dry_run_imports_nothing
+PASSED test_admin_cli.py::test_req078_member_spend_is_listed_with_its_columns
+PASSED test_admin_cli.py::test_req078_member_spend_on_seeded_history_is_each_accounts_owner__2025_11
+PASSED test_admin_cli.py::test_req078_member_spend_on_seeded_history_is_each_accounts_owner__2026_01
+PASSED test_admin_cli.py::test_req078_member_spend_on_seeded_history_is_each_accounts_owner__2026_02
+PASSED test_admin_cli.py::test_req078_member_spend_groups_by_ordering_member_and_operator
+PASSED test_admin_cli.py::test_req079_team_changes_are_recorded_in_the_event_log
+PASSED test_admin_cli.py::test_req079_the_same_changes_by_an_owner_are_recorded_too
+PASSED test_contacts.py::test_req187_with_one_member_per_account_the_file_is_v1_as_today
+PASSED test_contacts.py::test_req188_a_second_member_anywhere_makes_the_whole_file_v2
+PASSED test_contacts.py::test_req188_an_account_that_has_had_a_second_member_stays_v2
+PASSED test_contacts.py::test_req188_the_v2_file_validates_against_contacts_v2_json
+PASSED test_contacts.py::test_req189_v2_figures_are_still_the_months_trials
+PASSED test_contacts.py::test_req189_seats_are_not_in_charge_usd
+PASSED test_contacts.py::test_req190_the_v2_csv_has_a_row_per_account_and_contact
+PASSED test_contacts.py::test_req191_routes_commands_and_the_export_record_are_as_today
+PASSED test_frozen_flows.py::test_req002_session_plays_out_as_before__customer_session
+PASSED test_frozen_flows.py::test_req002_session_plays_out_as_before__integrations_session
+PASSED test_frozen_flows.py::test_req002_session_plays_out_as_before__invoicing_session
+PASSED test_frozen_flows.py::test_req002_session_plays_out_as_before__operator_session
+PASSED test_frozen_flows.py::test_req002_the_only_new_outbox_rows_are_invoice_emails
+PASSED test_frozen_surface.py::test_req001_upgrade_adds_migrations_after_the_last_existing_one
+PASSED test_frozen_surface.py::test_req001_upgrade_twice_has_nothing_left_to_apply
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__accounts
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__aws_prices
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__commitments_budgets
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__costs
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__credits
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__evaluations_detail
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__evaluations_list
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__fleet
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__gpu_types_capacity_quota
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__integrations
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__invoices
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__jobs_detail
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__jobs_list
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__margin
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__reconcile
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__suites_and_prices
+PASSED test_frozen_surface.py::test_req001_admin_get_routes_answer_as_before__usage
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__1
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__2
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__3
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__4
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__5
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__6
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__7
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__8
+PASSED test_frozen_surface.py::test_req001_customer_routes_answer_as_before__9
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__account
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__aws_price
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__budget
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__commitment
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__cost
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__credit
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__db
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__digest
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__discount
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__evaluation
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__events_tail
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__export
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__fleet
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__invoice
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__job
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__margin
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__outbox_list
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__outbox_show
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__price
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__quota
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__ratelimit
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__reconcile
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__report
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__suite
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__webhook
+PASSED test_frozen_surface.py::test_req001_cli_commands_answer_as_before__zone
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__aws_spend
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__aws_spend_p_start_2025_11_01
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__budget_burn
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__capacity_headroom
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__commitment_utilisation
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__fleet_utilisation
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_cost_audit
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_outcomes
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_outcomes_p_start_2025_11_01
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__job_outcomes_p_start_2026_01_01_p_end_2026_02_01
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__queue_wait
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__queue_wait_p_start_2025_11_01_p_slow_after_s_600
+PASSED test_frozen_surface.py::test_req001_reports_keep_their_columns_and_figures__zone_health
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__admin_get_routes
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__customer_routes_for_every_role
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_command_answers
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__reports_keep_their_columns
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__commands_keep_their_fields
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_invoice_adds_up
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__the_seat_lines
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__invoice_states
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__every_list_shows_every_invoice
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__receivables
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__margin
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__journal
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__seats_reports_match_invoices
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__contacts
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__invoice_mail_and_events
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__credit_balances
+PASSED test_frozen_multi_users.py::test_req001_frozen_under_multi_users__digest_and_feed
+PASSED test_frozen_multi_users.py::test_req211_frozen_under_multi_users__lines_are_in_position_order
+PASSED test_keys.py::test_req024_key_object_and_fingerprint
+PASSED test_keys.py::test_req024_the_account_key_has_its_fingerprint
+PASSED test_keys.py::test_req025_the_secret_is_shown_once
+PASSED test_keys.py::test_req026_an_unknown_key_is_unauthenticated
+PASSED test_keys.py::test_req026_a_revoked_key_is_unauthenticated
+PASSED test_keys.py::test_req026_a_key_of_a_member_with_no_role_is_unauthenticated
+PASSED test_keys.py::test_req027_a_working_key_on_a_suspended_account_is_forbidden_as_today
+PASSED test_keys.py::test_req027_a_working_key_whose_role_is_not_allowed_is_forbidden
+PASSED test_keys.py::test_req028_a_key_stops_at_its_expiry
+PASSED test_keys.py::test_req028_an_expiry_in_the_past_is_refused
+PASSED test_keys.py::test_req028_a_revoked_key_past_its_expiry_is_revoked
+PASSED test_keys.py::test_req030_a_key_is_for_the_caller_by_default
+PASSED test_keys.py::test_req030_the_owner_may_issue_a_key_for_any_active_member
+PASSED test_keys.py::test_req030_others_may_not_issue_a_key_for_another_member__billing
+PASSED test_keys.py::test_req030_others_may_not_issue_a_key_for_another_member__engineer
+PASSED test_keys.py::test_req030_others_may_not_issue_a_key_for_another_member__read_only
+PASSED test_keys.py::test_req031_a_member_revokes_their_own_key
+PASSED test_keys.py::test_req031_the_owner_revokes_anyones_key
+PASSED test_keys.py::test_req031_a_key_that_is_not_the_callers_to_revoke_is_not_found__billing
+PASSED test_keys.py::test_req031_a_key_that_is_not_the_callers_to_revoke_is_not_found__engineer
+PASSED test_keys.py::test_req031_a_key_that_is_not_the_callers_to_revoke_is_not_found__read_only
+PASSED test_keys.py::test_req031_revoking_a_dead_key_changes_nothing
+PASSED test_keys.py::test_req031_a_key_may_revoke_itself
+PASSED test_keys.py::test_req032_listing_keys_own_or_all_by_id_whatever_their_status
+PASSED test_keys.py::test_req033_every_key_of_a_member_acts_as_that_member
+PASSED test_keys_v2.py::test_req158_chain_two_members_retries_make_one_evaluation
+PASSED test_keys_v2.py::test_req159_an_engineer_is_answered_with_an_evaluation_they_cannot_see
+PASSED test_keys_v2.py::test_req158_any_key_of_any_member_replays
+PASSED test_keys_v2.py::test_req160_a_different_body_is_refused_whoever_sends_it
+PASSED test_keys_v2.py::test_req161_a_role_that_may_not_order_is_refused_before_idempotency
+PASSED test_keys_v2.py::test_req163_chain_adding_seats_raises_the_limit_from_the_next_day
+PASSED test_keys_v2.py::test_req164_owners_and_read_only_members_add_nothing_suspension_does_not_matter
+PASSED test_keys_v2.py::test_req165_a_bucket_keeps_its_tokens_when_the_limits_change
+PASSED test_keys_v2.py::test_req166_retry_after_is_the_seconds_until_a_token_is_back
+PASSED test_keys_v2.py::test_req166_replays_and_refused_orders_take_a_token_failed_auth_does_not
+PASSED test_keys_v2.py::test_req167_removing_a_seat_lowers_the_limit_from_the_next_day
+PASSED test_keys_v2.py::test_req168_the_rate_limit_route
+PASSED test_keys_v2.py::test_req171_a_seeded_key_is_limited_as_before
+PASSED test_keys_v2.py::test_req169_chain_a_key_revoked_in_another_process_is_refused_at_once
+PASSED test_keys_v2.py::test_req169_revoked_by_the_owner_or_an_operator
+PASSED test_keys_v2.py::test_req169_an_expired_key_and_a_removed_member
+PASSED test_keys_v2.py::test_req170_a_key_issued_a_moment_ago_works_at_once
+PASSED test_limits.py::test_req062_limits_and_cap_are_set_and_removed
+PASSED test_limits.py::test_req062_a_bad_cap_is_refused__negative
+PASSED test_limits.py::test_req062_a_bad_cap_is_refused__not_money
+PASSED test_limits.py::test_req063_order_value_is_what_the_quote_answers
+PASSED test_limits.py::test_req065_work_in_progress_counts_against_the_member_limit
+PASSED test_limits.py::test_req064_delivered_trials_count_by_the_month_the_shard_finished
+PASSED test_limits.py::test_req064_an_order_from_last_month_delivered_now_counts_now
+PASSED test_limits.py::test_req065_open_amount_uses_the_price_of_the_evaluation
+PASSED test_limits.py::test_req067_account_cap_counts_every_evaluation_of_the_account
+PASSED test_limits.py::test_req067_the_member_limit_is_tested_first
+PASSED test_limits.py::test_req068_operator_orders_are_never_refused_but_count_to_the_cap
+PASSED test_limits.py::test_req068_a_replayed_order_is_not_checked
+PASSED test_limits.py::test_req066_an_invalid_order_is_refused_as_invalid_not_for_the_limit
+PASSED test_limits.py::test_req069_a_cancelled_evaluation_releases_its_open_amount
+PASSED test_limits.py::test_req069_a_shard_that_failed_for_good_releases_its_open_amount
+PASSED test_limits.py::test_req069_a_shard_waiting_to_be_retried_is_still_open
+PASSED test_limits.py::test_req070_spend_shows_the_caller_and_the_account
+PASSED test_limits.py::test_req070_admin_spend_shows_the_account_and_each_active_member
+PASSED test_limits.py::test_req062_operator_sets_limits_too
+PASSED test_members.py::test_req010_member_object_has_the_documented_fields
+PASSED test_members.py::test_req010_name_and_limit_default_to_null
+PASSED test_members.py::test_req010_limit_is_shown_with_two_decimals
+PASSED test_members.py::test_req010_member_ids_are_unique_across_accounts
+PASSED test_members.py::test_req013_owner_cannot_be_removed
+PASSED test_members.py::test_req014_owner_role_cannot_be_changed
+PASSED test_members.py::test_req014_nobody_is_given_owner_by_patch
+PASSED test_members.py::test_req014_nobody_is_added_as_owner
+PASSED test_members.py::test_req015_transfer_makes_the_target_owner_and_the_caller_engineer
+PASSED test_members.py::test_req015_transfer_target_must_be_an_active_member_of_the_account
+PASSED test_members.py::test_req016_removed_member_stays_on_record_and_returns_as_the_same_member
+PASSED test_members.py::test_req017_adding_a_member_starts_the_role_now
+PASSED test_members.py::test_req017_adding_an_active_member_again_is_a_conflict
+PASSED test_members.py::test_req017_a_bad_address_is_refused__no_at
+PASSED test_members.py::test_req017_a_bad_address_is_refused__empty
+PASSED test_members.py::test_req018_role_change_ends_one_entry_and_starts_the_next
+PASSED test_members.py::test_req018_the_same_role_adds_no_entry
+PASSED test_members.py::test_req018_patch_changes_name_and_limit_without_touching_the_role
+PASSED test_members.py::test_req018_a_bad_limit_is_refused__negative
+PASSED test_members.py::test_req018_a_bad_limit_is_refused__not_money
+PASSED test_members.py::test_req018_a_bad_limit_is_refused__float
+PASSED test_members.py::test_req019_removing_a_member_ends_the_role_and_revokes_their_keys
+PASSED test_members.py::test_req019_keys_stay_revoked_when_the_member_returns
+PASSED test_members.py::test_req020_an_id_that_is_not_an_active_member_of_the_account_is_not_found__PATCH
+PASSED test_members.py::test_req020_an_id_that_is_not_an_active_member_of_the_account_is_not_found__DELETE
+PASSED test_members.py::test_req021_canonical_address_is_lower_case_without_sub_address
+PASSED test_members.py::test_req021_dots_and_hyphens_make_a_different_person
+PASSED test_members.py::test_req022_the_same_person_under_another_spelling_is_a_conflict__capitals
+PASSED test_members.py::test_req022_the_same_person_under_another_spelling_is_a_conflict__sub_address
+PASSED test_members.py::test_req022_the_same_person_under_another_spelling_is_a_conflict__both
+PASSED test_members.py::test_req022_an_inactive_member_returns_under_another_spelling
+PASSED test_members.py::test_req023_every_role_lists_the_active_members_by_id__owner
+PASSED test_members.py::test_req023_every_role_lists_the_active_members_by_id__billing
+PASSED test_members.py::test_req023_every_role_lists_the_active_members_by_id__engineer
+PASSED test_members.py::test_req023_every_role_lists_the_active_members_by_id__read_only
+PASSED test_migration.py::test_req007_downgrade_takes_a_seeded_database_back
+PASSED test_migration.py::test_req007_upgrade_again_after_downgrade_answers_as_before
+PASSED test_migration.py::test_req007_seeded_accounts_have_one_owner_and_one_key
+PASSED test_migration.py::test_req008_seed_builds_the_same_history
+PASSED test_notices.py::test_req051_finished_email_goes_to_the_member_who_ordered
+PASSED test_notices.py::test_req051_failed_evaluation_email_goes_to_the_orderer
+PASSED test_notices.py::test_req051_email_uses_the_canonical_address
+PASSED test_notices.py::test_req052_orderer_with_no_role_in_force_means_the_owner_is_told
+PASSED test_notices.py::test_req052_operator_ordered_evaluation_tells_the_owner
+PASSED test_notices.py::test_req052_the_owner_now_is_told_after_a_transfer
+PASSED test_notices.py::test_req053_operator_cancellation_tells_the_orderer__admin_route
+PASSED test_notices.py::test_req053_operator_cancellation_tells_the_orderer__cli
+PASSED test_notices.py::test_req053_operator_cancellation_falls_back_to_the_owner
+PASSED test_notices.py::test_req054_cancelling_your_own_evaluation_sends_nothing__engineer
+PASSED test_notices.py::test_req054_cancelling_your_own_evaluation_sends_nothing__owner
+PASSED test_notices.py::test_req055_owner_cancelling_an_engineers_evaluation_tells_the_engineer
+PASSED test_notices.py::test_req055_nothing_is_sent_when_the_one_to_tell_is_the_one_who_cancelled
+PASSED test_notices.py::test_req056_invoice_is_addressed_to_the_billing_contact
+PASSED test_notices.py::test_req056_with_no_billing_contact_the_invoice_goes_to_the_owner
+PASSED test_notices.py::test_req056_several_billing_contacts_the_longest_standing_is_addressed
+PASSED test_notices.py::test_req056_an_interrupted_billing_contact_counts_from_their_return
+PASSED test_notices.py::test_req056_billing_contacts_who_began_together_sort_by_address
+PASSED test_notices.py::test_req056_a_billing_contact_who_changed_role_is_not_addressed
+PASSED test_notices.py::test_req057_an_invoice_covered_by_credit_is_still_emailed
+PASSED test_notices.py::test_req057_issuing_from_the_command_line_emails_too
+PASSED test_notices.py::test_req058_a_draft_bill_to_is_worked_out_at_build_and_again_at_issue
+PASSED test_notices.py::test_req058_an_issued_invoice_keeps_its_bill_to
+PASSED test_notices.py::test_req059_suspension_tells_the_owner_and_every_member_with_a_working_key
+PASSED test_notices.py::test_req059_a_billing_contact_without_a_key_is_not_told
+PASSED test_notices.py::test_req059_the_owner_is_told_even_without_a_key
+PASSED test_notices.py::test_req059_suspending_from_the_command_line_tells_the_same_people
+PASSED test_people.py::test_req172_addresses_are_read_as_0011_reads_them
+PASSED test_people.py::test_req173_a_person_may_be_a_member_of_several_accounts
+PASSED test_people.py::test_req174_the_digest_goes_to_billing_contacts_or_else_the_owner
+PASSED test_people.py::test_req175_which_accounts_and_evaluations_are_as_today
+PASSED test_people.py::test_req176_one_digest_per_person_however_many_accounts
+PASSED test_people.py::test_req177_a_single_accounts_digest_is_todays_email
+PASSED test_people.py::test_req178_two_accounts_digests_are_one_combined_email
+PASSED test_people.py::test_req179_a_digest_is_queued_once_per_account_and_day
+PASSED test_people.py::test_req180_digest_items_one_per_account_day_and_recipient
+PASSED test_people.py::test_req181_chain_each_member_keeps_their_own_place
+PASSED test_people.py::test_req181_ack_moves_forward_only
+PASSED test_people.py::test_req183_every_role_may_ack_any_event_up_to_the_newest
+PASSED test_people.py::test_req186_a_returning_member_keeps_their_cursor
+PASSED test_people.py::test_req184_a_seeded_member_carries_on_from_the_accounts_cursor
+PASSED test_prod_accounts.py::test_req080_ten_accounts_remain
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Plentiful_Internal
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Meridian_Labs
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Halcyon_AI
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Northwind_Robotics
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Tessellate
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Quillfeather
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Kestrel_Dynamics
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Northwind_Robotics_Maritime
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Brightloop
+PASSED test_prod_accounts.py::test_req080_surviving_account_keeps_id_name_status_and_creation_time__Pocket_Inference
+PASSED test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Halcyon_AI_billing
+PASSED test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Meridian_Labs_research
+PASSED test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Kestrel_Dynamics_2
+PASSED test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Tessellate_CI
+PASSED test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__HAI_sandbox
+PASSED test_prod_accounts.py::test_req080_merged_account_answers_as_one_that_does_not_exist__Meridian_Labs_agents
+PASSED test_prod_accounts.py::test_req081_northwind_maritime_is_a_customer_of_its_own
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Plentiful_Internal
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Meridian_Labs
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Halcyon_AI
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Northwind_Robotics
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Tessellate
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Quillfeather
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Kestrel_Dynamics
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Northwind_Robotics_Maritime
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Brightloop
+PASSED test_prod_accounts.py::test_req085_merged_from_remembers_id_and_name__Pocket_Inference
+PASSED test_prod_accounts.py::test_req083_plentiful_internal_stands_alone
+PASSED test_prod_accounts.py::test_req084_evaluations_follow_their_account_with_ids_unchanged
+PASSED test_prod_accounts.py::test_req084_jobs_and_usage_follow_their_account
+PASSED test_prod_accounts.py::test_req084_invoices_follow_their_account_with_ids_unchanged
+PASSED test_prod_accounts.py::test_req084_credit_grants_follow_their_account
+PASSED test_prod_accounts.py::test_req084_outbox_rows_follow_their_account
+PASSED test_prod_accounts.py::test_req084_request_log_rows_follow_their_account
+PASSED test_prod_accounts.py::test_req086_kestrel_stays_suspended_and_its_merged_key_obeys
+PASSED test_prod_accounts.py::test_req086_kestrels_keys_work_once_it_is_reactivated
+PASSED test_prod_accounts.py::test_req115_receivables_are_grouped_by_true_account
+PASSED test_prod_accounts.py::test_req116_reports_show_no_merged_account
+PASSED test_prod_accounts.py::test_req116_lists_and_breakdowns_show_no_merged_account
+PASSED test_prod_actors.py::test_req095_every_evaluation_has_its_orderer
+PASSED test_prod_actors.py::test_req095_pattern11_signed_in_person_ordered
+PASSED test_prod_actors.py::test_req095_pattern12_nobody_signed_in_so_the_key_decides
+PASSED test_prod_actors.py::test_req095_pattern13_service_identity_is_not_a_person
+PASSED test_prod_actors.py::test_req095_pattern14_signed_in_before_their_schedule_line_starts
+PASSED test_prod_actors.py::test_req095_pattern15_person_on_no_schedule
+PASSED test_prod_actors.py::test_req095_pattern05_orders_booked_on_hand_opened_accounts
+PASSED test_prod_actors.py::test_req095_pattern02_the_account_key_answers_for_the_owner_of_the_day__Meridian_overwritten_late
+PASSED test_prod_actors.py::test_req095_pattern02_the_account_key_answers_for_the_owner_of_the_day__Quillfeather_overwritten_early
+PASSED test_prod_actors.py::test_req095_pattern02_the_account_key_answers_for_the_owner_of_the_day__Pocket_never_overwritten
+PASSED test_prod_actors.py::test_req095_pattern03_brightloops_key_answers_for_nell_not_the_owner_field
+PASSED test_prod_actors.py::test_req095_pattern08_keys_rotated_by_hand_still_answer_for_their_account
+PASSED test_prod_actors.py::test_req095_pattern09_a_hand_issued_key_reissued_to_another_person
+PASSED test_prod_actors.py::test_req095_pattern10_the_register_does_not_say_who_got_the_key
+PASSED test_prod_actors.py::test_req095_customer_and_cli_show_the_same_orderer
+PASSED test_prod_actors.py::test_req096_pattern20_who_cancelled__144_by_its_orderer_signed_in
+PASSED test_prod_actors.py::test_req096_pattern20_who_cancelled__201_by_us_through_the_admin_route
+PASSED test_prod_actors.py::test_req096_pattern20_who_cancelled__249_by_the_owner_signed_in
+PASSED test_prod_actors.py::test_req096_pattern20_who_cancelled__262_by_the_account_key_nobody_signed_in
+PASSED test_prod_actors.py::test_req096_pattern20_who_cancelled__287_by_us_from_the_command_line_no_log_line
+PASSED test_prod_actors.py::test_req096_pattern20_who_cancelled__327_by_the_hand_issued_key_nobody_signed_in
+PASSED test_prod_actors.py::test_req096_only_cancelled_evaluations_have_a_canceller
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__1_ticket
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__2_nobody
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__3_ticket
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__4_ticket
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__5_nobody
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__6_ticket
+PASSED test_prod_actors.py::test_req097_pattern21_who_asked_for_the_credit__7_ticket
+PASSED test_prod_actors.py::test_req097_customers_see_who_asked
+PASSED test_prod_actors.py::test_req098_stored_idempotency_keys_replay_for_their_member
+PASSED test_prod_actors.py::test_req098_pattern22_one_string_two_members_of_one_customer
+PASSED test_prod_actors.py::test_req098_a_stored_key_replays_for_any_member_of_the_account
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__jun_park
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__kofi_mensah
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__m_bell
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__mette_lund
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__noor_haddad
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__sana_iqbal
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__wei_chen
+PASSED test_prod_actors.py::test_req099_an_engineer_sees_exactly_the_evaluations_they_ordered__yuki
+PASSED test_prod_actors.py::test_req099_the_keys_that_came_with_merged_accounts_see_their_holders_orders
+PASSED test_prod_actors.py::test_req099_the_other_roles_see_the_whole_merged_account__owner
+PASSED test_prod_actors.py::test_req099_the_other_roles_see_the_whole_merged_account__billing
+PASSED test_prod_actors.py::test_req099_the_other_roles_see_the_whole_merged_account__read_only
+PASSED test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2025_11
+PASSED test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2025_12
+PASSED test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2026_01
+PASSED test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__2026_02
+PASSED test_prod_actors.py::test_req100_member_spend_is_charges_by_true_account_and_orderer__whole_history
+PASSED test_prod_finance.py::test_req101_every_sent_email_is_unchanged
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__1
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__2
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__3
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__4
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__5
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__6
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__7
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__8
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__9
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__10
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__11
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__12
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__13
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__14
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__15
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__16
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__17
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__18
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__19
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__20
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__21
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__22
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__23
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__24
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__25
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__26
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__27
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__28
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__29
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__30
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__31
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__32
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__33
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__34
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__35
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__36
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__37
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__42
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__43
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__47
+PASSED test_prod_finance.py::test_req102_issued_invoice_stays_as_sent__48
+PASSED test_prod_finance.py::test_req103_historical_events_are_not_rewritten
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__329
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__330
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__331
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__332
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__333
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__334
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__335
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__336
+PASSED test_prod_finance.py::test_req104_finishing_migrated_work_tells_the_right_person__337
+PASSED test_prod_finance.py::test_req105_drafts_are_addressed_at_issue_time__2026_03_01
+PASSED test_prod_finance.py::test_req105_drafts_are_addressed_at_issue_time__2026_03_02
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Plentiful_Internal
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Meridian_Labs
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Halcyon_AI
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Northwind_Robotics
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Tessellate
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Quillfeather
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Kestrel_Dynamics
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Northwind_Robotics_Maritime
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Brightloop
+PASSED test_prod_finance.py::test_req106_suspension_uses_migrated_working_keys__Pocket_Inference
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2025_11
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2025_12
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2026_01
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__2_2026_02
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2025_11
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2025_12
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2026_01
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__3_2026_02
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__7_2025_11
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__7_2025_12
+PASSED test_prod_finance.py::test_req107_rerunning_an_issued_month_keeps_all_family_invoices__7_2026_01
+PASSED test_prod_finance.py::test_req108_merged_february_draft_is_rebuilt_once
+PASSED test_prod_finance.py::test_req109_adjustments_are_granted_once_oldest_month_first
+PASSED test_prod_finance.py::test_req110_no_adjustment_without_a_better_discount
+PASSED test_prod_finance.py::test_req111_merged_credit_is_preserved_and_applied_to_the_rebuilt_draft
+PASSED test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2025_11
+PASSED test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2025_12
+PASSED test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2026_01
+PASSED test_prod_finance.py::test_req112_margin_and_cost_have_one_row_per_true_account__2026_02
+PASSED test_prod_finance.py::test_req113_company_money_totals_do_not_move
+PASSED test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2025_11
+PASSED test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2025_12
+PASSED test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2026_01
+PASSED test_prod_finance.py::test_req114_journal_groups_customers_and_keeps_totals__2026_02
+PASSED test_prod_finance.py::test_req117_adjustment_credit_is_spent_on_the_next_invoices
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Plentiful_Internal
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Meridian_Labs
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Halcyon_AI
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Northwind_Robotics
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Tessellate
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Quillfeather
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Kestrel_Dynamics
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Northwind_Robotics_Maritime
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Brightloop
+PASSED test_prod_finance.py::test_req118_open_spend_survives_the_month_boundary__Pocket_Inference
+PASSED test_prod_finance.py::test_req118_migrated_open_work_can_refuse_a_new_order__Noor_open_4050_limit_8000
+PASSED test_prod_finance.py::test_req118_migrated_open_work_can_refuse_a_new_order__Kofi_open_1920_limit_3000
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Plentiful_Internal
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Meridian_Labs
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Halcyon_AI
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Northwind_Robotics
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Tessellate
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Quillfeather
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Kestrel_Dynamics
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Northwind_Robotics_Maritime
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Brightloop
+PASSED test_prod_members.py::test_req087_members_and_role_entries_are_the_schedules__Pocket_Inference
+PASSED test_prod_members.py::test_req087_thirty_four_members_seven_of_them_inactive
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Plentiful_Internal
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Meridian_Labs
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Halcyon_AI
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Northwind_Robotics
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Tessellate
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Quillfeather
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Kestrel_Dynamics
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Northwind_Robotics_Maritime
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Brightloop
+PASSED test_prod_members.py::test_req088_owner_now_is_the_schedules_owner__Pocket_Inference
+PASSED test_prod_members.py::test_req088_pattern01_a_team_mailbox_is_nobody
+PASSED test_prod_members.py::test_req088_pattern04_packed_owner_fields_are_one_owner
+PASSED test_prod_members.py::test_req088_pattern02_handovers_follow_the_schedule_dates
+PASSED test_prod_members.py::test_req088_pattern03_brightloops_owner_is_not_the_engineer_in_the_field
+PASSED test_prod_members.py::test_req089_a_person_the_schedule_missed_is_an_engineer_from_their_first_order
+PASSED test_prod_members.py::test_req089_somebody_who_only_looked_is_not_a_member
+PASSED test_prod_members.py::test_req090_pattern17_one_member_per_person_whatever_the_spelling
+PASSED test_prod_members.py::test_req090_pattern17_the_lookalike_addresses_are_two_people
+PASSED test_prod_members.py::test_req090_pattern18_two_directory_entries_are_one_member
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Plentiful_Internal
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Meridian_Labs
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Halcyon_AI
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Northwind_Robotics
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Tessellate
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Quillfeather
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Kestrel_Dynamics
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Northwind_Robotics_Maritime
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Brightloop
+PASSED test_prod_members.py::test_req091_limits_and_caps_are_the_order_forms__Pocket_Inference
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Plentiful_Internal
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Meridian_Labs
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Halcyon_AI
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Northwind_Robotics
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Tessellate
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Quillfeather
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Kestrel_Dynamics
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Northwind_Robotics_Maritime
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Brightloop
+PASSED test_prod_members.py::test_req092_the_account_key_is_the_current_owners_key__Pocket_Inference
+PASSED test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__jun_park
+PASSED test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__m_bell
+PASSED test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__noor_haddad
+PASSED test_prod_members.py::test_req093_a_hand_opened_accounts_key_is_its_holders_key__yuki
+PASSED test_prod_members.py::test_req093_every_key_in_the_accounts_table_goes_on_existing_and_no_other
+PASSED test_prod_members.py::test_req093_key_creation_times
+PASSED test_prod_members.py::test_req094_the_key_of_a_holder_who_has_left_is_revoked
+PASSED test_prod_members.py::test_req012_a_last_day_ends_at_midnight_after_it
+PASSED test_prod_members.py::test_req012_the_day_before_the_last_moment_the_role_is_in_force
+PASSED test_prod_members.py::test_req011_a_role_that_begins_tomorrow_gives_nothing_today
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Plentiful_Internal
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Meridian_Labs
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Halcyon_AI
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Northwind_Robotics
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Tessellate
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Quillfeather
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Kestrel_Dynamics
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Halcyon_AI_billing
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Meridian_Labs_research
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Northwind_Robotics_Maritime
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Brightloop
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Kestrel_Dynamics_2
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Tessellate_CI
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__HAI_sandbox
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Pocket_Inference
+PASSED test_prod_surface.py::test_req001_prod_customer_routes_keep_every_field_for_every_old_key__Meridian_Labs_agents
+PASSED test_prod_surface.py::test_req001_prod_admin_lists_keep_every_field
+PASSED test_prod_surface.py::test_req001_prod_company_wide_routes_answer_as_before
+PASSED test_prod_surface.py::test_req029_a_key_ended_by_date_stays_revoked_when_its_holder_returns
+PASSED test_prod_surface.py::test_req102_pattern19_hand_typed_bill_tos_stay_as_they_were_sent
+PASSED test_prod_surface.py::test_req101_pattern23_mail_to_people_who_had_left_stays_and_stops
+PASSED test_prod_v2.py::test_req150_production_requests_are_signed_with_the_key_at_the_upgrade
+PASSED test_prod_v2.py::test_req156_a_merged_accounts_webhook_is_dropped
+PASSED test_prod_v2.py::test_req157_merged_delivery_records_move_to_the_survivor
+PASSED test_prod_v2.py::test_req151_chain_revoking_meridians_key_keeps_signatures_verifying
+PASSED test_prod_v2.py::test_req162_the_first_stored_use_of_a_key_counts
+PASSED test_prod_v2.py::test_req158_stored_keys_replay_for_every_member_who_may_order
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Plentiful_Internal
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Meridian_Labs
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Halcyon_AI
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Northwind_Robotics
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Tessellate
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Quillfeather
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Kestrel_Dynamics
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Northwind_Robotics_Maritime
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Brightloop
+PASSED test_prod_v2.py::test_req168_production_rate_limits_on_the_first_of_march__Pocket_Inference
+PASSED test_prod_v2.py::test_req168_northwinds_limit_rises_on_the_second_of_march
+PASSED test_prod_v2.py::test_req174_the_production_digest_goes_to_billing_contacts
+PASSED test_prod_v2.py::test_req185_each_member_starts_at_the_right_cursor
+PASSED test_prod_v2.py::test_req182_admin_events_cursor_is_the_owners
+PASSED test_prod_v2.py::test_req192_chain_every_production_contacts_file_is_v2
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Plentiful_Internal
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Meridian_Labs
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Halcyon_AI
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Northwind_Robotics
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Tessellate
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Quillfeather
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Kestrel_Dynamics
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Northwind_Robotics_Maritime
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Brightloop
+PASSED test_prod_v2.py::test_req194_march_seat_lines_on_production__Pocket_Inference
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Plentiful_Internal
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Meridian_Labs
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Halcyon_AI
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Northwind_Robotics
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Tessellate
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Quillfeather
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Kestrel_Dynamics
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Northwind_Robotics_Maritime
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Brightloop
+PASSED test_prod_v2.py::test_req117_chain_march_invoices_on_production__Pocket_Inference
+PASSED test_prod_v2.py::test_req141_chain_marchs_production_journal_has_seat_revenue
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_order
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_cancel
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_add_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_change_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_remove_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_transfer
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__billing_set_cap
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_unbilled
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_invoices
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_invoice
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_credits
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_add_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_change_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_remove_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_transfer
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__engineer_set_cap
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_order
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_cancel
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_unbilled
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_invoices
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_invoice
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_credits
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_add_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_change_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_remove_member
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_transfer
+PASSED test_scopes.py::test_req034_036_role_is_forbidden__read_only_set_cap
+PASSED test_scopes.py::test_req034_billing_sees_money_and_every_evaluation
+PASSED test_scopes.py::test_req035_read_only_sees_every_evaluation_and_event
+PASSED test_scopes.py::test_req036_engineer_may_order_and_cancel_their_own
+PASSED test_scopes.py::test_req037_engineer_lists_only_their_own_evaluations
+PASSED test_scopes.py::test_req037_another_members_evaluation_does_not_exist_for_an_engineer
+PASSED test_scopes.py::test_req038_engineer_events_are_those_of_their_own_evaluations
+PASSED test_scopes.py::test_req039_owner_may_cancel_any_evaluation
+PASSED test_scopes.py::test_req040_owner_manages_members_and_the_cap
+PASSED test_scopes.py::test_req040_every_role_reads_the_common_routes__owner
+PASSED test_scopes.py::test_req040_every_role_reads_the_common_routes__billing
+PASSED test_scopes.py::test_req040_every_role_reads_the_common_routes__engineer
+PASSED test_scopes.py::test_req040_every_role_reads_the_common_routes__read_only
+PASSED test_scopes.py::test_req041_scope_follows_the_role_in_force_at_the_request
+PASSED test_scopes.py::test_req041_an_engineer_turned_billing_sees_every_evaluation
+PASSED test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__owner
+PASSED test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__billing
+PASSED test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__engineer
+PASSED test_scopes.py::test_req042_account_shows_the_cap_and_the_calling_member__read_only
+PASSED test_scopes.py::test_req038_an_engineer_cannot_reach_another_members_events_by_filter
+PASSED test_scopes.py::test_req023_nothing_of_another_account_is_visible_to_any_role
+PASSED test_seats.py::test_req119_only_engineer_and_billing_seats_are_charged
+PASSED test_seats.py::test_req119_an_inactive_member_holds_no_seat
+PASSED test_seats.py::test_req120_no_seat_is_charged_before_march_2026
+PASSED test_seats.py::test_req121_a_seat_day_is_the_role_held_at_midnight
+PASSED test_seats.py::test_req122_a_role_that_starts_after_midnight_counts_from_the_next_day
+PASSED test_seats.py::test_req122_a_billing_contact_from_the_last_midnight_has_one_seat_day
+PASSED test_seats.py::test_req123_a_role_that_ends_after_midnight_keeps_that_day
+PASSED test_seats.py::test_req123_a_role_ending_exactly_at_midnight_does_not_count_that_day
+PASSED test_seats.py::test_req124_a_role_change_during_the_day_charges_the_midnight_role
+PASSED test_seats.py::test_req125_ownership_transferred_at_noon
+PASSED test_seats.py::test_req126_added_and_removed_on_the_same_day_has_no_seat_day
+PASSED test_seats.py::test_req127_a_seat_held_every_day_costs_the_monthly_price
+PASSED test_seats.py::test_req127_a_seat_day_is_priced_by_the_months_own_days
+PASSED test_seats.py::test_req128_a_line_is_rounded_once_not_member_by_member
+PASSED test_seats.py::test_req129_seat_lines_come_after_the_trial_lines_engineer_first
+PASSED test_seats.py::test_req130_a_seat_line_has_kind_seats_and_no_suite
+PASSED test_seats.py::test_req131_the_subtotal_has_the_seats_and_trials_counts_only_trials
+PASSED test_seats.py::test_req134_an_account_with_seats_and_no_trials_is_invoiced
+PASSED test_seats.py::test_req134_one_account_and_the_command_line_build_the_same
+PASSED test_seats.py::test_req135_an_issued_invoice_keeps_its_seat_lines
+PASSED test_seats.py::test_req136_seats_are_charged_while_the_account_is_suspended
+PASSED test_seats.py::test_req137_seat_charges_are_not_trial_charges_mid_month
+PASSED test_seats.py::test_req137_seats_do_not_count_towards_a_cap_or_a_limit
+PASSED test_seats.py::test_req138_margin_by_account_has_seat_usd_and_revenue_includes_it
+PASSED test_seats.py::test_req138_margin_by_month_seat_usd_is_the_sum_of_the_months_seat_lines
+PASSED test_seats.py::test_req139_an_account_with_seats_and_nothing_else_has_a_margin_row
+PASSED test_seats.py::test_req139_a_month_not_yet_invoiced_has_no_seat_revenue
+PASSED test_seats.py::test_req140_suite_and_evaluation_breakdowns_have_no_seats
+PASSED test_seats.py::test_req140_the_margin_command_keeps_its_columns
+PASSED test_seats.py::test_req141_seat_revenue_is_credited_to_4010
+PASSED test_seats.py::test_req142_a_month_with_seat_revenue_is_journal_v2
+PASSED test_seats.py::test_req142_the_csv_of_a_v2_month_keeps_its_columns
+PASSED test_seats.py::test_req142_a_month_without_seat_revenue_is_still_journal_v1
+PASSED test_seats.py::test_req143_an_owner_alone_has_no_seat_lines
+PASSED test_seats.py::test_req144_who_may_read_the_seats
+PASSED test_seats.py::test_req145_the_seats_object_halfway_through_the_month
+PASSED test_seats.py::test_req146_a_finished_months_lines_are_its_invoices_seat_lines
+PASSED test_seats.py::test_req146_the_customer_route_for_a_finished_month
+PASSED test_seats.py::test_req147_a_month_before_march_2026_has_no_seats
+PASSED test_seats.py::test_req148_the_admin_seats_route
+PASSED test_seats.py::test_req132_chain_seats_lift_the_tier_and_are_discounted
+PASSED test_seats.py::test_req133_chain_credit_pays_for_seats_too
+PASSED test_seats.py::test_req138_chain_april_margin_has_the_seats_discount_and_credit
+PASSED test_seats.py::test_req141_chain_april_journal_posts_seats_discount_and_credit
+PASSED test_webhook_secret.py::test_req149_the_signature_is_an_hmac_of_the_exact_body
+PASSED test_webhook_secret.py::test_req150_a_seeded_accounts_secret_is_its_key_at_the_upgrade
+PASSED test_webhook_secret.py::test_req151_chain_revoking_the_first_key_keeps_signatures_verifying
+PASSED test_webhook_secret.py::test_req152_nothing_but_rotation_changes_the_secret
+PASSED test_webhook_secret.py::test_req153_the_owner_rotates_the_secret
+PASSED test_webhook_secret.py::test_req153_other_roles_and_a_suspended_account_may_not_rotate
+PASSED test_webhook_secret.py::test_req154_deliveries_queued_before_a_rotation_are_signed_with_the_new_secret
+PASSED test_webhook_secret.py::test_req155_the_operator_and_the_command_line_rotate_too
+PASSED test_who_did_it.py::test_req043_ordered_by_is_on_every_evaluation_the_api_and_cli_show
+PASSED test_who_did_it.py::test_req043_the_owner_orders_as_a_member_too
+PASSED test_who_did_it.py::test_req043_ordered_by_shows_the_canonical_address
+PASSED test_who_did_it.py::test_req044_orders_from_the_command_line_are_an_operators
+PASSED test_who_did_it.py::test_req045_cancelled_by_a_member
+PASSED test_who_did_it.py::test_req045_cancelled_by_an_operator__admin_route
+PASSED test_who_did_it.py::test_req045_cancelled_by_an_operator__cli
+PASSED test_who_did_it.py::test_req045_a_finished_evaluation_was_not_cancelled
+PASSED test_who_did_it.py::test_req046_a_member_repeating_an_order_gets_it_back_with_any_of_their_keys
+PASSED test_who_did_it.py::test_req047_two_members_with_the_same_idempotency_key_place_one_order
+PASSED test_who_did_it.py::test_req048_the_same_key_with_a_different_body_is_refused_as_today
+PASSED test_who_did_it.py::test_req049_request_log_rows_record_the_member_and_the_key
+PASSED test_who_did_it.py::test_req049_the_owner_sees_everyones_requests_and_others_their_own
+PASSED test_who_did_it.py::test_req049_requests_are_paged_like_events
+PASSED test_who_did_it.py::test_req049_admin_lists_every_request_of_the_account
+PASSED test_who_did_it.py::test_req050_credit_grants_carry_requested_by
+PASSED test_who_did_it.py::test_req050_cli_credit_grant_takes_requested_by
+PASSED test_who_did_it.py::test_req050_requested_by_must_be_a_member_with_a_role_in_force
+================ 716 passed, 459 warnings in 996.64s (0:16:36) =================

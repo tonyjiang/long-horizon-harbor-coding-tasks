@@ -1,0 +1,175 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Durable month-end close pack",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "close-pack-v1"
+    },
+    "month": {
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "previous_digest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "journal": {
+      "type": "object"
+    },
+    "statement": {
+      "type": "object"
+    },
+    "exposures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "invoice",
+              "receipt"
+            ]
+          },
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "account_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "currency": {
+            "enum": [
+              "EUR",
+              "GBP"
+            ]
+          },
+          "original_amount": {
+            "type": "string",
+            "pattern": "^-?\\d+\\.\\d{2}$"
+          },
+          "carrying_usd": {
+            "type": "string",
+            "pattern": "^-?\\d+\\.\\d{2}$"
+          },
+          "closing_usd": {
+            "type": "string",
+            "pattern": "^-?\\d+\\.\\d{2}$"
+          },
+          "adjustment_usd": {
+            "type": "string",
+            "pattern": "^-?\\d+\\.\\d{2}$"
+          }
+        },
+        "required": [
+          "kind",
+          "id",
+          "account_id",
+          "currency",
+          "original_amount",
+          "carrying_usd",
+          "closing_usd",
+          "adjustment_usd"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "postings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "reverse",
+              "revalue"
+            ]
+          },
+          "exposure": {
+            "type": "string",
+            "pattern": "^(invoice|receipt):[1-9]\\d*$"
+          },
+          "account_code": {
+            "enum": [
+              "1100",
+              "2200",
+              "7201"
+            ]
+          },
+          "debit_usd": {
+            "type": "string",
+            "pattern": "^-?\\d+\\.\\d{2}$"
+          },
+          "credit_usd": {
+            "type": "string",
+            "pattern": "^-?\\d+\\.\\d{2}$"
+          },
+          "source_digest": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "kind",
+          "exposure",
+          "account_code",
+          "debit_usd",
+          "credit_usd",
+          "source_digest"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "debit_usd": {
+          "type": "string",
+          "pattern": "^-?\\d+\\.\\d{2}$"
+        },
+        "credit_usd": {
+          "type": "string",
+          "pattern": "^-?\\d+\\.\\d{2}$"
+        }
+      },
+      "required": [
+        "debit_usd",
+        "credit_usd"
+      ],
+      "additionalProperties": false
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "schema",
+    "month",
+    "revision",
+    "previous_digest",
+    "source_digest",
+    "journal",
+    "statement",
+    "exposures",
+    "postings",
+    "totals",
+    "digest"
+  ],
+  "additionalProperties": false
+}

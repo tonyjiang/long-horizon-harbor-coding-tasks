@@ -1,0 +1,28 @@
+invoice,INV-202601-000018
+bill_to,Tessellate
+currency,USD
+period,2026-01
+issued,2026-02-02
+due,2026-03-04
+trials,360
+subtotal,2402.50
+discount_percent,0.00
+discount,0.00
+credit_applied,0.00
+total,2402.50
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,agentic-browse,"Agentic browsing, 40 trials",2,40,600.00
+2,trials,code-repair,"Code repair, 85 trials",1,85,510.00
+3,trials,doc-understanding,"Document understanding, 235 trials",4,235,1292.50
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+160,doc-understanding,40,5.50,220.00
+170,doc-understanding,68,5.50,374.00
+199,doc-understanding,81,5.50,445.50
+213,doc-understanding,46,5.50,253.00
+221,agentic-browse,14,15.00,210.00
+236,agentic-browse,26,15.00,390.00
+244,code-repair,85,6.00,510.00

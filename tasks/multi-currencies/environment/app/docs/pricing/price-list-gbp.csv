@@ -1,0 +1,8 @@
+suite,gbp_per_trial,effective_from
+swe-long-horizon,8.75,2025-10-27T09:00:00Z
+code-repair,4.35,2025-10-27T09:00:00Z
+vision-quick,2.95,2025-10-27T09:00:00Z
+doc-understanding,4.00,2025-10-27T09:00:00Z
+reasoning-xl,13.00,2025-10-27T09:00:00Z
+agentic-browse,10.90,2025-12-01T09:00:00Z
+swe-long-horizon,9.80,2026-01-15T00:00:00Z

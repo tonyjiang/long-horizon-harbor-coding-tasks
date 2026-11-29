@@ -1,0 +1,28 @@
+name: zone_health
+title: Instance losses by availability zone
+description: >
+  For each availability zone, the EC2 instances we launched there in the
+  window and how many of them EC2 took away before their job ended.
+  avoiding says whether placement is steering new jobs away from the zone
+  right now; that decision uses the configured window and threshold, not the
+  ones given here.
+params:
+  as_of: {type: date, default: today+1d, help: Day after the last day}
+  window_days: {type: int, default: 7}
+from: job_instances i
+joins:
+  - table: zone_instance_losses l
+    type: left
+    condition: l.aws_instance_id = i.aws_instance_id
+where:
+  - i.launched_at >= date(:as_of, '-' || :window_days || ' days')
+  - i.launched_at < :as_of
+group_by: [zone]
+columns:
+  - {name: zone, expr: i.az}
+  - {name: launched, expr: COUNT(*), type: int}
+  - {name: lost, expr: COUNT(l.event_id), type: int}
+  - {name: loss_percent, op: percent, of: [lost, launched], type: percent}
+  - {name: avoiding, transform: zone_avoidance}
+totals: {label: TOTAL, sum: [launched, lost]}
+sort: [zone]

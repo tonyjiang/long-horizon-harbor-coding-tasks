@@ -1,0 +1,16 @@
+name: budget_burn
+title: AWS spend against budget
+description: >
+  Every month that has an AWS budget of its own, with the spend so far, the
+  straight-line forecast to month end and the forecast as a percentage of the
+  budget. For a finished month the forecast is what the month came to,
+  unused commitment included. state is ok, warning (80% or more) or exceeded.
+from: aws_budgets b
+columns:
+  - {name: month, expr: b.month}
+  - {name: budget_usd, expr: b.budget_usd, type: usd}
+  - {name: spent_usd, transform: budget_position, type: usd}
+  - {name: forecast_usd, transform: budget_position, type: usd}
+  - {name: forecast_percent, transform: budget_position, type: percent}
+  - {name: state, transform: budget_position}
+sort: [month]

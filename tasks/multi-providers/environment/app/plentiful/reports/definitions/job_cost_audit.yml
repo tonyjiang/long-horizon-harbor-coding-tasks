@@ -1,0 +1,46 @@
+name: job_cost_audit
+title: Job costs against the costing rule
+description: >
+  What job_costs holds beside what the expected_job_costs view works out from
+  usage alone: the 60-second minimum per instance, the EC2 on-demand price at
+  the job's start, and the month's AWS commitment drawn down in job start
+  order. The two are kept by different code and must agree; mismatched_jobs
+  counts the jobs where they do not, or where usage with a price on file has
+  no job cost at all. A month is the month the job ended.
+params:
+  start: {type: date, default: today-120d}
+  end: {type: date, default: today+1d, help: Day after the last day}
+from: expected_job_costs x
+joins:
+  - {table: usage_records u, condition: u.id = x.usage_record_id}
+  - {table: job_costs c, type: left, condition: c.usage_record_id = x.usage_record_id}
+where:
+  - u.ended_at >= :start
+  - u.ended_at < :end
+group_by: [month, instance_type]
+columns:
+  - {name: month, expr: x.month}
+  - {name: instance_type, expr: x.instance_type}
+  - {name: jobs, expr: COUNT(*), type: int}
+  - {name: reserved_seconds, expr: SUM(x.aws_reserved_seconds), type: seconds, hidden: true}
+  - {name: reserved_hours, op: hours, of: [reserved_seconds], type: hours}
+  - name: expected_usd
+    type: usd
+    expr: >
+      usd_sum(usd_blend(x.aws_reserved_seconds, x.aws_reserved_usd_per_hour,
+                        x.aws_instance_seconds - x.aws_reserved_seconds, x.aws_usd_per_hour))
+  - {name: booked_usd, type: usd, expr: usd_sum(c.aws_cost_usd)}
+  - {name: difference_usd, op: sub, of: [booked_usd, expected_usd], type: usd}
+  - name: mismatched_jobs
+    type: int
+    expr: >
+      SUM(c.id IS NULL
+          OR c.aws_reserved_seconds != x.aws_reserved_seconds
+          OR usd_cmp(c.aws_cost_usd,
+                     usd_blend(x.aws_reserved_seconds, x.aws_reserved_usd_per_hour,
+                               x.aws_instance_seconds - x.aws_reserved_seconds,
+                               x.aws_usd_per_hour)) != 0)
+totals:
+  label: TOTAL
+  sum: [jobs, reserved_seconds, expected_usd, booked_usd, mismatched_jobs]
+sort: [month, instance_type]

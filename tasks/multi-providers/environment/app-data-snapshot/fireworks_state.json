@@ -1,0 +1,801 @@
+{
+ "capacity": {},
+ "nodes": {
+  "accounts/plentiful/nodes/n-0573728f9b32": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-12T08:23:59Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-0573728f9b32",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-12T09:09:12Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-11084e3d28c4": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-13T17:51:32Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-11084e3d28c4",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-13T18:37:04Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-141437661a55": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T21:12:04Z",
+   "labels": {
+    "job": "1703"
+   },
+   "name": "accounts/plentiful/nodes/n-141437661a55",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-02T23:16:20Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-1d6ef151a8c6": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-13T17:22:11Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-1d6ef151a8c6",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-13T17:59:40Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-20959f5fed29": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-04T18:41:39Z",
+   "labels": {
+    "job": "1763"
+   },
+   "name": "accounts/plentiful/nodes/n-20959f5fed29",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-04T18:59:44Z",
+   "state": "PREEMPTED"
+  },
+  "accounts/plentiful/nodes/n-233ac4c234a4": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-13T17:00:28Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1929"
+   },
+   "name": "accounts/plentiful/nodes/n-233ac4c234a4",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-13T17:48:43Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-258765f14f43": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-24T12:01:59Z",
+   "labels": {
+    "plentiful:account": "8",
+    "plentiful:job": "2079"
+   },
+   "name": "accounts/plentiful/nodes/n-258765f14f43",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-24T15:58:48Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-2747a24d6963": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-16T19:03:05Z",
+   "labels": {
+    "plentiful:account": "9",
+    "plentiful:job": "1967"
+   },
+   "name": "accounts/plentiful/nodes/n-2747a24d6963",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-16T19:08:54Z",
+   "state": "PREEMPTED"
+  },
+  "accounts/plentiful/nodes/n-2ac5dbe45abc": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-16T11:03:22Z",
+   "labels": {
+    "plentiful:account": "2",
+    "plentiful:job": "1959"
+   },
+   "name": "accounts/plentiful/nodes/n-2ac5dbe45abc",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-16T13:48:02Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-2f2bfc499757": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-16T11:03:22Z",
+   "labels": {
+    "plentiful:account": "2",
+    "plentiful:job": "1959"
+   },
+   "name": "accounts/plentiful/nodes/n-2f2bfc499757",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-16T13:48:02Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-2f89c93b773c": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-15T08:22:22Z",
+   "labels": {
+    "plentiful:account": "3",
+    "plentiful:job": "1944"
+   },
+   "name": "accounts/plentiful/nodes/n-2f89c93b773c",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-15T08:58:30Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-31c21779b41c": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-06T02:33:40Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-31c21779b41c",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-06T06:17:20Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-3761f38545b1": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T20:42:36Z",
+   "labels": {
+    "job": "1702"
+   },
+   "name": "accounts/plentiful/nodes/n-3761f38545b1",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T22:48:21Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-39eedb84d8f0": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-09T18:22:20Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-39eedb84d8f0",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-09T22:08:09Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-3a069106d1ff": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-14T12:23:49Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1939"
+   },
+   "name": "accounts/plentiful/nodes/n-3a069106d1ff",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-14T12:59:48Z",
+   "state": "PREEMPTED"
+  },
+  "accounts/plentiful/nodes/n-3c0e9f854193": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-13T18:10:43Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-3c0e9f854193",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-13T18:49:37Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-4180a8f6e328": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-03T12:21:53Z",
+   "labels": {
+    "job": "1715"
+   },
+   "name": "accounts/plentiful/nodes/n-4180a8f6e328",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-03T12:37:24Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-42e8d3b4bd20": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-13T17:51:32Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-42e8d3b4bd20",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-13T18:37:04Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-44d35242d1c3": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-12T09:03:45Z",
+   "labels": {
+    "plentiful:account": "7",
+    "plentiful:job": "1894"
+   },
+   "name": "accounts/plentiful/nodes/n-44d35242d1c3",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-12T10:58:19Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-488d469f71b8": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-24T13:20:50Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "2080"
+   },
+   "name": "accounts/plentiful/nodes/n-488d469f71b8",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-24T13:47:07Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-4a4aefbef175": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T19:13:38Z",
+   "labels": {
+    "job": "1700"
+   },
+   "name": "accounts/plentiful/nodes/n-4a4aefbef175",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T21:27:52Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-4c8627e9fce7": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-02T17:32:39Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-4c8627e9fce7",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T17:46:05Z",
+   "state": "PREEMPTED"
+  },
+  "accounts/plentiful/nodes/n-4f1ea13519ff": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-27T23:02:14Z",
+   "labels": {
+    "job": "1602"
+   },
+   "name": "accounts/plentiful/nodes/n-4f1ea13519ff",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-28T00:57:50Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-4f66e441e34a": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-21T15:53:52Z",
+   "labels": {
+    "job": "1497"
+   },
+   "name": "accounts/plentiful/nodes/n-4f66e441e34a",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-21T16:26:35Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-514ffb5e2be1": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-23T20:10:40Z",
+   "labels": {
+    "plentiful:account": "2",
+    "plentiful:job": "2066"
+   },
+   "name": "accounts/plentiful/nodes/n-514ffb5e2be1",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-23T23:16:37Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-54a54568dbfa": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-05T16:12:54Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-54a54568dbfa",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-05T16:48:36Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-550d6641a689": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-08T16:20:17Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-550d6641a689",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-08T16:59:16Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-56bdc47ff673": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-11T17:11:18Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1890"
+   },
+   "name": "accounts/plentiful/nodes/n-56bdc47ff673",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-11T17:38:53Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-599df5d8de91": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-19T14:31:54Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-599df5d8de91",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-19T17:17:22Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-5a587c460d36": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-12T09:00:40Z",
+   "labels": {
+    "plentiful:account": "7",
+    "plentiful:job": "1893"
+   },
+   "name": "accounts/plentiful/nodes/n-5a587c460d36",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-12T10:59:38Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-5b6f59daa5bf": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-15T09:00:31Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-5b6f59daa5bf",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-15T09:38:09Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-6fb71bb8721c": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-27T15:52:55Z",
+   "labels": {
+    "job": "1590"
+   },
+   "name": "accounts/plentiful/nodes/n-6fb71bb8721c",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-27T16:17:59Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-715a0676c85e": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-14T13:02:44Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1943"
+   },
+   "name": "accounts/plentiful/nodes/n-715a0676c85e",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-14T13:56:12Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-735b792adbcc": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-11T17:12:33Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1888"
+   },
+   "name": "accounts/plentiful/nodes/n-735b792adbcc",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-11T17:36:18Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-78265f44fa85": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-13T18:11:02Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-78265f44fa85",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-13T18:57:07Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-797860edc022": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-27T12:43:02Z",
+   "labels": {
+    "job": "1589"
+   },
+   "name": "accounts/plentiful/nodes/n-797860edc022",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-27T12:58:48Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-79cb68f88618": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-12T17:31:42Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1916"
+   },
+   "name": "accounts/plentiful/nodes/n-79cb68f88618",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-12T18:16:17Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-7b28b0904019": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T17:01:52Z",
+   "labels": {
+    "job": "1697"
+   },
+   "name": "accounts/plentiful/nodes/n-7b28b0904019",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T19:09:14Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-84e405bc4c5c": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-20T14:33:49Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-84e405bc4c5c",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-20T15:57:56Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-8f463894c5a6": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-23T18:30:53Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "2077"
+   },
+   "name": "accounts/plentiful/nodes/n-8f463894c5a6",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-23T19:18:15Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-8f8279c88105": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-12T09:01:23Z",
+   "labels": {
+    "plentiful:account": "7",
+    "plentiful:job": "1895"
+   },
+   "name": "accounts/plentiful/nodes/n-8f8279c88105",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-12T10:56:04Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-8fb52e3718c4": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-06T14:23:21Z",
+   "labels": {
+    "job": "1801"
+   },
+   "name": "accounts/plentiful/nodes/n-8fb52e3718c4",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-06T14:58:18Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-924c602d1660": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-27T21:03:43Z",
+   "labels": {
+    "job": "1601"
+   },
+   "name": "accounts/plentiful/nodes/n-924c602d1660",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-27T23:17:57Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-94acfaa2efa8": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-07T15:11:36Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-94acfaa2efa8",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-07T15:47:33Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-98ba962d2683": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-19T16:20:31Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-98ba962d2683",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T16:57:22Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-9ab7e1bd1a43": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-19T16:23:07Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-9ab7e1bd1a43",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T16:59:21Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-a01c239354a3": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-05T15:32:48Z",
+   "labels": {
+    "job": "1766"
+   },
+   "name": "accounts/plentiful/nodes/n-a01c239354a3",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-05T17:08:18Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-a50a80c54ec0": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-27T21:03:43Z",
+   "labels": {
+    "job": "1601"
+   },
+   "name": "accounts/plentiful/nodes/n-a50a80c54ec0",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-27T23:17:57Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-a74cccfab8c7": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-25T10:02:33Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1556"
+   },
+   "name": "accounts/plentiful/nodes/n-a74cccfab8c7",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-25T10:59:51Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-a9d9b44c2f0f": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T21:12:04Z",
+   "labels": {
+    "job": "1703"
+   },
+   "name": "accounts/plentiful/nodes/n-a9d9b44c2f0f",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-02T23:16:20Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-b41ca81f6cfe": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-23T20:13:01Z",
+   "labels": {
+    "plentiful:account": "2",
+    "plentiful:job": "2069"
+   },
+   "name": "accounts/plentiful/nodes/n-b41ca81f6cfe",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-23T23:09:59Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-b7b5707803c9": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T19:13:38Z",
+   "labels": {
+    "job": "1700"
+   },
+   "name": "accounts/plentiful/nodes/n-b7b5707803c9",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T21:27:52Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-ba6622fa596f": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T20:42:36Z",
+   "labels": {
+    "job": "1702"
+   },
+   "name": "accounts/plentiful/nodes/n-ba6622fa596f",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T22:48:21Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-c118551a286f": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-19T14:53:31Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-c118551a286f",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T17:28:15Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-c6e42c79b73b": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T17:01:52Z",
+   "labels": {
+    "job": "1697"
+   },
+   "name": "accounts/plentiful/nodes/n-c6e42c79b73b",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-02T19:09:14Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-c82cd1748461": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-19T16:20:31Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-c82cd1748461",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T16:57:22Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-c9f31cf45776": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-13T17:22:11Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-c9f31cf45776",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-13T17:59:40Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-cff4f3bc999b": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-19T14:43:40Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-cff4f3bc999b",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T17:18:19Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-d13f86169a6f": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T22:50:45Z",
+   "labels": {
+    "job": "1705"
+   },
+   "name": "accounts/plentiful/nodes/n-d13f86169a6f",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-03T00:58:09Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-da7f103598ad": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-27T23:02:14Z",
+   "labels": {
+    "job": "1602"
+   },
+   "name": "accounts/plentiful/nodes/n-da7f103598ad",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-28T00:57:50Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-dababf831abc": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-13T16:40:06Z",
+   "labels": {
+    "plentiful:account": "6",
+    "plentiful:job": "1925"
+   },
+   "name": "accounts/plentiful/nodes/n-dababf831abc",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-13T17:36:03Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-dae20bc2e606": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-06T19:13:15Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-dae20bc2e606",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-06T19:39:59Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-dce3603ec9a9": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-02T22:50:45Z",
+   "labels": {
+    "job": "1705"
+   },
+   "name": "accounts/plentiful/nodes/n-dce3603ec9a9",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-03T00:58:09Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-dcff9acc11ab": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-05T16:13:48Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-dcff9acc11ab",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-05T16:48:55Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-dde87bce8612": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-25T16:41:28Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "2117"
+   },
+   "name": "accounts/plentiful/nodes/n-dde87bce8612",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-25T17:19:53Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-e220a7df6c7b": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-28T19:03:06Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-e220a7df6c7b",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-28T19:39:23Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-e69b699f937f": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-15T10:10:18Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "1951"
+   },
+   "name": "accounts/plentiful/nodes/n-e69b699f937f",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-15T11:06:33Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-e717b62964ab": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-06T14:21:45Z",
+   "labels": {
+    "job": "1800"
+   },
+   "name": "accounts/plentiful/nodes/n-e717b62964ab",
+   "region": "us-iowa-1",
+   "release_time": "2026-02-06T14:47:06Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-e8b66809d87e": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-02-23T17:13:06Z",
+   "labels": {
+    "plentiful:account": "2",
+    "plentiful:job": "2064"
+   },
+   "name": "accounts/plentiful/nodes/n-e8b66809d87e",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-23T20:06:47Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-ebb06f6ca502": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-19T12:03:41Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-ebb06f6ca502",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T14:36:12Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-ece1134907af": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-22T12:33:40Z",
+   "labels": {
+    "job": "1512"
+   },
+   "name": "accounts/plentiful/nodes/n-ece1134907af",
+   "region": "us-iowa-1",
+   "release_time": "2026-01-22T12:56:08Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-f1caa6fe33bc": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-19T16:23:07Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-f1caa6fe33bc",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-19T16:59:21Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-f3d7bd84b235": {
+   "accelerator": "NVIDIA_H100_80GB",
+   "create_time": "2026-01-20T14:33:49Z",
+   "labels": {},
+   "name": "accounts/plentiful/nodes/n-f3d7bd84b235",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-20T15:57:56Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-fa23d6ddbad6": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-01-21T09:11:23Z",
+   "labels": {
+    "job": "1475"
+   },
+   "name": "accounts/plentiful/nodes/n-fa23d6ddbad6",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-01-21T09:58:30Z",
+   "state": "RELEASED"
+  },
+  "accounts/plentiful/nodes/n-fee56c30fe6c": {
+   "accelerator": "NVIDIA_L4_24GB",
+   "create_time": "2026-02-24T13:20:25Z",
+   "labels": {
+    "plentiful:account": "4",
+    "plentiful:job": "2081"
+   },
+   "name": "accounts/plentiful/nodes/n-fee56c30fe6c",
+   "region": "eu-frankfurt-1",
+   "release_time": "2026-02-24T13:57:44Z",
+   "state": "RELEASED"
+  }
+ },
+ "seq": 75
+}

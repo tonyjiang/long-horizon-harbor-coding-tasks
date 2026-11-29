@@ -1,0 +1,114 @@
+{
+  "evaluations/multi-providers/oracle/multi-providers__9EFsL9d/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-providers/nop/multi-providers__XqM7GXZ/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-providers/model/multi-providers__25AvFyX/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-providers/model/multi-providers__4u8YffK/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-providers/model/multi-providers__AQrJsZg/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-currencies/oracle/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/oracle/multi-currencies__ZfpFNsb/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/oracle/multi-currencies__ZfpFNsb/lock.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-currencies/oracle/multi-currencies__ZfpFNsb/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 4
+  },
+  "evaluations/multi-currencies/nop/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/nop/multi-currencies__pZgDm9X/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/nop/multi-currencies__pZgDm9X/lock.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-currencies/nop/multi-currencies__pZgDm9X/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 4
+  },
+  "evaluations/multi-currencies/model/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/model/multi-currencies__DebtrFv/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/model/multi-currencies__DebtrFv/lock.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-currencies/model/multi-currencies__DebtrFv/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 4
+  },
+  "evaluations/multi-currencies/model/multi-currencies__REAQpoX/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/model/multi-currencies__REAQpoX/lock.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-currencies/model/multi-currencies__REAQpoX/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 4
+  },
+  "evaluations/multi-currencies/model/multi-currencies__xcRqo53/config.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 2
+  },
+  "evaluations/multi-currencies/model/multi-currencies__xcRqo53/lock.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-currencies/model/multi-currencies__xcRqo53/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 4
+  },
+  "evaluations/multi-users/oracle/multi-users__Sa4zf7D/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-users/nop/multi-users__y3oH2s2/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-users/model/multi-users__GRyBxSr/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-users/model/multi-users__HtbwBWE/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  },
+  "evaluations/multi-users/model/multi-users__fQJsj5u/result.json": {
+    "credential_replacements": 0,
+    "checkout_path_replacements": 1
+  }
+}

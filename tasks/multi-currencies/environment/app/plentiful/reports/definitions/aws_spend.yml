@@ -1,0 +1,40 @@
+name: aws_spend
+title: AWS spend by instance type and availability zone
+description: >
+  What we pay AWS, in US dollars: the cost of every job that ended in the
+  period, read from job_costs. A job is costed at the EC2 on-demand price in
+  effect when it started; EC2 bills per second with a 60-second minimum per
+  instance. lost_aws_cost_usd is the cost of jobs that failed with
+  instance_lost. Usage with no price on file has no job cost yet: it is
+  counted in unpriced_jobs and adds nothing to aws_cost_usd.
+params:
+  start: {type: date, default: today-30d}
+  end: {type: date, default: today+1d, help: Day after the last day}
+from: usage_records u
+joins:
+  - {table: jobs j, condition: j.id = u.job_id}
+  - {table: job_costs c, type: left, condition: c.usage_record_id = u.id}
+where:
+  - u.ended_at >= :start
+  - u.ended_at < :end
+group_by: [instance_type, az]
+columns:
+  - {name: instance_type, expr: u.instance_type}
+  - {name: az, expr: j.aws_az}
+  - {name: jobs, expr: COUNT(*), type: int}
+  - {name: instances, expr: SUM(u.gpu_count), type: int}
+  - name: instance_seconds
+    type: seconds
+    hidden: true
+    expr: SUM(u.gpu_count * MAX(u.gpu_seconds / u.gpu_count, 60))
+  - {name: instance_hours, op: hours, of: [instance_seconds], type: hours}
+  - {name: aws_cost_usd, type: usd, expr: usd_sum(c.aws_cost_usd)}
+  - name: lost_aws_cost_usd
+    type: usd
+    expr: usd_sum(CASE WHEN j.failure_reason = 'instance_lost' THEN c.aws_cost_usd END)
+  - {name: aws_cost_share_percent, op: share, of: [aws_cost_usd], type: percent}
+  - {name: unpriced_jobs, expr: SUM(c.id IS NULL), type: int}
+totals:
+  label: TOTAL
+  sum: [jobs, instances, instance_seconds, aws_cost_usd, lost_aws_cost_usd, unpriced_jobs]
+sort: [instance_type, az]

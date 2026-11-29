@@ -1,0 +1,54 @@
+{
+  "$id": "https://plentiful.ai/schemas/contacts-v1.json",
+  "title": "Plentiful customer contacts for the CRM, version 1",
+  "description": "One entry per account that existed by the end of the month, with its primary contact and what it did that month.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "entity", "month", "closed", "generated_at", "accounts"],
+  "properties": {
+    "schema": {"const": "contacts-v1"},
+    "entity": {"type": "string", "minLength": 1},
+    "month": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"},
+    "closed": {"type": "boolean"},
+    "generated_at": {"$ref": "#/definitions/timestamp"},
+    "accounts": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/account"}
+    }
+  },
+  "definitions": {
+    "usd": {"type": "string", "pattern": "^[0-9]+\\.[0-9]{2}$"},
+    "timestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["email", "role"],
+      "properties": {
+        "email": {"type": "string", "minLength": 3},
+        "role": {"const": "owner"}
+      }
+    },
+    "account": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "account_id", "account_name", "status", "tier", "customer_since",
+        "primary_contact", "evaluations", "trials_charged", "charge_usd"
+      ],
+      "properties": {
+        "account_id": {"type": "integer", "minimum": 1},
+        "account_name": {"type": "string", "minLength": 1},
+        "status": {"enum": ["active", "suspended"]},
+        "tier": {"type": "string", "minLength": 1},
+        "customer_since": {"$ref": "#/definitions/timestamp"},
+        "primary_contact": {"$ref": "#/definitions/contact"},
+        "evaluations": {"type": "integer", "minimum": 0},
+        "trials_charged": {"type": "integer", "minimum": 0},
+        "charge_usd": {"$ref": "#/definitions/usd"}
+      }
+    }
+  }
+}

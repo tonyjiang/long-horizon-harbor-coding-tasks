@@ -1,0 +1,29 @@
+invoice,INV-202601-000020
+bill_to,Kestrel Dynamics
+currency,USD
+period,2026-01
+issued,2026-02-02
+due,2026-03-04
+trials,563
+subtotal,2336.00
+discount_percent,0.00
+discount,0.00
+credit_applied,0.00
+total,2336.00
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,reasoning-xl,"Reasoning XL, 6 trials",1,6,108.00
+2,trials,vision-quick,"Vision quick check, 557 trials",8,557,2228.00
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+162,reasoning-xl,6,18.00,108.00
+174,vision-quick,38,4.00,152.00
+184,vision-quick,89,4.00,356.00
+195,vision-quick,77,4.00,308.00
+205,vision-quick,53,4.00,212.00
+222,vision-quick,74,4.00,296.00
+229,vision-quick,76,4.00,304.00
+234,vision-quick,95,4.00,380.00
+237,vision-quick,55,4.00,220.00

@@ -1,0 +1,47 @@
+invoice,INV-202602-000023
+bill_to,Meridian Labs
+currency,USD
+period,2026-02
+issued,2026-03-01
+due,2026-03-31
+trials,3395
+subtotal,33946.50
+discount_percent,5.00
+discount,1697.33
+credit_applied,0.00
+total,32249.17
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,agentic-browse,"Agentic browsing, 399 trials",4,399,5985.00
+2,trials,code-repair,"Code repair, 1742 trials",7,1742,10452.00
+3,trials,reasoning-xl,"Reasoning XL, 129 trials",3,129,2322.00
+4,trials,swe-long-horizon,"Long-horizon SWE, 1125 trials",10,1125,15187.50
+5,discount,,"Volume discount, 5.00% on $10000.00 or more",,,-1697.33
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+250,swe-long-horizon,97,13.50,1309.50
+253,agentic-browse,101,15.00,1515.00
+261,swe-long-horizon,180,13.50,2430.00
+264,code-repair,182,6.00,1092.00
+268,code-repair,324,6.00,1944.00
+271,swe-long-horizon,80,13.50,1080.00
+274,code-repair,341,6.00,2046.00
+277,code-repair,156,6.00,936.00
+282,swe-long-horizon,88,13.50,1188.00
+283,code-repair,288,6.00,1728.00
+289,code-repair,322,6.00,1932.00
+294,swe-long-horizon,61,13.50,823.50
+298,agentic-browse,102,15.00,1530.00
+300,code-repair,129,6.00,774.00
+303,agentic-browse,84,15.00,1260.00
+305,swe-long-horizon,136,13.50,1836.00
+309,agentic-browse,112,15.00,1680.00
+311,swe-long-horizon,136,13.50,1836.00
+313,reasoning-xl,65,18.00,1170.00
+317,swe-long-horizon,113,13.50,1525.50
+320,swe-long-horizon,97,13.50,1309.50
+324,swe-long-horizon,137,13.50,1849.50
+328,reasoning-xl,34,18.00,612.00
+329,reasoning-xl,30,18.00,540.00

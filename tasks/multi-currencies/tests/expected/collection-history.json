@@ -1,0 +1,515 @@
+{
+  "ledger": [
+    {
+      "token": "U-FIRST:0",
+      "receipt": "U1",
+      "invoice": "6",
+      "amount": "784.00",
+      "booked_usd": "784.00",
+      "settled_usd": "784.00",
+      "difference_usd": "0.00",
+      "applied_at": "2025-12-10T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "U-SECOND:0",
+      "receipt": "U1",
+      "invoice": "12",
+      "amount": "816.00",
+      "booked_usd": "816.00",
+      "settled_usd": "816.00",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-10T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-FIRST:0",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "4000.01",
+      "booked_usd": "4698.01",
+      "settled_usd": "4698.01",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-10T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "U-UNDO:0",
+      "receipt": "U1",
+      "invoice": "6",
+      "amount": "-784.00",
+      "booked_usd": "-784.00",
+      "settled_usd": "-784.00",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-11T10:00:00Z",
+      "reverses": "U-FIRST:0"
+    },
+    {
+      "token": "U-REMAP:0",
+      "receipt": "U1",
+      "invoice": "6",
+      "amount": "780.00",
+      "booked_usd": "780.00",
+      "settled_usd": "780.00",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-12T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "G-FIRST:0",
+      "receipt": "G1",
+      "invoice": "13",
+      "amount": "533.75",
+      "booked_usd": "718.37",
+      "settled_usd": "718.37",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-12T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "U-REV:0",
+      "receipt": "U1",
+      "invoice": "12",
+      "amount": "-816.00",
+      "booked_usd": "-816.00",
+      "settled_usd": "-816.00",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-13T10:00:00Z",
+      "reverses": "U-SECOND:0"
+    },
+    {
+      "token": "U-REV:1",
+      "receipt": "U1",
+      "invoice": "6",
+      "amount": "-780.00",
+      "booked_usd": "-780.00",
+      "settled_usd": "-780.00",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-13T10:00:00Z",
+      "reverses": "U-REMAP:0"
+    },
+    {
+      "token": "H-FIRST:0",
+      "receipt": "H1",
+      "invoice": "8",
+      "amount": "2852.10",
+      "booked_usd": "2852.10",
+      "settled_usd": "2852.10",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-15T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-TAIL:0",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "2294.29",
+      "booked_usd": "2694.65",
+      "settled_usd": "2694.65",
+      "difference_usd": "0.00",
+      "applied_at": "2026-01-20T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-SECOND:0",
+      "receipt": "E1",
+      "invoice": "17",
+      "amount": "1700.02",
+      "booked_usd": "2014.52",
+      "settled_usd": "1996.67",
+      "difference_usd": "-17.85",
+      "applied_at": "2026-02-03T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "G-SECOND:0",
+      "receipt": "G1",
+      "invoice": "21",
+      "amount": "400.01",
+      "booked_usd": "547.96",
+      "settled_usd": "538.37",
+      "difference_usd": "-9.59",
+      "applied_at": "2026-02-03T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-UNDO-FIRST:0",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "-4000.01",
+      "booked_usd": "-4698.01",
+      "settled_usd": "-4698.01",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-04T10:00:00Z",
+      "reverses": "E-FIRST:0"
+    },
+    {
+      "token": "E-REMAP:0",
+      "receipt": "E1",
+      "invoice": "17",
+      "amount": "3000.03",
+      "booked_usd": "3555.04",
+      "settled_usd": "3523.54",
+      "difference_usd": "-31.50",
+      "applied_at": "2026-02-04T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-REMAP:1",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "1000.01",
+      "booked_usd": "1174.51",
+      "settled_usd": "1174.51",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-04T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "G-UNDO:0",
+      "receipt": "G1",
+      "invoice": "13",
+      "amount": "-533.75",
+      "booked_usd": "-718.37",
+      "settled_usd": "-718.37",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-04T10:00:00Z",
+      "reverses": "G-FIRST:0"
+    },
+    {
+      "token": "G-REMAP:0",
+      "receipt": "G1",
+      "invoice": "21",
+      "amount": "500.03",
+      "booked_usd": "684.97",
+      "settled_usd": "672.99",
+      "difference_usd": "-11.98",
+      "applied_at": "2026-02-04T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "G-REMAP:1",
+      "receipt": "G1",
+      "invoice": "13",
+      "amount": "100.01",
+      "booked_usd": "134.60",
+      "settled_usd": "134.60",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-04T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "U-TOPUP:0",
+      "receipt": "U2",
+      "invoice": "6",
+      "amount": "99.99",
+      "booked_usd": "99.99",
+      "settled_usd": "99.99",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-05T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "H-UNDO:0",
+      "receipt": "H1",
+      "invoice": "8",
+      "amount": "-2852.10",
+      "booked_usd": "-2852.10",
+      "settled_usd": "-2852.10",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-05T10:00:00Z",
+      "reverses": "H-FIRST:0"
+    },
+    {
+      "token": "H-REMAP:0",
+      "receipt": "H1",
+      "invoice": "8",
+      "amount": "2800.03",
+      "booked_usd": "2800.03",
+      "settled_usd": "2800.03",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-06T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "H-REV:0",
+      "receipt": "H1",
+      "invoice": "8",
+      "amount": "-2800.03",
+      "booked_usd": "-2800.03",
+      "settled_usd": "-2800.03",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-07T10:00:00Z",
+      "reverses": "H-REMAP:0"
+    },
+    {
+      "token": "E-TOPUP:0",
+      "receipt": "E2",
+      "invoice": "9",
+      "amount": "100.11",
+      "booked_usd": "117.58",
+      "settled_usd": "118.63",
+      "difference_usd": "1.05",
+      "applied_at": "2026-02-12T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "G-TOPUP:0",
+      "receipt": "G2",
+      "invoice": "13",
+      "amount": "433.74",
+      "booked_usd": "583.77",
+      "settled_usd": "594.16",
+      "difference_usd": "10.39",
+      "applied_at": "2026-02-15T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-UNDO-TAIL:0",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "-2294.29",
+      "booked_usd": "-2694.65",
+      "settled_usd": "-2694.65",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-16T10:00:00Z",
+      "reverses": "E-TAIL:0"
+    },
+    {
+      "token": "G-REV:0",
+      "receipt": "G1",
+      "invoice": "21",
+      "amount": "-400.01",
+      "booked_usd": "-547.96",
+      "settled_usd": "-538.37",
+      "difference_usd": "9.59",
+      "applied_at": "2026-02-16T10:00:00Z",
+      "reverses": "G-SECOND:0"
+    },
+    {
+      "token": "G-REV:1",
+      "receipt": "G1",
+      "invoice": "21",
+      "amount": "-500.03",
+      "booked_usd": "-684.97",
+      "settled_usd": "-672.99",
+      "difference_usd": "11.98",
+      "applied_at": "2026-02-16T10:00:00Z",
+      "reverses": "G-REMAP:0"
+    },
+    {
+      "token": "G-REV:2",
+      "receipt": "G1",
+      "invoice": "13",
+      "amount": "-100.01",
+      "booked_usd": "-134.60",
+      "settled_usd": "-134.60",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-16T10:00:00Z",
+      "reverses": "G-REMAP:1"
+    },
+    {
+      "token": "E-REUSE:0",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "2294.25",
+      "booked_usd": "2694.60",
+      "settled_usd": "2694.60",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-17T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "G-EXCESS:0",
+      "receipt": "G2",
+      "invoice": "21",
+      "amount": "66.29",
+      "booked_usd": "90.81",
+      "settled_usd": "90.81",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-17T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-REPLACEMENT:0",
+      "receipt": "E3",
+      "invoice": "9",
+      "amount": "2899.93",
+      "booked_usd": "3405.97",
+      "settled_usd": "3436.42",
+      "difference_usd": "30.45",
+      "applied_at": "2026-02-20T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-REV:0",
+      "receipt": "E1",
+      "invoice": "17",
+      "amount": "-1700.02",
+      "booked_usd": "-2014.52",
+      "settled_usd": "-1996.67",
+      "difference_usd": "17.85",
+      "applied_at": "2026-02-21T10:00:00Z",
+      "reverses": "E-SECOND:0"
+    },
+    {
+      "token": "E-REV:1",
+      "receipt": "E1",
+      "invoice": "17",
+      "amount": "-3000.03",
+      "booked_usd": "-3555.04",
+      "settled_usd": "-3523.54",
+      "difference_usd": "31.50",
+      "applied_at": "2026-02-21T10:00:00Z",
+      "reverses": "E-REMAP:0"
+    },
+    {
+      "token": "E-REV:2",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "-1000.01",
+      "booked_usd": "-1174.51",
+      "settled_usd": "-1174.51",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-21T10:00:00Z",
+      "reverses": "E-REMAP:1"
+    },
+    {
+      "token": "E-REV:3",
+      "receipt": "E1",
+      "invoice": "9",
+      "amount": "-2294.25",
+      "booked_usd": "-2694.60",
+      "settled_usd": "-2694.60",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-21T10:00:00Z",
+      "reverses": "E-REUSE:0"
+    },
+    {
+      "token": "E-EXCESS:0",
+      "receipt": "E3",
+      "invoice": "17",
+      "amount": "100.16",
+      "booked_usd": "118.69",
+      "settled_usd": "118.69",
+      "difference_usd": "0.00",
+      "applied_at": "2026-02-22T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-UNDO-REPLACEMENT:0",
+      "receipt": "E3",
+      "invoice": "9",
+      "amount": "-2899.93",
+      "booked_usd": "-3405.97",
+      "settled_usd": "-3436.42",
+      "difference_usd": "-30.45",
+      "applied_at": "2026-02-23T10:00:00Z",
+      "reverses": "E-REPLACEMENT:0"
+    },
+    {
+      "token": "E-FINAL-REMAP:0",
+      "receipt": "E3",
+      "invoice": "17",
+      "amount": "2000.02",
+      "booked_usd": "2370.02",
+      "settled_usd": "2370.03",
+      "difference_usd": "0.01",
+      "applied_at": "2026-02-24T10:00:00Z",
+      "reverses": null
+    },
+    {
+      "token": "E-FINAL-REMAP:1",
+      "receipt": "E3",
+      "invoice": "9",
+      "amount": "899.91",
+      "booked_usd": "1056.94",
+      "settled_usd": "1066.39",
+      "difference_usd": "9.45",
+      "applied_at": "2026-02-24T10:00:00Z",
+      "reverses": null
+    }
+  ],
+  "invoices": {
+    "6": {
+      "account_id": 7,
+      "currency": "USD",
+      "number": "INV-202511-000006",
+      "total": "784.00",
+      "paid": "99.99",
+      "outstanding": "684.01",
+      "carrying_usd": "684.01"
+    },
+    "12": {
+      "account_id": 7,
+      "currency": "USD",
+      "number": "INV-202512-000012",
+      "total": "816.00",
+      "paid": "0.00",
+      "outstanding": "816.00",
+      "carrying_usd": "816.00"
+    },
+    "8": {
+      "account_id": 3,
+      "currency": "USD",
+      "number": "INV-202512-000008",
+      "total": "2852.10",
+      "paid": "0.00",
+      "outstanding": "2852.10",
+      "carrying_usd": "2852.10"
+    },
+    "9": {
+      "account_id": 4,
+      "currency": "EUR",
+      "number": "INV-202512-000009",
+      "total": "6294.30",
+      "paid": "1000.02",
+      "outstanding": "5294.28",
+      "carrying_usd": "6218.14"
+    },
+    "17": {
+      "account_id": 4,
+      "currency": "EUR",
+      "number": "INV-202601-000017",
+      "total": "7572.40",
+      "paid": "2100.18",
+      "outstanding": "5472.22",
+      "carrying_usd": "6484.58"
+    },
+    "13": {
+      "account_id": 8,
+      "currency": "GBP",
+      "number": "INV-202512-000013",
+      "total": "533.75",
+      "paid": "433.74",
+      "outstanding": "100.01",
+      "carrying_usd": "134.60"
+    },
+    "21": {
+      "account_id": 8,
+      "currency": "GBP",
+      "number": "INV-202601-000021",
+      "total": "1085.30",
+      "paid": "66.29",
+      "outstanding": "1019.01",
+      "carrying_usd": "1395.90"
+    }
+  },
+  "unapplied": {
+    "U1": "0.00",
+    "U2": "0.02",
+    "E1": "0.00",
+    "E2": "0.00",
+    "E3": "0.00",
+    "G1": "0.00",
+    "G2": "0.00",
+    "H1": "0.00",
+    "P1": "101.03"
+  },
+  "reversed": [
+    "E1",
+    "G1",
+    "H1",
+    "U1"
+  ]
+}

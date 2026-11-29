@@ -1,0 +1,43 @@
+name: capacity_headroom
+title: Capacity headroom and run-out forecast
+description: >
+  For each GPU type, how much of the quota the last window used, how that
+  compares with the window before, and the day average use reaches the quota
+  if it keeps growing at that rate. Ask AWS for a limit increase well before.
+params:
+  as_of: {type: date, default: today, help: Day after the last day of the recent window}
+  window_days: {type: int, default: 28}
+from: gpu_quota q
+joins:
+  - table: usage_records u
+    type: left
+    condition: >
+      u.gpu_type = q.gpu_type
+      AND u.ended_at >= date(:as_of, '-' || (2 * :window_days) || ' days')
+      AND u.ended_at < :as_of
+group_by: [gpu_type]
+columns:
+  - {name: gpu_type, expr: q.gpu_type}
+  - {name: quota, expr: q.quota, type: int}
+  - {name: in_use, expr: q.in_use, type: int}
+  - {name: available, expr: q.quota - q.in_use, type: int}
+  - name: recent_gpu_seconds
+    type: seconds
+    hidden: true
+    expr: >
+      SUM(CASE WHEN u.ended_at >= date(:as_of, '-' || :window_days || ' days')
+               THEN u.gpu_seconds ELSE 0 END)
+  - name: prior_gpu_seconds
+    type: seconds
+    hidden: true
+    expr: >
+      SUM(CASE WHEN u.ended_at < date(:as_of, '-' || :window_days || ' days')
+               THEN u.gpu_seconds ELSE 0 END)
+  - {name: prior_gpu_hours, op: hours, of: [prior_gpu_seconds], type: hours}
+  - {name: recent_gpu_hours, op: hours, of: [recent_gpu_seconds], type: hours}
+  - {name: quota_hours, expr: "q.quota * 24 * :window_days", type: hours}
+  - {name: utilisation_percent, op: percent, of: [recent_gpu_hours, quota_hours], type: percent}
+  - {name: growth_percent, transform: forecast_runout, type: percent}
+  - {name: days_to_full, transform: forecast_runout, type: int}
+  - {name: runs_out_on, transform: forecast_runout}
+sort: [gpu_type]

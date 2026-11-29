@@ -1,0 +1,43 @@
+name: fleet_utilisation
+title: Fleet utilisation by GPU type and day
+description: >
+  GPU-hours used against the GPU-hours our quota allowed, per UTC day. A job
+  that runs over midnight is split between the days it touched. Jobs still
+  running count up to now. Quota is today's quota for every day shown.
+params:
+  start: {type: date, default: today-14d, help: First day}
+  end: {type: date, default: today, help: Day after the last day}
+  gpu_type: {type: text, choices: [a10g, l4, h100]}
+from: calendar_days d
+joins:
+  - table: gpu_quota q
+    condition: q.quota > 0
+  - table: jobs j
+    type: left
+    condition: >
+      j.gpu_type = q.gpu_type
+      AND j.started_at IS NOT NULL
+      AND j.started_at < d.next_day || 'T00:00:00Z'
+      AND COALESCE(j.ended_at, :now) > d.day || 'T00:00:00Z'
+where:
+  - d.day >= :start
+  - d.day < :end
+  - ":gpu_type IS NULL OR q.gpu_type = :gpu_type"
+group_by: [day, gpu_type]
+columns:
+  - {name: day, expr: d.day}
+  - {name: gpu_type, expr: q.gpu_type}
+  - {name: jobs, expr: COUNT(j.id), type: int}
+  - name: gpu_seconds
+    type: seconds
+    hidden: true
+    expr: >
+      SUM(j.gpu_count * (MIN(unixepoch(COALESCE(j.ended_at, :now)), unixepoch(d.next_day))
+                         - MAX(unixepoch(j.started_at), unixepoch(d.day))))
+  - {name: gpu_hours, op: hours, of: [gpu_seconds], type: hours}
+  - {name: quota, expr: MAX(q.quota), type: int}
+  - {name: quota_hours, expr: MAX(q.quota) * 24, type: hours}
+  - {name: idle_hours, op: sub, of: [quota_hours, gpu_hours], type: hours}
+  - {name: utilisation_percent, op: percent, of: [gpu_hours, quota_hours], type: percent}
+totals: {label: TOTAL, sum: [gpu_seconds, quota_hours]}
+sort: [day, gpu_type]

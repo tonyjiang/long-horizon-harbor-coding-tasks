@@ -1,0 +1,1185 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /tests
+configfile: pytest.ini
+plugins: json-ctrf-0.3.5
+collecting ... collected 505 items
+
+test_admin_routes.py::test_new_routes_require_the_admin_token PASSED     [  0%]
+test_admin_routes.py::test_currencies_are_listed_sorted_by_code PASSED   [  0%]
+test_admin_routes.py::test_unknown_currency_code_is_a_404 PASSED         [  0%]
+test_admin_routes.py::test_euro_and_sterling_lists_are_in_place PASSED   [  0%]
+test_admin_routes.py::test_price_history_per_currency__EUR PASSED        [  0%]
+test_admin_routes.py::test_price_history_per_currency__GBP PASSED        [  1%]
+test_admin_routes.py::test_dollar_list_through_the_currency_routes PASSED [  1%]
+test_admin_routes.py::test_setting_a_euro_price PASSED                   [  1%]
+test_admin_routes.py::test_price_route_checks_as_the_dollar_route_does PASSED [  1%]
+test_admin_routes.py::test_dollar_price_through_the_currency_route PASSED [  1%]
+test_admin_routes.py::test_discount_tiers_per_currency_are_in_place__EUR PASSED [  2%]
+test_admin_routes.py::test_discount_tiers_per_currency_are_in_place__GBP PASSED [  2%]
+test_admin_routes.py::test_discount_tiers_per_currency_are_in_place__USD PASSED [  2%]
+test_admin_routes.py::test_setting_and_removing_a_sterling_tier PASSED   [  2%]
+test_admin_routes.py::test_rate_sheet_is_loaded_as_quoted PASSED         [  2%]
+test_admin_routes.py::test_rates_of_one_month PASSED                     [  3%]
+test_admin_routes.py::test_setting_a_rate PASSED                         [  3%]
+test_admin_routes.py::test_bad_rates_are_refused PASSED                  [  3%]
+test_admin_routes.py::test_realised_route_needs_a_month PASSED           [  3%]
+test_admin_routes.py::test_seeded_accounts_are_dollar_accounts PASSED    [  3%]
+test_admin_routes.py::test_creating_accounts_in_a_currency PASSED        [  4%]
+test_admin_routes.py::test_currency_change_is_validated PASSED           [  4%]
+test_admin_routes.py::test_journal_schema_parameter PASSED               [  4%]
+test_allocation_corrections.py::test_correction_restores_cash_without_reversing_the_bank PASSED [  4%]
+test_allocation_corrections.py::test_correction_batch_failure_reserves_nothing PASSED [  4%]
+test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__empty PASSED [  5%]
+test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__duplicate PASSED [  5%]
+test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__boolean PASSED [  5%]
+test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__string PASSED [  5%]
+test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__zero PASSED [  5%]
+test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__negative PASSED [  6%]
+test_allocation_corrections.py::test_correction_and_allocation_share_the_receipt_replay_namespace PASSED [  6%]
+test_allocation_corrections.py::test_inactive_inverse_wrong_receipt_and_synthetic_allocations_are_refused PASSED [  6%]
+test_allocation_corrections.py::test_correction_cannot_precede_its_original_allocation PASSED [  6%]
+test_allocation_corrections.py::test_reallocate_then_reverse_only_the_still_active_originals PASSED [  6%]
+test_allocation_corrections.py::test_correcting_cents_can_have_zero_original_amount_and_nonzero_fx PASSED [  7%]
+test_allocation_corrections.py::test_correct_old_currency_after_change_and_through_cli PASSED [  7%]
+test_allocation_corrections.py::test_correction_is_admin_only PASSED     [  7%]
+test_billing.py::test_accounts_were_created_in_their_currencies PASSED   [  7%]
+test_billing.py::test_customer_prices_are_their_currencys_list__eur_mix_EUR PASSED [  7%]
+test_billing.py::test_customer_prices_are_their_currencys_list__gbp_mix_GBP PASSED [  8%]
+test_billing.py::test_quotes_use_the_callers_list__eur_mix_EUR PASSED    [  8%]
+test_billing.py::test_quotes_use_the_callers_list__gbp_mix_GBP PASSED    [  8%]
+test_billing.py::test_suite_without_a_price_in_the_currency PASSED       [  8%]
+test_billing.py::test_unbilled_charges_are_in_the_account_currency PASSED [  8%]
+test_billing.py::test_unbilled_charges_in_two_currencies PASSED          [  9%]
+test_billing.py::test_charges_are_in_the_currency_of_the_delivery_month PASSED [  9%]
+test_billing.py::test_evaluation_delivered_across_the_month_end PASSED   [  9%]
+test_billing.py::test_march_drafts__chg PASSED                           [  9%]
+test_billing.py::test_march_drafts__chg2 PASSED                          [  9%]
+test_billing.py::test_march_drafts__eur_half PASSED                      [ 10%]
+test_billing.py::test_march_drafts__eur_mix PASSED                       [ 10%]
+test_billing.py::test_march_drafts__eur_span PASSED                      [ 10%]
+test_billing.py::test_march_drafts__eur_up PASSED                        [ 10%]
+test_billing.py::test_march_drafts__gbp_down PASSED                      [ 10%]
+test_billing.py::test_march_drafts__gbp_mix PASSED                       [ 11%]
+test_billing.py::test_march_drafts__usd_ctrl PASSED                      [ 11%]
+test_billing.py::test_euro_tier_is_compared_in_euro PASSED               [ 11%]
+test_billing.py::test_euro_discount_rounds_half_to_even PASSED           [ 11%]
+test_billing.py::test_sterling_discount_rounds_down PASSED               [ 11%]
+test_billing.py::test_dollar_discount_still_uses_the_dollar_tiers PASSED [ 12%]
+test_billing.py::test_invoices_show_currency_wherever_they_appear PASSED [ 12%]
+test_billing.py::test_operator_sees_the_customers_figures PASSED         [ 12%]
+test_billing.py::test_running_issuing_paying_and_voiding_answer_with_currency PASSED [ 12%]
+test_billing.py::test_receivables_one_row_per_account_and_currency PASSED [ 12%]
+test_billing.py::test_provisional_charges_are_redone_when_the_month_is_run PASSED [ 13%]
+test_billing.py::test_grant_is_in_the_accounts_currency PASSED           [ 13%]
+test_billing.py::test_credit_views_are_in_the_accounts_currency PASSED   [ 13%]
+test_billing.py::test_credit_applies_to_an_invoice_in_its_currency PASSED [ 13%]
+test_billing.py::test_old_currency_month_finds_no_credit PASSED          [ 13%]
+test_billing.py::test_change_blocked_by_a_draft_before_it PASSED         [ 14%]
+test_billing.py::test_change_blocked_by_an_issued_invoice_on_or_after_it PASSED [ 14%]
+test_billing.py::test_change_answers_as_the_get PASSED                   [ 14%]
+test_billing.py::test_change_rebuilds_the_draft_in_the_new_currency PASSED [ 14%]
+test_billing.py::test_change_converts_credit_at_the_effective_months_booking_rate PASSED [ 14%]
+test_billing.py::test_change_converts_euro_credit_half_to_even PASSED    [ 15%]
+test_billing.py::test_euro_to_sterling_goes_through_dollars_unrounded PASSED [ 15%]
+test_billing.py::test_expired_or_empty_credit_is_not_converted PASSED    [ 15%]
+test_billing.py::test_change_emits_an_event__chg_GBP_USD PASSED          [ 15%]
+test_billing.py::test_change_emits_an_event__chg2_EUR_USD PASSED         [ 15%]
+test_billing.py::test_change_sends_the_owner_one_email__chg_GBP_USD_287_40_GBP_218_76 PASSED [ 16%]
+test_billing.py::test_change_sends_the_owner_one_email__chg2_EUR_USD_123_48_EUR_102_61 PASSED [ 16%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__chg PASSED [ 16%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__chg2 PASSED [ 16%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_half PASSED [ 16%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_mix PASSED [ 17%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_span PASSED [ 17%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_up PASSED [ 17%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__gbp_down PASSED [ 17%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__gbp_mix PASSED [ 17%]
+test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__usd_ctrl PASSED [ 18%]
+test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__eur_half PASSED [ 18%]
+test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__eur_up PASSED [ 18%]
+test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__gbp_down PASSED [ 18%]
+test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__usd_ctrl PASSED [ 18%]
+test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__eur_mix PASSED [ 19%]
+test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__gbp_mix PASSED [ 19%]
+test_books.py::test_unissued_drafts_still_convert_at_the_average PASSED  [ 19%]
+test_books.py::test_published_average_is_used_and_nothing_is_stored_converted PASSED [ 19%]
+test_books.py::test_direction_of_the_pair_decides_multiply_or_divide PASSED [ 19%]
+test_books.py::test_month_without_a_row_uses_the_latest_earlier_booking_rate PASSED [ 20%]
+test_books.py::test_by_month_is_the_sum_of_the_by_account_rows PASSED    [ 20%]
+test_books.py::test_by_suite_adds_per_account_conversions PASSED         [ 20%]
+test_books.py::test_by_evaluation_adds_per_delivery_month PASSED         [ 20%]
+test_books.py::test_revenue_by_currency_report PASSED                    [ 20%]
+test_books.py::test_journal_customer_lines__chg PASSED                   [ 20%]
+test_books.py::test_journal_customer_lines__chg2 PASSED                  [ 21%]
+test_books.py::test_journal_customer_lines__eur_half PASSED              [ 21%]
+test_books.py::test_journal_customer_lines__eur_mix PASSED               [ 21%]
+test_books.py::test_journal_customer_lines__eur_span PASSED              [ 21%]
+test_books.py::test_journal_customer_lines__eur_up PASSED                [ 21%]
+test_books.py::test_journal_customer_lines__gbp_down PASSED              [ 22%]
+test_books.py::test_journal_customer_lines__gbp_mix PASSED               [ 22%]
+test_books.py::test_journal_customer_lines__usd_ctrl PASSED              [ 22%]
+test_books.py::test_journal_customer_lines_at_the_issue_rate PASSED      [ 22%]
+test_books.py::test_journals_validate_and_balance__drafts_2026_03 PASSED [ 22%]
+test_books.py::test_journals_validate_and_balance__settled_2026_03 PASSED [ 23%]
+test_books.py::test_journals_validate_and_balance__settled_2026_04 PASSED [ 23%]
+test_books.py::test_journals_validate_and_balance__settled_2026_05 PASSED [ 23%]
+test_books.py::test_realised_differences_of_the_month PASSED             [ 23%]
+test_books.py::test_exchange_difference_lines_in_journal_v2 PASSED       [ 23%]
+test_books.py::test_journal_v2_csv_and_command PASSED                    [ 24%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__E1 PASSED [ 24%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__E2 PASSED [ 24%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__E3 PASSED [ 24%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__G1 PASSED [ 24%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__G2 PASSED [ 25%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__H1 PASSED [ 25%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__P1 PASSED [ 25%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__U1 PASSED [ 25%]
+test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__U2 PASSED [ 25%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__6 PASSED [ 26%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__8 PASSED [ 26%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__9 PASSED [ 26%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__12 PASSED [ 26%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__13 PASSED [ 26%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__17 PASSED [ 27%]
+test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__21 PASSED [ 27%]
+test_collection_history.py::test_reconstruction_preserves_sent_history_credit_events_and_existing_exports PASSED [ 27%]
+test_collection_history.py::test_new_cash_that_has_no_remittance_is_not_a_credit_grant PASSED [ 27%]
+test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__4_EUR_10766_50 PASSED [ 27%]
+test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__8_GBP_1119_02 PASSED [ 28%]
+test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__7_USD_3836_01 PASSED [ 28%]
+test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__3_USD_2852_10 PASSED [ 28%]
+test_collection_history.py::test_historical_statement_and_normalized_replay_key_survive_the_cli PASSED [ 28%]
+test_collection_history.py::test_reconstructed_fx_and_journal_use_signed_monthly_carrying_portions__2025_12 PASSED [ 28%]
+test_collection_history.py::test_reconstructed_fx_and_journal_use_signed_monthly_carrying_portions__2026_01 PASSED [ 29%]
+test_collection_history.py::test_reconstructed_fx_and_journal_use_signed_monthly_carrying_portions__2026_02 PASSED [ 29%]
+test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__4_EUR_2026_01 PASSED [ 29%]
+test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__4_EUR_2026_02 PASSED [ 29%]
+test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__8_GBP_2026_01 PASSED [ 29%]
+test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__8_GBP_2026_02 PASSED [ 30%]
+test_collection_history.py::test_imported_replay_keys_survive_future_processes_and_bank_reversals PASSED [ 30%]
+test_collection_history.py::test_later_correction_reuses_restored_historical_carrying_then_reverses_active_only PASSED [ 30%]
+test_collection_history.py::test_rate_sheet_edit_replays_reconstructed_originals_and_exact_inverses PASSED [ 30%]
+test_collection_history.py::test_reconstructed_bank_reversal_identity_cannot_be_imported_as_new_cash PASSED [ 30%]
+test_collection_history.py::test_upgrade_is_noop_and_preserves_all_original_evidence_and_clock PASSED [ 31%]
+test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__conflicting_event PASSED [ 31%]
+test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__late_unknown_reference PASSED [ 31%]
+test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__conflicting_bank PASSED [ 31%]
+test_frozen_flows.py::test_dollar_session_plays_out_as_before__api_billing_month PASSED [ 31%]
+test_frozen_flows.py::test_dollar_session_plays_out_as_before__cli_billing_month PASSED [ 32%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__accounts PASSED [ 32%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__aws_prices PASSED [ 32%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs PASSED [ 32%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__credits PASSED [ 32%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_detail PASSED [ 33%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_list PASSED [ 33%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__exports PASSED [ 33%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops PASSED [ 33%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__fleet PASSED [ 33%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__gpu_types_capacity_quota PASSED [ 34%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__invoices PASSED [ 34%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_detail PASSED [ 34%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_list PASSED [ 34%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__margin PASSED [ 34%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__suites_and_prices PASSED [ 35%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__usage PASSED [ 35%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__1 PASSED  [ 35%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__2 PASSED  [ 35%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__3 PASSED  [ 35%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__4 PASSED  [ 36%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__5 PASSED  [ 36%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__6 PASSED  [ 36%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__7 PASSED  [ 36%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__8 PASSED  [ 36%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__9 PASSED  [ 37%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__account_list PASSED [ 37%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price_history PASSED [ 37%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price_list PASSED [ 37%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__budget_alerts PASSED [ 37%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__budget_history PASSED [ 38%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__budget_list PASSED [ 38%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__budget_status PASSED [ 38%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__commitment_list PASSED [ 38%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__commitment_utilisation PASSED [ 38%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_account PASSED [ 39%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_evaluation PASSED [ 39%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_month PASSED [ 39%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_suite PASSED [ 39%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_evaluation PASSED [ 39%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_uncosted PASSED [ 40%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost_wasted PASSED [ 40%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__credit_balances PASSED [ 40%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__credit_ledger PASSED [ 40%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__credit_show PASSED [ 40%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__discount_list PASSED [ 40%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation_list PASSED [ 41%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation_show PASSED [ 41%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__events_tail PASSED [ 41%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__export_list PASSED [ 41%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__fleet_list PASSED [ 41%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__invoice_list PASSED [ 42%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__invoice_receivables PASSED [ 42%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__invoice_show PASSED [ 42%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__job_list PASSED [ 42%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__job_show PASSED [ 42%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_account PASSED [ 43%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_evaluation PASSED [ 43%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_month PASSED [ 43%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_suite PASSED [ 43%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__outbox_list PASSED [ 43%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__outbox_show PASSED [ 44%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__price_history PASSED [ 44%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__price_list PASSED [ 44%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__quota_show PASSED [ 44%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile_bills PASSED [ 44%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile_show PASSED [ 45%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_list PASSED [ 45%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__suite_list PASSED [ 45%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__zone_health PASSED [ 45%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__account_list PASSED [ 45%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_balances PASSED [ 46%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_ledger_3 PASSED [ 46%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_ledger_9 PASSED [ 46%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_show_3 PASSED [ 46%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_show_9 PASSED [ 46%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_list_limit_100 PASSED [ 47%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_receivables PASSED [ 47%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_show_30 PASSED [ 47%]
+test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_show_8 PASSED [ 47%]
+test_frozen_surface.py::test_reports_answer_as_before__aws_spend PASSED  [ 47%]
+test_frozen_surface.py::test_reports_answer_as_before__aws_spend_p_start_2025_11_01 PASSED [ 48%]
+test_frozen_surface.py::test_reports_answer_as_before__budget_burn PASSED [ 48%]
+test_frozen_surface.py::test_reports_answer_as_before__capacity_headroom PASSED [ 48%]
+test_frozen_surface.py::test_reports_answer_as_before__commitment_utilisation PASSED [ 48%]
+test_frozen_surface.py::test_reports_answer_as_before__fleet_utilisation PASSED [ 48%]
+test_frozen_surface.py::test_reports_answer_as_before__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20 PASSED [ 49%]
+test_frozen_surface.py::test_reports_answer_as_before__job_cost_audit PASSED [ 49%]
+test_frozen_surface.py::test_reports_answer_as_before__job_outcomes PASSED [ 49%]
+test_frozen_surface.py::test_reports_answer_as_before__job_outcomes_p_start_2025_11_01 PASSED [ 49%]
+test_frozen_surface.py::test_reports_answer_as_before__queue_wait PASSED [ 49%]
+test_frozen_surface.py::test_reports_answer_as_before__zone_health PASSED [ 50%]
+test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2025_11 PASSED [ 50%]
+test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2025_12 PASSED [ 50%]
+test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2026_01 PASSED [ 50%]
+test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2026_02 PASSED [ 50%]
+test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2026_03 PASSED [ 51%]
+test_history.py::test_upgrade_applies_to_production PASSED               [ 51%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__1 PASSED [ 51%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__2 PASSED [ 51%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__3 PASSED [ 51%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__4 PASSED [ 52%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__5 PASSED [ 52%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__6 PASSED [ 52%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__7 PASSED [ 52%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__8 PASSED [ 52%]
+test_history.py::test_account_currency_and_history_follow_the_order_form__9 PASSED [ 53%]
+test_history.py::test_fake_suites_are_gone_from_admin_listings PASSED    [ 53%]
+test_history.py::test_fake_suites_are_gone_from_cli_listings PASSED      [ 53%]
+test_history.py::test_fake_suites_are_gone_for_customers__1 PASSED       [ 53%]
+test_history.py::test_fake_suites_are_gone_for_customers__2 PASSED       [ 53%]
+test_history.py::test_fake_suites_are_gone_for_customers__3 PASSED       [ 54%]
+test_history.py::test_fake_suites_are_gone_for_customers__4 PASSED       [ 54%]
+test_history.py::test_fake_suites_are_gone_for_customers__5 PASSED       [ 54%]
+test_history.py::test_fake_suites_are_gone_for_customers__6 PASSED       [ 54%]
+test_history.py::test_fake_suites_are_gone_for_customers__7 PASSED       [ 54%]
+test_history.py::test_fake_suites_are_gone_for_customers__8 PASSED       [ 55%]
+test_history.py::test_fake_suites_are_gone_for_customers__9 PASSED       [ 55%]
+test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__fake PASSED [ 55%]
+test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__decoy PASSED [ 55%]
+test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__recoded PASSED [ 55%]
+test_history.py::test_open_evaluations_on_fake_suites_show_the_real_suite PASSED [ 56%]
+test_history.py::test_evaluations_are_otherwise_untouched__1 PASSED      [ 56%]
+test_history.py::test_evaluations_are_otherwise_untouched__2 PASSED      [ 56%]
+test_history.py::test_evaluations_are_otherwise_untouched__3 PASSED      [ 56%]
+test_history.py::test_evaluations_are_otherwise_untouched__4 PASSED      [ 56%]
+test_history.py::test_evaluations_are_otherwise_untouched__5 PASSED      [ 57%]
+test_history.py::test_evaluations_are_otherwise_untouched__6 PASSED      [ 57%]
+test_history.py::test_evaluations_are_otherwise_untouched__7 PASSED      [ 57%]
+test_history.py::test_evaluations_are_otherwise_untouched__8 PASSED      [ 57%]
+test_history.py::test_evaluations_are_otherwise_untouched__9 PASSED      [ 57%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_CONVERTED PASSED [ 58%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_DECOY PASSED [ 58%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_DRAFT PASSED [ 58%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_DRAFT_DECOY PASSED [ 58%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_NATIVE PASSED [ 58%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_TYPED PASSED [ 59%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_UNMARKED PASSED [ 59%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__draft_usd PASSED [ 59%]
+test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__usd PASSED [ 59%]
+test_history.py::test_invoice_sent_without_its_discount_stays_as_sent PASSED [ 59%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__1 PASSED   [ 60%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__2 PASSED   [ 60%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__3 PASSED   [ 60%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__4 PASSED   [ 60%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__5 PASSED   [ 60%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__6 PASSED   [ 60%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__7 PASSED   [ 61%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__8 PASSED   [ 61%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__9 PASSED   [ 61%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__10 PASSED  [ 61%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__11 PASSED  [ 61%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__12 PASSED  [ 62%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__13 PASSED  [ 62%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__14 PASSED  [ 62%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__15 PASSED  [ 62%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__16 PASSED  [ 62%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__17 PASSED  [ 63%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__18 PASSED  [ 63%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__19 PASSED  [ 63%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__20 PASSED  [ 63%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__21 PASSED  [ 63%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__22 PASSED  [ 64%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__23 PASSED  [ 64%]
+test_history.py::test_customer_sees_exactly_the_invoice_sent__24 PASSED  [ 64%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__1 PASSED [ 64%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__2 PASSED [ 64%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__3 PASSED [ 65%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__4 PASSED [ 65%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__5 PASSED [ 65%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__6 PASSED [ 65%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__7 PASSED [ 65%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__8 PASSED [ 66%]
+test_history.py::test_customer_invoice_list_is_the_invoices_sent__9 PASSED [ 66%]
+test_history.py::test_charges_carry_their_true_currency_and_price__C_LIST PASSED [ 66%]
+test_history.py::test_charges_carry_their_true_currency_and_price__C_FAKE PASSED [ 66%]
+test_history.py::test_charges_carry_their_true_currency_and_price__C_TYPO PASSED [ 66%]
+test_history.py::test_charges_carry_their_true_currency_and_price__C_RECODED PASSED [ 67%]
+test_history.py::test_charges_carry_their_true_currency_and_price__C_DECOY PASSED [ 67%]
+test_history.py::test_charges_carry_their_true_currency_and_price__usd PASSED [ 67%]
+test_history.py::test_rare_charges_follow_the_invoice_sent__C_STALE PASSED [ 67%]
+test_history.py::test_rare_charges_follow_the_invoice_sent__C_SPAN PASSED [ 67%]
+test_history.py::test_evaluation_spanning_the_change_is_charged_in_two_currencies PASSED [ 68%]
+test_history.py::test_payments_follow_the_bank_statement__P_BANKREF PASSED [ 68%]
+test_history.py::test_payments_follow_the_bank_statement__P_PLAIN PASSED [ 68%]
+test_history.py::test_payments_follow_the_bank_statement__P_UNRECORDED PASSED [ 68%]
+test_history.py::test_every_invoice_keeps_or_gets_its_true_payment PASSED [ 68%]
+test_history.py::test_receivables_are_per_account_and_currency PASSED    [ 69%]
+test_history_books.py::test_margin_by_account__2025_11 PASSED            [ 69%]
+test_history_books.py::test_margin_by_account__2025_12 PASSED            [ 69%]
+test_history_books.py::test_margin_by_account__2026_01 PASSED            [ 69%]
+test_history_books.py::test_margin_by_account__2026_02 PASSED            [ 69%]
+test_history_books.py::test_margin_by_month PASSED                       [ 70%]
+test_history_books.py::test_margin_by_suite__2025_11 PASSED              [ 70%]
+test_history_books.py::test_margin_by_suite__2025_12 PASSED              [ 70%]
+test_history_books.py::test_margin_by_suite__2026_01 PASSED              [ 70%]
+test_history_books.py::test_margin_by_suite__2026_02 PASSED              [ 70%]
+test_history_books.py::test_margin_by_evaluation__3 PASSED               [ 71%]
+test_history_books.py::test_margin_by_evaluation__4 PASSED               [ 71%]
+test_history_books.py::test_margin_by_evaluation__5 PASSED               [ 71%]
+test_history_books.py::test_margin_by_evaluation__8 PASSED               [ 71%]
+test_history_books.py::test_margin_by_evaluation__9 PASSED               [ 71%]
+test_history_books.py::test_evaluation_margin_block__158 PASSED          [ 72%]
+test_history_books.py::test_evaluation_margin_block__220 PASSED          [ 72%]
+test_history_books.py::test_evaluation_margin_block__257 PASSED          [ 72%]
+test_history_books.py::test_evaluation_margin_block__316 PASSED          [ 72%]
+test_history_books.py::test_revenue_by_currency_report PASSED            [ 72%]
+test_history_books.py::test_journal_v1__2025_11 PASSED                   [ 73%]
+test_history_books.py::test_journal_v1__2025_12 PASSED                   [ 73%]
+test_history_books.py::test_journal_v1__2026_01 PASSED                   [ 73%]
+test_history_books.py::test_journal_v1__2026_02 PASSED                   [ 73%]
+test_history_books.py::test_journal_v2__2025_11 PASSED                   [ 73%]
+test_history_books.py::test_journal_v2__2025_12 PASSED                   [ 74%]
+test_history_books.py::test_journal_v2__2026_01 PASSED                   [ 74%]
+test_history_books.py::test_journal_v2__2026_02 PASSED                   [ 74%]
+test_history_books.py::test_realised_differences__2025_11 PASSED         [ 74%]
+test_history_books.py::test_realised_differences__2025_12 PASSED         [ 74%]
+test_history_books.py::test_realised_differences__2026_01 PASSED         [ 75%]
+test_history_books.py::test_realised_differences__2026_02 PASSED         [ 75%]
+test_history_credit.py::test_grants_follow_the_credit_notes__G_CONVERT_AT_CHANGE PASSED [ 75%]
+test_history_credit.py::test_grants_follow_the_credit_notes__G_CONVERTED PASSED [ 75%]
+test_history_credit.py::test_grants_follow_the_credit_notes__G_NOTE PASSED [ 75%]
+test_history_credit.py::test_grants_follow_the_credit_notes__G_UNMARKED PASSED [ 76%]
+test_history_credit.py::test_grants_follow_the_credit_notes__G_WRONG_CURRENCY PASSED [ 76%]
+test_history_credit.py::test_grants_follow_the_credit_notes__usd PASSED  [ 76%]
+test_history_credit.py::test_conversion_at_the_change_replaces_the_old_grant PASSED [ 76%]
+test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__3 PASSED [ 76%]
+test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__4 PASSED [ 77%]
+test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__5 PASSED [ 77%]
+test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__6 PASSED [ 77%]
+test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__8 PASSED [ 77%]
+test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__9 PASSED [ 77%]
+test_history_credit.py::test_balances_are_in_the_billing_currency_now__3 PASSED [ 78%]
+test_history_credit.py::test_balances_are_in_the_billing_currency_now__4 PASSED [ 78%]
+test_history_credit.py::test_balances_are_in_the_billing_currency_now__5 PASSED [ 78%]
+test_history_credit.py::test_balances_are_in_the_billing_currency_now__6 PASSED [ 78%]
+test_history_credit.py::test_balances_are_in_the_billing_currency_now__8 PASSED [ 78%]
+test_history_credit.py::test_balances_are_in_the_billing_currency_now__9 PASSED [ 79%]
+test_history_credit.py::test_admin_credit_balances_are_in_each_accounts_currency PASSED [ 79%]
+test_migration.py::test_new_migrations_come_after_0009 PASSED            [ 79%]
+test_migration.py::test_upgrade_is_idempotent PASSED                     [ 79%]
+test_migration.py::test_downgrade_restores_schema_and_data PASSED        [ 79%]
+test_migration.py::test_upgrade_downgrade_upgrade PASSED                 [ 80%]
+test_migration.py::test_downgrade_after_dollar_activity PASSED           [ 80%]
+test_migration.py::test_seed_builds_the_same_history_and_the_three_currencies PASSED [ 80%]
+test_month_end_closes.py::test_preview_is_deterministic_read_only_and_clock_independent PASSED [ 80%]
+test_month_end_closes.py::test_close_exposures_use_remaining_cents_and_quote_direction__EUR PASSED [ 80%]
+test_month_end_closes.py::test_close_exposures_use_remaining_cents_and_quote_direction__GBP PASSED [ 80%]
+test_month_end_closes.py::test_correction_reversal_and_four_closes_keep_their_period_state PASSED [ 81%]
+test_month_end_closes.py::test_stale_preview_is_atomic_and_its_key_can_be_used_after_repair PASSED [ 81%]
+test_month_end_closes.py::test_earliest_stale_predecessor_blocks_advancing_and_reopen_cascades PASSED [ 81%]
+test_month_end_closes.py::test_close_chain_and_replay_survive_var_copy_and_cli_processes PASSED [ 81%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__None PASSED [ 81%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__True PASSED [ 82%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_00 PASSED [ 82%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_13 PASSED [ 82%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_5 PASSED [ 82%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_05_01 PASSED [ 82%]
+test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_05T00_00_00Z PASSED [ 83%]
+test_month_end_closes.py::test_historical_revision_validation__0 PASSED  [ 83%]
+test_month_end_closes.py::test_historical_revision_validation__1 PASSED  [ 83%]
+test_month_end_closes.py::test_historical_revision_validation__abc PASSED [ 83%]
+test_month_end_closes.py::test_historical_revision_validation__1_0 PASSED [ 83%]
+test_month_end_closes.py::test_closed_open_gap_and_unknown_pack_statuses PASSED [ 84%]
+test_month_end_closes.py::test_close_replay_namespace_conflicts_across_actions_and_months PASSED [ 84%]
+test_month_end_closes.py::test_cash_change_after_preview_cannot_commit_the_old_snapshot__receipt PASSED [ 84%]
+test_month_end_closes.py::test_cash_change_after_preview_cannot_commit_the_old_snapshot__allocation PASSED [ 84%]
+test_month_end_closes.py::test_close_operations_preserve_existing_books_and_operator_side_effects PASSED [ 84%]
+test_month_end_closes.py::test_concurrent_cli_commits_are_serialized_and_preserve_replay__False PASSED [ 85%]
+test_month_end_closes.py::test_concurrent_cli_commits_are_serialized_and_preserve_replay__True PASSED [ 85%]
+test_month_end_closes.py::test_close_keys_are_required_and_bounded__missing PASSED [ 85%]
+test_month_end_closes.py::test_close_keys_are_required_and_bounded__empty PASSED [ 85%]
+test_month_end_closes.py::test_close_keys_are_required_and_bounded__whitespace PASSED [ 85%]
+test_month_end_closes.py::test_close_keys_are_required_and_bounded__too_long PASSED [ 86%]
+test_month_end_closes.py::test_customer_tokens_cannot_read_or_change_closes PASSED [ 86%]
+test_prod_frozen.py::test_dollar_customers_notice_nothing__1 PASSED      [ 86%]
+test_prod_frozen.py::test_dollar_customers_notice_nothing__2 PASSED      [ 86%]
+test_prod_frozen.py::test_dollar_customers_notice_nothing__7 PASSED      [ 86%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__1 PASSED [ 87%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__2 PASSED [ 87%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__3 PASSED [ 87%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__4 PASSED [ 87%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__5 PASSED [ 87%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__6 PASSED [ 88%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__7 PASSED [ 88%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__8 PASSED [ 88%]
+test_prod_frozen.py::test_customer_events_are_left_as_they_are__9 PASSED [ 88%]
+test_prod_frozen.py::test_event_log_is_left_as_it_is PASSED              [ 88%]
+test_prod_frozen.py::test_outbox_is_left_as_it_is PASSED                 [ 89%]
+test_prod_frozen.py::test_export_records_are_left_as_they_are PASSED     [ 89%]
+test_prod_frozen.py::test_cost_side_is_unchanged__aws_prices PASSED      [ 89%]
+test_prod_frozen.py::test_cost_side_is_unchanged__costs PASSED           [ 89%]
+test_prod_frozen.py::test_cost_side_is_unchanged__finops PASSED          [ 89%]
+test_prod_frozen.py::test_cost_side_is_unchanged__fleet PASSED           [ 90%]
+test_prod_frozen.py::test_cost_side_is_unchanged__gpu_types_capacity_quota PASSED [ 90%]
+test_prod_frozen.py::test_cost_side_is_unchanged__jobs_detail PASSED     [ 90%]
+test_prod_frozen.py::test_cost_side_is_unchanged__jobs_list PASSED       [ 90%]
+test_prod_frozen.py::test_cost_side_is_unchanged__usage PASSED           [ 90%]
+test_settlements.py::test_import_overlap_order_and_dry_run PASSED        [ 91%]
+test_settlements.py::test_conflicting_overlap_rolls_back_new_rows PASSED [ 91%]
+test_settlements.py::test_bad_receipt_cannot_poison_a_file__amount_0_00 PASSED [ 91%]
+test_settlements.py::test_bad_receipt_cannot_poison_a_file__amount_1_001 PASSED [ 91%]
+test_settlements.py::test_bad_receipt_cannot_poison_a_file__amount_1 PASSED [ 91%]
+test_settlements.py::test_bad_receipt_cannot_poison_a_file__currency_GBP PASSED [ 92%]
+test_settlements.py::test_bad_receipt_cannot_poison_a_file__received_at_2026_06_01T09_00_00Z PASSED [ 92%]
+test_settlements.py::test_bad_receipt_cannot_poison_a_file__transaction_id PASSED [ 92%]
+test_settlements.py::test_partial_payment_does_not_change_invoice_or_credit PASSED [ 92%]
+test_settlements.py::test_allocation_batch_and_retry_are_atomic PASSED   [ 92%]
+test_settlements.py::test_customer_and_currency_boundaries__USD PASSED   [ 93%]
+test_settlements.py::test_customer_and_currency_boundaries__EUR PASSED   [ 93%]
+test_settlements.py::test_customer_and_currency_boundaries__GBP PASSED   [ 93%]
+test_settlements.py::test_old_currency_receipt_can_pay_old_invoice_after_change PASSED [ 93%]
+test_settlements.py::test_tiny_installments_assign_the_last_carrying_cent PASSED [ 93%]
+test_settlements.py::test_combined_receipt_keeps_distinct_invoice_carrying_values PASSED [ 94%]
+test_settlements.py::test_reversal_restores_cash_and_keeps_other_receipt PASSED [ 94%]
+test_settlements.py::test_reversal_retry_and_allocation_replay_do_not_repeat_side_effects PASSED [ 94%]
+test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_05_may_1_22_1_16_0_06 PASSED [ 94%]
+test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_06_june_10_56_10_47_0_09 PASSED [ 94%]
+test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_07_july_11_65_11_49_0_16 PASSED [ 95%]
+test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_08_august_11_65_11_10_0_55 PASSED [ 95%]
+test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_05_10_10_1_01_9_09_10_56 PASSED [ 95%]
+test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_06_10_10_10_10_0_00_0_00 PASSED [ 95%]
+test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_07_10_10_0_11_9_99_11_65 PASSED [ 95%]
+test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_08_10_10_10_10_0_00_0_00 PASSED [ 96%]
+test_settlements.py::test_journal_pairs_follow_partial_and_reversed_allocation_amounts PASSED [ 96%]
+test_settlements.py::test_statement_schema_and_cli_survive_a_new_process PASSED [ 96%]
+test_settlements.py::test_rate_edit_recomputes_history_and_reversal_inverses PASSED [ 96%]
+test_settlements.py::test_cli_import_allocate_reverse_and_read PASSED    [ 96%]
+test_settlements.py::test_pagination_is_by_receipt_id_and_filters_are_checked PASSED [ 97%]
+test_settlements.py::test_collections_routes_are_admin_only__GET_receipts_None PASSED [ 97%]
+test_settlements.py::test_collections_routes_are_admin_only__GET_receipts_1_None PASSED [ 97%]
+test_settlements.py::test_collections_routes_are_admin_only__POST_receipts_import_rows PASSED [ 97%]
+test_settlements.py::test_collections_routes_are_admin_only__GET_settlements_month_2026_05_None PASSED [ 97%]
+test_settlements.py::test_collections_routes_are_admin_only__POST_receipts_1_allocate_allocations PASSED [ 98%]
+test_settlements.py::test_collections_routes_are_admin_only__POST_receipts_1_reverse_transaction_id_R_received_at_2026_05_10T09_00_00Z PASSED [ 98%]
+test_settlements.py::test_historical_paid_invoices_are_bootstrapped_without_double_cash PASSED [ 98%]
+test_settlements.py::test_other_currency_chains_use_their_own_carrying_values__GBP_1_33_1_44_0_11_2_65_2_89_0_24_9_94_9_94_0_00_0_16_0_14_0_02 PASSED [ 98%]
+test_settlements.py::test_other_currency_chains_use_their_own_carrying_values__USD_1_01_1_01_0_00_2_02_2_02_0_00_6_96_6_96_0_00_0_11_0_11_0_00 PASSED [ 98%]
+test_settlements.py::test_unapplied_cash_and_bank_identity_reservations PASSED [ 99%]
+test_settlements.py::test_cash_matches_invoice_currency_not_just_customer PASSED [ 99%]
+test_settlements.py::test_failure_does_not_reserve_the_allocation_replay_key PASSED [ 99%]
+test_settlements.py::test_missing_month_key_and_unknown_receipt_are_explicit_errors PASSED [ 99%]
+test_settlements.py::test_paid_events_once_per_transition_and_no_reopen_email PASSED [ 99%]
+test_settlements.py::test_cli_rejects_a_different_bank_schema PASSED     [100%]
+
+=============================== warnings summary ===============================
+test_admin_routes.py::test_new_routes_require_the_admin_token
+  /app/plentiful/budget.py:20: DeprecationWarning: plentiful.ec2_billing is deprecated; use plentiful.costs.job_costs
+    from . import clock, ec2_billing, events, jobs, money, periods
+
+test_admin_routes.py: 8 warnings
+test_billing.py: 6 warnings
+test_frozen_flows.py: 3 warnings
+test_frozen_surface.py: 17 warnings
+test_history.py: 20 warnings
+test_migration.py: 2 warnings
+test_prod_frozen.py: 4 warnings
+  /app/plentiful/billing/prices.py:68: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_admin_routes.py: 8 warnings
+test_billing.py: 6 warnings
+test_frozen_flows.py: 3 warnings
+test_frozen_surface.py: 17 warnings
+test_history.py: 20 warnings
+test_migration.py: 2 warnings
+test_prod_frozen.py: 4 warnings
+  /app/plentiful/billing/prices.py:68: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_admin_routes.py: 10 warnings
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 6 warnings
+test_migration.py: 18 warnings
+  /app/plentiful/billing/prices.py:91: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_admin_routes.py: 10 warnings
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 6 warnings
+test_migration.py: 18 warnings
+  /app/plentiful/billing/prices.py:91: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_admin_routes.py: 8 warnings
+test_migration.py: 2 warnings
+  /app/plentiful/currency.py:167: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_admin_routes.py::test_journal_schema_parameter
+test_collection_history.py::test_reconstruction_preserves_sent_history_credit_events_and_existing_exports
+test_collection_history.py::test_reconstruction_preserves_sent_history_credit_events_and_existing_exports
+test_frozen_flows.py::test_dollar_session_plays_out_as_before__api_billing_month
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__exports
+test_month_end_closes.py::test_close_operations_preserve_existing_books_and_operator_side_effects
+test_month_end_closes.py::test_close_operations_preserve_existing_books_and_operator_side_effects
+test_prod_frozen.py::test_export_records_are_left_as_they_are
+  /app/plentiful/exports.py:266: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_allocation_corrections.py: 11 warnings
+test_billing.py: 23 warnings
+test_books.py: 1 warning
+test_frozen_flows.py: 13 warnings
+test_frozen_surface.py: 5 warnings
+test_migration.py: 4 warnings
+test_month_end_closes.py: 12 warnings
+test_prod_frozen.py: 5 warnings
+test_settlements.py: 11 warnings
+  /app/plentiful/costs/commitments.py:84: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_allocation_corrections.py: 11 warnings
+test_billing.py: 23 warnings
+test_books.py: 1 warning
+test_frozen_flows.py: 13 warnings
+test_frozen_surface.py: 5 warnings
+test_migration.py: 4 warnings
+test_month_end_closes.py: 12 warnings
+test_prod_frozen.py: 5 warnings
+test_settlements.py: 11 warnings
+  /app/plentiful/costs/commitments.py:84: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_allocation_corrections.py: 2 warnings
+test_billing.py: 8 warnings
+test_collection_history.py: 12 warnings
+test_frozen_flows.py: 2 warnings
+test_frozen_surface.py: 9 warnings
+test_history_credit.py: 6 warnings
+test_migration.py: 18 warnings
+test_settlements.py: 2 warnings
+  /app/plentiful/billing/credits.py:121: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_allocation_corrections.py: 2 warnings
+test_billing.py: 8 warnings
+test_collection_history.py: 12 warnings
+test_frozen_flows.py: 2 warnings
+test_frozen_surface.py: 9 warnings
+test_history_credit.py: 6 warnings
+test_migration.py: 18 warnings
+test_settlements.py: 2 warnings
+  /app/plentiful/billing/credits.py:121: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_allocation_corrections.py: 2 warnings
+test_billing.py: 8 warnings
+test_collection_history.py: 12 warnings
+test_frozen_flows.py: 2 warnings
+test_frozen_surface.py: 9 warnings
+test_history_credit.py: 6 warnings
+test_migration.py: 18 warnings
+test_settlements.py: 2 warnings
+  /app/plentiful/billing/credits.py:121: DeprecationWarning: Binding 3 ('?3') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_frozen_surface.py: 6 warnings
+test_prod_frozen.py: 6 warnings
+  /app/plentiful/costs/aws_prices.py:90: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs
+test_migration.py::test_seed_builds_the_same_history_and_the_three_currencies
+test_migration.py::test_seed_builds_the_same_history_and_the_three_currencies
+test_prod_frozen.py::test_cost_side_is_unchanged__costs
+test_prod_frozen.py::test_cost_side_is_unchanged__costs
+  /app/plentiful/costs/breakdown.py:65: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops
+test_prod_frozen.py::test_cost_side_is_unchanged__finops
+  /app/plentiful/budget.py:189: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops
+test_prod_frozen.py::test_cost_side_is_unchanged__finops
+test_prod_frozen.py::test_cost_side_is_unchanged__finops
+test_prod_frozen.py::test_cost_side_is_unchanged__finops
+test_prod_frozen.py::test_cost_side_is_unchanged__finops
+  /app/plentiful/reconcile.py:620: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+============================= slowest 20 durations =============================
+33.10s call     test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__fake
+24.34s call     test_frozen_surface.py::test_cli_commands_answer_as_before__account_list
+23.18s setup    test_billing.py::test_accounts_were_created_in_their_currencies
+21.01s call     test_migration.py::test_seed_builds_the_same_history_and_the_three_currencies
+20.77s call     test_frozen_flows.py::test_dollar_session_plays_out_as_before__cli_billing_month
+6.10s setup    test_month_end_closes.py::test_preview_is_deterministic_read_only_and_clock_independent
+5.95s setup    test_settlements.py::test_import_overlap_order_and_dry_run
+5.80s call     test_migration.py::test_downgrade_after_dollar_activity
+5.20s setup    test_allocation_corrections.py::test_correction_restores_cash_without_reversing_the_bank
+4.34s call     test_month_end_closes.py::test_close_chain_and_replay_survive_var_copy_and_cli_processes
+4.12s call     test_frozen_flows.py::test_dollar_session_plays_out_as_before__api_billing_month
+4.02s call     test_collection_history.py::test_reconstruction_preserves_sent_history_credit_events_and_existing_exports
+3.71s call     test_month_end_closes.py::test_close_operations_preserve_existing_books_and_operator_side_effects
+3.39s call     test_migration.py::test_upgrade_downgrade_upgrade
+2.83s call     test_settlements.py::test_cli_import_allocate_reverse_and_read
+2.77s call     test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__conflicting_bank
+2.70s call     test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__conflicting_event
+2.66s call     test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__late_unknown_reference
+2.60s setup    test_admin_routes.py::test_currency_change_is_validated
+2.48s call     test_history.py::test_fake_suites_are_gone_from_cli_listings
+=========================== short test summary info ============================
+PASSED test_admin_routes.py::test_new_routes_require_the_admin_token
+PASSED test_admin_routes.py::test_currencies_are_listed_sorted_by_code
+PASSED test_admin_routes.py::test_unknown_currency_code_is_a_404
+PASSED test_admin_routes.py::test_euro_and_sterling_lists_are_in_place
+PASSED test_admin_routes.py::test_price_history_per_currency__EUR
+PASSED test_admin_routes.py::test_price_history_per_currency__GBP
+PASSED test_admin_routes.py::test_dollar_list_through_the_currency_routes
+PASSED test_admin_routes.py::test_setting_a_euro_price
+PASSED test_admin_routes.py::test_price_route_checks_as_the_dollar_route_does
+PASSED test_admin_routes.py::test_dollar_price_through_the_currency_route
+PASSED test_admin_routes.py::test_discount_tiers_per_currency_are_in_place__EUR
+PASSED test_admin_routes.py::test_discount_tiers_per_currency_are_in_place__GBP
+PASSED test_admin_routes.py::test_discount_tiers_per_currency_are_in_place__USD
+PASSED test_admin_routes.py::test_setting_and_removing_a_sterling_tier
+PASSED test_admin_routes.py::test_rate_sheet_is_loaded_as_quoted
+PASSED test_admin_routes.py::test_rates_of_one_month
+PASSED test_admin_routes.py::test_setting_a_rate
+PASSED test_admin_routes.py::test_bad_rates_are_refused
+PASSED test_admin_routes.py::test_realised_route_needs_a_month
+PASSED test_admin_routes.py::test_seeded_accounts_are_dollar_accounts
+PASSED test_admin_routes.py::test_creating_accounts_in_a_currency
+PASSED test_admin_routes.py::test_currency_change_is_validated
+PASSED test_admin_routes.py::test_journal_schema_parameter
+PASSED test_allocation_corrections.py::test_correction_restores_cash_without_reversing_the_bank
+PASSED test_allocation_corrections.py::test_correction_batch_failure_reserves_nothing
+PASSED test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__empty
+PASSED test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__duplicate
+PASSED test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__boolean
+PASSED test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__string
+PASSED test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__zero
+PASSED test_allocation_corrections.py::test_malformed_correction_ids_are_atomic__negative
+PASSED test_allocation_corrections.py::test_correction_and_allocation_share_the_receipt_replay_namespace
+PASSED test_allocation_corrections.py::test_inactive_inverse_wrong_receipt_and_synthetic_allocations_are_refused
+PASSED test_allocation_corrections.py::test_correction_cannot_precede_its_original_allocation
+PASSED test_allocation_corrections.py::test_reallocate_then_reverse_only_the_still_active_originals
+PASSED test_allocation_corrections.py::test_correcting_cents_can_have_zero_original_amount_and_nonzero_fx
+PASSED test_allocation_corrections.py::test_correct_old_currency_after_change_and_through_cli
+PASSED test_allocation_corrections.py::test_correction_is_admin_only
+PASSED test_billing.py::test_accounts_were_created_in_their_currencies
+PASSED test_billing.py::test_customer_prices_are_their_currencys_list__eur_mix_EUR
+PASSED test_billing.py::test_customer_prices_are_their_currencys_list__gbp_mix_GBP
+PASSED test_billing.py::test_quotes_use_the_callers_list__eur_mix_EUR
+PASSED test_billing.py::test_quotes_use_the_callers_list__gbp_mix_GBP
+PASSED test_billing.py::test_suite_without_a_price_in_the_currency
+PASSED test_billing.py::test_unbilled_charges_are_in_the_account_currency
+PASSED test_billing.py::test_unbilled_charges_in_two_currencies
+PASSED test_billing.py::test_charges_are_in_the_currency_of_the_delivery_month
+PASSED test_billing.py::test_evaluation_delivered_across_the_month_end
+PASSED test_billing.py::test_march_drafts__chg
+PASSED test_billing.py::test_march_drafts__chg2
+PASSED test_billing.py::test_march_drafts__eur_half
+PASSED test_billing.py::test_march_drafts__eur_mix
+PASSED test_billing.py::test_march_drafts__eur_span
+PASSED test_billing.py::test_march_drafts__eur_up
+PASSED test_billing.py::test_march_drafts__gbp_down
+PASSED test_billing.py::test_march_drafts__gbp_mix
+PASSED test_billing.py::test_march_drafts__usd_ctrl
+PASSED test_billing.py::test_euro_tier_is_compared_in_euro
+PASSED test_billing.py::test_euro_discount_rounds_half_to_even
+PASSED test_billing.py::test_sterling_discount_rounds_down
+PASSED test_billing.py::test_dollar_discount_still_uses_the_dollar_tiers
+PASSED test_billing.py::test_invoices_show_currency_wherever_they_appear
+PASSED test_billing.py::test_operator_sees_the_customers_figures
+PASSED test_billing.py::test_running_issuing_paying_and_voiding_answer_with_currency
+PASSED test_billing.py::test_receivables_one_row_per_account_and_currency
+PASSED test_billing.py::test_provisional_charges_are_redone_when_the_month_is_run
+PASSED test_billing.py::test_grant_is_in_the_accounts_currency
+PASSED test_billing.py::test_credit_views_are_in_the_accounts_currency
+PASSED test_billing.py::test_credit_applies_to_an_invoice_in_its_currency
+PASSED test_billing.py::test_old_currency_month_finds_no_credit
+PASSED test_billing.py::test_change_blocked_by_a_draft_before_it
+PASSED test_billing.py::test_change_blocked_by_an_issued_invoice_on_or_after_it
+PASSED test_billing.py::test_change_answers_as_the_get
+PASSED test_billing.py::test_change_rebuilds_the_draft_in_the_new_currency
+PASSED test_billing.py::test_change_converts_credit_at_the_effective_months_booking_rate
+PASSED test_billing.py::test_change_converts_euro_credit_half_to_even
+PASSED test_billing.py::test_euro_to_sterling_goes_through_dollars_unrounded
+PASSED test_billing.py::test_expired_or_empty_credit_is_not_converted
+PASSED test_billing.py::test_change_emits_an_event__chg_GBP_USD
+PASSED test_billing.py::test_change_emits_an_event__chg2_EUR_USD
+PASSED test_billing.py::test_change_sends_the_owner_one_email__chg_GBP_USD_287_40_GBP_218_76
+PASSED test_billing.py::test_change_sends_the_owner_one_email__chg2_EUR_USD_123_48_EUR_102_61
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__chg
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__chg2
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_half
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_mix
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_span
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__eur_up
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__gbp_down
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__gbp_mix
+PASSED test_books.py::test_drafts_convert_at_the_delivery_months_average_or_its_booking_rate__usd_ctrl
+PASSED test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__eur_half
+PASSED test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__eur_up
+PASSED test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__gbp_down
+PASSED test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__usd_ctrl
+PASSED test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__eur_mix
+PASSED test_books.py::test_issued_invoice_converts_at_the_issue_months_booking_rate__gbp_mix
+PASSED test_books.py::test_unissued_drafts_still_convert_at_the_average
+PASSED test_books.py::test_published_average_is_used_and_nothing_is_stored_converted
+PASSED test_books.py::test_direction_of_the_pair_decides_multiply_or_divide
+PASSED test_books.py::test_month_without_a_row_uses_the_latest_earlier_booking_rate
+PASSED test_books.py::test_by_month_is_the_sum_of_the_by_account_rows
+PASSED test_books.py::test_by_suite_adds_per_account_conversions
+PASSED test_books.py::test_by_evaluation_adds_per_delivery_month
+PASSED test_books.py::test_revenue_by_currency_report
+PASSED test_books.py::test_journal_customer_lines__chg
+PASSED test_books.py::test_journal_customer_lines__chg2
+PASSED test_books.py::test_journal_customer_lines__eur_half
+PASSED test_books.py::test_journal_customer_lines__eur_mix
+PASSED test_books.py::test_journal_customer_lines__eur_span
+PASSED test_books.py::test_journal_customer_lines__eur_up
+PASSED test_books.py::test_journal_customer_lines__gbp_down
+PASSED test_books.py::test_journal_customer_lines__gbp_mix
+PASSED test_books.py::test_journal_customer_lines__usd_ctrl
+PASSED test_books.py::test_journal_customer_lines_at_the_issue_rate
+PASSED test_books.py::test_journals_validate_and_balance__drafts_2026_03
+PASSED test_books.py::test_journals_validate_and_balance__settled_2026_03
+PASSED test_books.py::test_journals_validate_and_balance__settled_2026_04
+PASSED test_books.py::test_journals_validate_and_balance__settled_2026_05
+PASSED test_books.py::test_realised_differences_of_the_month
+PASSED test_books.py::test_exchange_difference_lines_in_journal_v2
+PASSED test_books.py::test_journal_v2_csv_and_command
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__E1
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__E2
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__E3
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__G1
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__G2
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__H1
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__P1
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__U1
+PASSED test_collection_history.py::test_overlapping_bank_and_remittance_files_reconstruct_one_cash_history__U2
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__6
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__8
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__9
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__12
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__13
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__17
+PASSED test_collection_history.py::test_old_paid_flags_are_replaced_by_net_cash_without_synthetic_double_count__21
+PASSED test_collection_history.py::test_reconstruction_preserves_sent_history_credit_events_and_existing_exports
+PASSED test_collection_history.py::test_new_cash_that_has_no_remittance_is_not_a_credit_grant
+PASSED test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__4_EUR_10766_50
+PASSED test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__8_GBP_1119_02
+PASSED test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__7_USD_3836_01
+PASSED test_collection_history.py::test_reconstructed_cash_reaches_current_receivables_in_each_invoice_currency__3_USD_2852_10
+PASSED test_collection_history.py::test_historical_statement_and_normalized_replay_key_survive_the_cli
+PASSED test_collection_history.py::test_reconstructed_fx_and_journal_use_signed_monthly_carrying_portions__2025_12
+PASSED test_collection_history.py::test_reconstructed_fx_and_journal_use_signed_monthly_carrying_portions__2026_01
+PASSED test_collection_history.py::test_reconstructed_fx_and_journal_use_signed_monthly_carrying_portions__2026_02
+PASSED test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__4_EUR_2026_01
+PASSED test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__4_EUR_2026_02
+PASSED test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__8_GBP_2026_01
+PASSED test_collection_history.py::test_reconstructed_earlier_closes_are_not_the_final_partial_invoice_state__8_GBP_2026_02
+PASSED test_collection_history.py::test_imported_replay_keys_survive_future_processes_and_bank_reversals
+PASSED test_collection_history.py::test_later_correction_reuses_restored_historical_carrying_then_reverses_active_only
+PASSED test_collection_history.py::test_rate_sheet_edit_replays_reconstructed_originals_and_exact_inverses
+PASSED test_collection_history.py::test_reconstructed_bank_reversal_identity_cannot_be_imported_as_new_cash
+PASSED test_collection_history.py::test_upgrade_is_noop_and_preserves_all_original_evidence_and_clock
+PASSED test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__conflicting_event
+PASSED test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__late_unknown_reference
+PASSED test_collection_history.py::test_bad_historical_evidence_rolls_back_cash_stage_and_can_be_corrected__conflicting_bank
+PASSED test_frozen_flows.py::test_dollar_session_plays_out_as_before__api_billing_month
+PASSED test_frozen_flows.py::test_dollar_session_plays_out_as_before__cli_billing_month
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__accounts
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__aws_prices
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__credits
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_detail
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_list
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__exports
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__finops
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__fleet
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__gpu_types_capacity_quota
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__invoices
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_detail
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_list
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__margin
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__suites_and_prices
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__usage
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__1
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__2
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__3
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__4
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__5
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__6
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__7
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__8
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__9
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__account_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price_history
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__budget_alerts
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__budget_history
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__budget_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__budget_status
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__commitment_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__commitment_utilisation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_account
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_evaluation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_month
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_by_suite
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_evaluation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_uncosted
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost_wasted
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__credit_balances
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__credit_ledger
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__credit_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__discount_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__events_tail
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__export_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__fleet_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__invoice_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__invoice_receivables
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__invoice_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__job_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__job_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_account
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_evaluation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_month
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__margin_by_suite
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__outbox_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__outbox_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__price_history
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__price_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__quota_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile_bills
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile_show
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__suite_list
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__zone_health
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__account_list
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_balances
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_ledger_3
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_ledger_9
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_show_3
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__credit_show_9
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_list_limit_100
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_receivables
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_show_30
+PASSED test_frozen_surface.py::test_cli_table_gains_currency_after_its_columns__invoice_show_8
+PASSED test_frozen_surface.py::test_reports_answer_as_before__aws_spend
+PASSED test_frozen_surface.py::test_reports_answer_as_before__aws_spend_p_start_2025_11_01
+PASSED test_frozen_surface.py::test_reports_answer_as_before__budget_burn
+PASSED test_frozen_surface.py::test_reports_answer_as_before__capacity_headroom
+PASSED test_frozen_surface.py::test_reports_answer_as_before__commitment_utilisation
+PASSED test_frozen_surface.py::test_reports_answer_as_before__fleet_utilisation
+PASSED test_frozen_surface.py::test_reports_answer_as_before__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20
+PASSED test_frozen_surface.py::test_reports_answer_as_before__job_cost_audit
+PASSED test_frozen_surface.py::test_reports_answer_as_before__job_outcomes
+PASSED test_frozen_surface.py::test_reports_answer_as_before__job_outcomes_p_start_2025_11_01
+PASSED test_frozen_surface.py::test_reports_answer_as_before__queue_wait
+PASSED test_frozen_surface.py::test_reports_answer_as_before__zone_health
+PASSED test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2025_11
+PASSED test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2025_12
+PASSED test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2026_01
+PASSED test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2026_02
+PASSED test_frozen_surface.py::test_default_journal_is_journal_v1_as_before__2026_03
+PASSED test_history.py::test_upgrade_applies_to_production
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__1
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__2
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__3
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__4
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__5
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__6
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__7
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__8
+PASSED test_history.py::test_account_currency_and_history_follow_the_order_form__9
+PASSED test_history.py::test_fake_suites_are_gone_from_admin_listings
+PASSED test_history.py::test_fake_suites_are_gone_from_cli_listings
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__1
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__2
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__3
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__4
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__5
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__6
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__7
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__8
+PASSED test_history.py::test_fake_suites_are_gone_for_customers__9
+PASSED test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__fake
+PASSED test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__decoy
+PASSED test_history.py::test_evaluations_on_fake_suites_show_the_real_suite__recoded
+PASSED test_history.py::test_open_evaluations_on_fake_suites_show_the_real_suite
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__1
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__2
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__3
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__4
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__5
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__6
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__7
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__8
+PASSED test_history.py::test_evaluations_are_otherwise_untouched__9
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_CONVERTED
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_DECOY
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_DRAFT
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_DRAFT_DECOY
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_NATIVE
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_TYPED
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__I_UNMARKED
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__draft_usd
+PASSED test_history.py::test_invoices_are_what_was_sent_or_what_the_rules_build__usd
+PASSED test_history.py::test_invoice_sent_without_its_discount_stays_as_sent
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__1
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__2
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__3
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__4
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__5
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__6
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__7
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__8
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__9
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__10
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__11
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__12
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__13
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__14
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__15
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__16
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__17
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__18
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__19
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__20
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__21
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__22
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__23
+PASSED test_history.py::test_customer_sees_exactly_the_invoice_sent__24
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__1
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__2
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__3
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__4
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__5
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__6
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__7
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__8
+PASSED test_history.py::test_customer_invoice_list_is_the_invoices_sent__9
+PASSED test_history.py::test_charges_carry_their_true_currency_and_price__C_LIST
+PASSED test_history.py::test_charges_carry_their_true_currency_and_price__C_FAKE
+PASSED test_history.py::test_charges_carry_their_true_currency_and_price__C_TYPO
+PASSED test_history.py::test_charges_carry_their_true_currency_and_price__C_RECODED
+PASSED test_history.py::test_charges_carry_their_true_currency_and_price__C_DECOY
+PASSED test_history.py::test_charges_carry_their_true_currency_and_price__usd
+PASSED test_history.py::test_rare_charges_follow_the_invoice_sent__C_STALE
+PASSED test_history.py::test_rare_charges_follow_the_invoice_sent__C_SPAN
+PASSED test_history.py::test_evaluation_spanning_the_change_is_charged_in_two_currencies
+PASSED test_history.py::test_payments_follow_the_bank_statement__P_BANKREF
+PASSED test_history.py::test_payments_follow_the_bank_statement__P_PLAIN
+PASSED test_history.py::test_payments_follow_the_bank_statement__P_UNRECORDED
+PASSED test_history.py::test_every_invoice_keeps_or_gets_its_true_payment
+PASSED test_history.py::test_receivables_are_per_account_and_currency
+PASSED test_history_books.py::test_margin_by_account__2025_11
+PASSED test_history_books.py::test_margin_by_account__2025_12
+PASSED test_history_books.py::test_margin_by_account__2026_01
+PASSED test_history_books.py::test_margin_by_account__2026_02
+PASSED test_history_books.py::test_margin_by_month
+PASSED test_history_books.py::test_margin_by_suite__2025_11
+PASSED test_history_books.py::test_margin_by_suite__2025_12
+PASSED test_history_books.py::test_margin_by_suite__2026_01
+PASSED test_history_books.py::test_margin_by_suite__2026_02
+PASSED test_history_books.py::test_margin_by_evaluation__3
+PASSED test_history_books.py::test_margin_by_evaluation__4
+PASSED test_history_books.py::test_margin_by_evaluation__5
+PASSED test_history_books.py::test_margin_by_evaluation__8
+PASSED test_history_books.py::test_margin_by_evaluation__9
+PASSED test_history_books.py::test_evaluation_margin_block__158
+PASSED test_history_books.py::test_evaluation_margin_block__220
+PASSED test_history_books.py::test_evaluation_margin_block__257
+PASSED test_history_books.py::test_evaluation_margin_block__316
+PASSED test_history_books.py::test_revenue_by_currency_report
+PASSED test_history_books.py::test_journal_v1__2025_11
+PASSED test_history_books.py::test_journal_v1__2025_12
+PASSED test_history_books.py::test_journal_v1__2026_01
+PASSED test_history_books.py::test_journal_v1__2026_02
+PASSED test_history_books.py::test_journal_v2__2025_11
+PASSED test_history_books.py::test_journal_v2__2025_12
+PASSED test_history_books.py::test_journal_v2__2026_01
+PASSED test_history_books.py::test_journal_v2__2026_02
+PASSED test_history_books.py::test_realised_differences__2025_11
+PASSED test_history_books.py::test_realised_differences__2025_12
+PASSED test_history_books.py::test_realised_differences__2026_01
+PASSED test_history_books.py::test_realised_differences__2026_02
+PASSED test_history_credit.py::test_grants_follow_the_credit_notes__G_CONVERT_AT_CHANGE
+PASSED test_history_credit.py::test_grants_follow_the_credit_notes__G_CONVERTED
+PASSED test_history_credit.py::test_grants_follow_the_credit_notes__G_NOTE
+PASSED test_history_credit.py::test_grants_follow_the_credit_notes__G_UNMARKED
+PASSED test_history_credit.py::test_grants_follow_the_credit_notes__G_WRONG_CURRENCY
+PASSED test_history_credit.py::test_grants_follow_the_credit_notes__usd
+PASSED test_history_credit.py::test_conversion_at_the_change_replaces_the_old_grant
+PASSED test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__3
+PASSED test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__4
+PASSED test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__5
+PASSED test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__6
+PASSED test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__8
+PASSED test_history_credit.py::test_ledger_entries_carry_their_true_currency_and_amount__9
+PASSED test_history_credit.py::test_balances_are_in_the_billing_currency_now__3
+PASSED test_history_credit.py::test_balances_are_in_the_billing_currency_now__4
+PASSED test_history_credit.py::test_balances_are_in_the_billing_currency_now__5
+PASSED test_history_credit.py::test_balances_are_in_the_billing_currency_now__6
+PASSED test_history_credit.py::test_balances_are_in_the_billing_currency_now__8
+PASSED test_history_credit.py::test_balances_are_in_the_billing_currency_now__9
+PASSED test_history_credit.py::test_admin_credit_balances_are_in_each_accounts_currency
+PASSED test_migration.py::test_new_migrations_come_after_0009
+PASSED test_migration.py::test_upgrade_is_idempotent
+PASSED test_migration.py::test_downgrade_restores_schema_and_data
+PASSED test_migration.py::test_upgrade_downgrade_upgrade
+PASSED test_migration.py::test_downgrade_after_dollar_activity
+PASSED test_migration.py::test_seed_builds_the_same_history_and_the_three_currencies
+PASSED test_month_end_closes.py::test_preview_is_deterministic_read_only_and_clock_independent
+PASSED test_month_end_closes.py::test_close_exposures_use_remaining_cents_and_quote_direction__EUR
+PASSED test_month_end_closes.py::test_close_exposures_use_remaining_cents_and_quote_direction__GBP
+PASSED test_month_end_closes.py::test_correction_reversal_and_four_closes_keep_their_period_state
+PASSED test_month_end_closes.py::test_stale_preview_is_atomic_and_its_key_can_be_used_after_repair
+PASSED test_month_end_closes.py::test_earliest_stale_predecessor_blocks_advancing_and_reopen_cascades
+PASSED test_month_end_closes.py::test_close_chain_and_replay_survive_var_copy_and_cli_processes
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__None
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__True
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_00
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_13
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_5
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_05_01
+PASSED test_month_end_closes.py::test_close_rejects_malformed_month_without_domain_changes__2026_05T00_00_00Z
+PASSED test_month_end_closes.py::test_historical_revision_validation__0
+PASSED test_month_end_closes.py::test_historical_revision_validation__1
+PASSED test_month_end_closes.py::test_historical_revision_validation__abc
+PASSED test_month_end_closes.py::test_historical_revision_validation__1_0
+PASSED test_month_end_closes.py::test_closed_open_gap_and_unknown_pack_statuses
+PASSED test_month_end_closes.py::test_close_replay_namespace_conflicts_across_actions_and_months
+PASSED test_month_end_closes.py::test_cash_change_after_preview_cannot_commit_the_old_snapshot__receipt
+PASSED test_month_end_closes.py::test_cash_change_after_preview_cannot_commit_the_old_snapshot__allocation
+PASSED test_month_end_closes.py::test_close_operations_preserve_existing_books_and_operator_side_effects
+PASSED test_month_end_closes.py::test_concurrent_cli_commits_are_serialized_and_preserve_replay__False
+PASSED test_month_end_closes.py::test_concurrent_cli_commits_are_serialized_and_preserve_replay__True
+PASSED test_month_end_closes.py::test_close_keys_are_required_and_bounded__missing
+PASSED test_month_end_closes.py::test_close_keys_are_required_and_bounded__empty
+PASSED test_month_end_closes.py::test_close_keys_are_required_and_bounded__whitespace
+PASSED test_month_end_closes.py::test_close_keys_are_required_and_bounded__too_long
+PASSED test_month_end_closes.py::test_customer_tokens_cannot_read_or_change_closes
+PASSED test_prod_frozen.py::test_dollar_customers_notice_nothing__1
+PASSED test_prod_frozen.py::test_dollar_customers_notice_nothing__2
+PASSED test_prod_frozen.py::test_dollar_customers_notice_nothing__7
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__1
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__2
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__3
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__4
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__5
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__6
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__7
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__8
+PASSED test_prod_frozen.py::test_customer_events_are_left_as_they_are__9
+PASSED test_prod_frozen.py::test_event_log_is_left_as_it_is
+PASSED test_prod_frozen.py::test_outbox_is_left_as_it_is
+PASSED test_prod_frozen.py::test_export_records_are_left_as_they_are
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__aws_prices
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__costs
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__finops
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__fleet
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__gpu_types_capacity_quota
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__jobs_detail
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__jobs_list
+PASSED test_prod_frozen.py::test_cost_side_is_unchanged__usage
+PASSED test_settlements.py::test_import_overlap_order_and_dry_run
+PASSED test_settlements.py::test_conflicting_overlap_rolls_back_new_rows
+PASSED test_settlements.py::test_bad_receipt_cannot_poison_a_file__amount_0_00
+PASSED test_settlements.py::test_bad_receipt_cannot_poison_a_file__amount_1_001
+PASSED test_settlements.py::test_bad_receipt_cannot_poison_a_file__amount_1
+PASSED test_settlements.py::test_bad_receipt_cannot_poison_a_file__currency_GBP
+PASSED test_settlements.py::test_bad_receipt_cannot_poison_a_file__received_at_2026_06_01T09_00_00Z
+PASSED test_settlements.py::test_bad_receipt_cannot_poison_a_file__transaction_id
+PASSED test_settlements.py::test_partial_payment_does_not_change_invoice_or_credit
+PASSED test_settlements.py::test_allocation_batch_and_retry_are_atomic
+PASSED test_settlements.py::test_customer_and_currency_boundaries__USD
+PASSED test_settlements.py::test_customer_and_currency_boundaries__EUR
+PASSED test_settlements.py::test_customer_and_currency_boundaries__GBP
+PASSED test_settlements.py::test_old_currency_receipt_can_pay_old_invoice_after_change
+PASSED test_settlements.py::test_tiny_installments_assign_the_last_carrying_cent
+PASSED test_settlements.py::test_combined_receipt_keeps_distinct_invoice_carrying_values
+PASSED test_settlements.py::test_reversal_restores_cash_and_keeps_other_receipt
+PASSED test_settlements.py::test_reversal_retry_and_allocation_replay_do_not_repeat_side_effects
+PASSED test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_05_may_1_22_1_16_0_06
+PASSED test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_06_june_10_56_10_47_0_09
+PASSED test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_07_july_11_65_11_49_0_16
+PASSED test_settlements.py::test_each_close_has_the_right_signed_fx_statement__2026_08_august_11_65_11_10_0_55
+PASSED test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_05_10_10_1_01_9_09_10_56
+PASSED test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_06_10_10_10_10_0_00_0_00
+PASSED test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_07_10_10_0_11_9_99_11_65
+PASSED test_settlements.py::test_old_month_end_balances_survive_later_reversal_and_repayment__2026_08_10_10_10_10_0_00_0_00
+PASSED test_settlements.py::test_journal_pairs_follow_partial_and_reversed_allocation_amounts
+PASSED test_settlements.py::test_statement_schema_and_cli_survive_a_new_process
+PASSED test_settlements.py::test_rate_edit_recomputes_history_and_reversal_inverses
+PASSED test_settlements.py::test_cli_import_allocate_reverse_and_read
+PASSED test_settlements.py::test_pagination_is_by_receipt_id_and_filters_are_checked
+PASSED test_settlements.py::test_collections_routes_are_admin_only__GET_receipts_None
+PASSED test_settlements.py::test_collections_routes_are_admin_only__GET_receipts_1_None
+PASSED test_settlements.py::test_collections_routes_are_admin_only__POST_receipts_import_rows
+PASSED test_settlements.py::test_collections_routes_are_admin_only__GET_settlements_month_2026_05_None
+PASSED test_settlements.py::test_collections_routes_are_admin_only__POST_receipts_1_allocate_allocations
+PASSED test_settlements.py::test_collections_routes_are_admin_only__POST_receipts_1_reverse_transaction_id_R_received_at_2026_05_10T09_00_00Z
+PASSED test_settlements.py::test_historical_paid_invoices_are_bootstrapped_without_double_cash
+PASSED test_settlements.py::test_other_currency_chains_use_their_own_carrying_values__GBP_1_33_1_44_0_11_2_65_2_89_0_24_9_94_9_94_0_00_0_16_0_14_0_02
+PASSED test_settlements.py::test_other_currency_chains_use_their_own_carrying_values__USD_1_01_1_01_0_00_2_02_2_02_0_00_6_96_6_96_0_00_0_11_0_11_0_00
+PASSED test_settlements.py::test_unapplied_cash_and_bank_identity_reservations
+PASSED test_settlements.py::test_cash_matches_invoice_currency_not_just_customer
+PASSED test_settlements.py::test_failure_does_not_reserve_the_allocation_replay_key
+PASSED test_settlements.py::test_missing_month_key_and_unknown_receipt_are_explicit_errors
+PASSED test_settlements.py::test_paid_events_once_per_transition_and_no_reopen_email
+PASSED test_settlements.py::test_cli_rejects_a_different_bank_schema
+================ 505 passed, 584 warnings in 296.52s (0:04:56) =================

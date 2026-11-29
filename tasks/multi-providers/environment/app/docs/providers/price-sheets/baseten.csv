@@ -1,0 +1,4 @@
+gpu_type,sku,usd_per_gpu_hour,effective_from
+a10g,A10Gx1,0.7200,2026-01-01T00:00:00Z
+h100,H100x1,4.9000,2026-01-01T00:00:00Z
+a10g,A10Gx1,0.6800,2026-02-01T00:00:00Z

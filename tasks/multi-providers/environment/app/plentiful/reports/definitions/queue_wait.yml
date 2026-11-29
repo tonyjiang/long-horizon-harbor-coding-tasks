@@ -1,0 +1,40 @@
+name: queue_wait
+title: Queue wait by GPU type and priority
+description: >
+  Seconds between submission and start, for jobs that started and jobs still
+  waiting (counted up to now). Jobs that left the queue without starting are
+  not counted. A job is "delayed" once it has waited longer than slow_after_s.
+params:
+  start: {type: date, default: today-30d}
+  end: {type: date, default: today+1d, help: Day after the last day}
+  slow_after_s: {type: int, default: 300}
+from: jobs j
+joins:
+  - {table: gpu_quota q, type: left, condition: q.gpu_type = j.gpu_type}
+where:
+  - j.submitted_at >= :start
+  - j.submitted_at < :end
+  - j.started_at IS NOT NULL OR j.status = 'pending'
+group_by: [gpu_type, priority]
+columns:
+  - {name: gpu_type, expr: j.gpu_type}
+  - {name: priority, expr: j.priority, type: int}
+  - {name: quota, expr: MAX(q.quota), type: int}
+  - {name: jobs, expr: COUNT(*), type: int}
+  - {name: still_waiting, expr: SUM(j.status = 'pending'), type: int}
+  - name: avg_wait_s
+    type: seconds
+    expr: >
+      CAST(ROUND(AVG(unixepoch(COALESCE(j.started_at, :now)) - unixepoch(j.submitted_at)))
+           AS INTEGER)
+  - {name: median_wait_s, transform: wait_percentiles, type: seconds}
+  - {name: p95_wait_s, transform: wait_percentiles, type: seconds}
+  - name: max_wait_s
+    type: seconds
+    expr: MAX(unixepoch(COALESCE(j.started_at, :now)) - unixepoch(j.submitted_at))
+  - name: delayed
+    type: int
+    expr: >
+      SUM(unixepoch(COALESCE(j.started_at, :now)) - unixepoch(j.submitted_at) > :slow_after_s)
+  - {name: delayed_percent, op: percent, of: [delayed, jobs], type: percent}
+sort: [gpu_type, -priority]

@@ -1,0 +1,30 @@
+name: commitment_utilisation
+title: AWS commitment utilisation by month and instance type
+description: >
+  For each EC2 commitment and each finished month it covers: the instance-hours
+  reserved, the hours that month's jobs drew from the reservation, and what the
+  rest cost us. unused_commitment_usd is paid to AWS whether or not anything
+  ran; it is the same figure the monthly cost and margin breakdowns carry.
+params:
+  start: {type: date, default: today-365d}
+  as_of: {type: date, default: today, help: Months that ended on or before this day}
+from: aws_commitment_months m
+where:
+  - m.month >= substr(:start, 1, 7)
+  - m.month < substr(:as_of, 1, 7)
+columns:
+  - {name: month, expr: m.month}
+  - {name: instance_type, expr: m.instance_type}
+  - {name: usd_per_hour, expr: m.usd_per_hour}
+  - {name: reserved_hours, expr: m.hours_per_month, type: hours}
+  - {name: used_seconds, expr: m.used_seconds, type: seconds, hidden: true}
+  - {name: used_hours, op: hours, of: [used_seconds], type: hours}
+  - {name: used_percent, op: percent, of: [used_hours, reserved_hours], type: percent}
+  - {name: commitment_usd, type: usd, expr: "usd_hourly(m.reserved_seconds, m.usd_per_hour)"}
+  - name: unused_commitment_usd
+    type: usd
+    expr: usd_hourly(m.reserved_seconds - m.used_seconds, m.usd_per_hour)
+totals:
+  label: TOTAL
+  sum: [reserved_hours, used_seconds, commitment_usd, unused_commitment_usd]
+sort: [month, instance_type]

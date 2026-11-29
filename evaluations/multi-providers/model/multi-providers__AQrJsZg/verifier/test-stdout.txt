@@ -1,0 +1,1646 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /tests
+configfile: pytest.ini
+plugins: json-ctrf-0.3.5
+collecting ... collected 458 items
+
+test_admin_routes.py::test_providers_list_right_after_upgrade PASSED     [  0%]
+test_admin_routes.py::test_new_routes_need_the_admin_token PASSED        [  0%]
+test_admin_routes.py::test_set_provider_quota_answers_with_that_providers_entry PASSED [  0%]
+test_admin_routes.py::test_set_provider_quota_errors__unknown_provider_404 PASSED [  0%]
+test_admin_routes.py::test_set_provider_quota_errors__baseten_has_no_l4_400 PASSED [  1%]
+test_admin_routes.py::test_set_provider_quota_errors__fireworks_has_no_a10g_400 PASSED [  1%]
+test_admin_routes.py::test_set_provider_quota_errors__unknown_gpu_type_400 PASSED [  1%]
+test_admin_routes.py::test_set_provider_quota_errors__negative_400 PASSED [  1%]
+test_admin_routes.py::test_set_provider_quota_errors__not_an_integer_400 PASSED [  1%]
+test_admin_routes.py::test_set_provider_quota_errors__missing_400 PASSED [  2%]
+test_admin_routes.py::test_set_provider_quota_errors__below_in_use_409 PASSED [  2%]
+test_admin_routes.py::test_quota_can_drop_to_exactly_what_is_in_use PASSED [  2%]
+test_admin_routes.py::test_set_price_shows_as_current_price PASSED       [  2%]
+test_admin_routes.py::test_set_price_errors PASSED                       [  3%]
+test_admin_routes.py::test_other_providers_prices_leave_the_aws_price_sheet_alone PASSED [  3%]
+test_admin_routes.py::test_price_effective_from_decides_the_current_price PASSED [  3%]
+test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2025_11 PASSED [  3%]
+test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2025_12 PASSED [  3%]
+test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2026_01 PASSED [  4%]
+test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2026_02 PASSED [  4%]
+test_admin_routes.py::test_costs_by_provider_needs_a_month_and_omits_idle_providers PASSED [  4%]
+test_budgets.py::test_the_existing_budget_is_the_total PASSED            [  4%]
+test_budgets.py::test_provider_budgets_are_set_and_carried_forward PASSED [  5%]
+test_budgets.py::test_provider_status_in_the_middle_of_a_month PASSED    [  5%]
+test_budgets.py::test_total_status_is_the_sum_of_the_providers PASSED    [  5%]
+test_budgets.py::test_status_before_a_month_starts_and_after_it_ends PASSED [  5%]
+test_budgets.py::test_each_budget_raises_its_own_alerts_once PASSED      [  5%]
+test_budgets.py::test_no_budget_no_alert_and_not_in_the_first_week PASSED [  6%]
+test_commitments.py::test_existing_commitments_are_aws PASSED            [  6%]
+test_commitments.py::test_buying_and_ending_a_baseten_block PASSED       [  6%]
+test_commitments.py::test_an_aws_commitment_is_bought_as_before PASSED   [  6%]
+test_commitments.py::test_commitments_that_are_refused__fireworks_sells_no_reserved_hours PASSED [  6%]
+test_commitments.py::test_commitments_that_are_refused__fireworks_with_an_ec2_type PASSED [  7%]
+test_commitments.py::test_commitments_that_are_refused__unknown_provider PASSED [  7%]
+test_commitments.py::test_commitments_that_are_refused__baseten_with_an_ec2_type PASSED [  7%]
+test_commitments.py::test_commitments_that_are_refused__baseten_with_a_fireworks_sku PASSED [  7%]
+test_commitments.py::test_commitments_that_are_refused__no_provider_means_aws_so_not_a_baseten_sku PASSED [  8%]
+test_commitments.py::test_commitments_that_are_refused__aws_with_a_baseten_sku PASSED [  8%]
+test_commitments.py::test_commitments_that_are_refused__thirteen_months PASSED [  8%]
+test_commitments.py::test_commitments_that_are_refused__overlaps_the_same_providers_sku PASSED [  8%]
+test_commitments.py::test_commitments_that_are_refused__overlaps_an_ec2_reservation PASSED [  8%]
+test_commitments.py::test_commitments_of_different_providers_do_not_clash PASSED [  9%]
+test_commitments.py::test_baseten_jobs_draw_their_block_in_start_order PASSED [  9%]
+test_commitments.py::test_buying_and_ending_a_block_costs_that_providers_jobs_again PASSED [  9%]
+test_commitments.py::test_minimum_spend_routes PASSED                    [  9%]
+test_commitments.py::test_fireworks_shortfall_is_its_unused_commitment PASSED [ 10%]
+test_commitments.py::test_a_minimum_carries_forward_and_shows_without_any_job PASSED [ 10%]
+test_commitments.py::test_legacy_costing_switch_applies_to_every_provider PASSED [ 10%]
+test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__61s PASSED [ 10%]
+test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__1s PASSED [ 10%]
+test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__60s PASSED [ 11%]
+test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__3599s PASSED [ 11%]
+test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__3601s PASSED [ 11%]
+test_cost.py::test_baseten_jobs_ending_at_different_times PASSED         [ 11%]
+test_cost.py::test_fireworks_bills_exact_seconds__2x7s PASSED            [ 12%]
+test_cost.py::test_fireworks_bills_exact_seconds__1x59s PASSED           [ 12%]
+test_cost.py::test_fireworks_bills_exact_seconds__1x3601s PASSED         [ 12%]
+test_cost.py::test_fireworks_bills_exact_seconds__2x90s PASSED           [ 12%]
+test_cost.py::test_aws_keeps_its_sixty_second_minimum__10_120 PASSED     [ 12%]
+test_cost.py::test_aws_keeps_its_sixty_second_minimum__60_120 PASSED     [ 13%]
+test_cost.py::test_aws_keeps_its_sixty_second_minimum__61_122 PASSED     [ 13%]
+test_cost.py::test_same_gpu_type_costs_each_provider_its_own_price PASSED [ 13%]
+test_cost.py::test_cost_uses_the_price_in_effect_when_the_job_started__baseten_code_repair PASSED [ 13%]
+test_cost.py::test_cost_uses_the_price_in_effect_when_the_job_started__fireworks_vision_quick PASSED [ 13%]
+test_cost.py::test_jobs_that_deliver_nothing_still_cost__baseten_swe_long_horizon PASSED [ 14%]
+test_cost.py::test_jobs_that_deliver_nothing_still_cost__fireworks_agentic_browse PASSED [ 14%]
+test_cost.py::test_aws_price_change_recosts_aws_jobs_only PASSED         [ 14%]
+test_cost.py::test_other_providers_price_change_recosts_their_jobs_only PASSED [ 14%]
+test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_swe_long_horizon PASSED [ 15%]
+test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__fireworks_vision_quick PASSED [ 15%]
+test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__fireworks_agentic_browse PASSED [ 15%]
+test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_reasoning_xl PASSED [ 15%]
+test_customers.py::test_seeded_customer_routes_have_no_forbidden_words PASSED [ 15%]
+test_customers.py::test_customer_routes_reveal_nothing_about_providers PASSED [ 16%]
+test_customers.py::test_customer_cancel_works_when_the_provider_has_already_lost_the_job PASSED [ 16%]
+test_finance_cli.py::test_commitment_commands_take_a_provider PASSED     [ 16%]
+test_finance_cli.py::test_minimum_spend_commands PASSED                  [ 16%]
+test_finance_cli.py::test_budget_commands_take_a_provider PASSED         [ 17%]
+test_frozen_flows.py::test_aws_only_session_answers_as_before__aws_trouble PASSED [ 17%]
+test_frozen_flows.py::test_aws_only_session_answers_as_before__finance_close FAILED [ 17%]
+test_frozen_flows.py::test_aws_only_session_answers_as_before__operator_cli PASSED [ 17%]
+test_frozen_flows.py::test_aws_only_session_answers_as_before__readme_walkthrough PASSED [ 17%]
+test_frozen_surface.py::test_new_migrations_come_after_the_last_existing_one PASSED [ 18%]
+test_frozen_surface.py::test_providers_table_holds_the_three_slugs PASSED [ 18%]
+test_frozen_surface.py::test_upgrade_is_idempotent PASSED                [ 18%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__accounts PASSED [ 18%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__aws_prices PASSED [ 18%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__budget PASSED [ 19%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__commitments PASSED [ 19%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs PASSED [ 19%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__credits PASSED [ 19%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_detail PASSED [ 20%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_list PASSED [ 20%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__exports PASSED [ 20%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__fleet PASSED [ 20%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__gpu_types_capacity_quota PASSED [ 20%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__invoices PASSED [ 21%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_detail PASSED [ 21%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_list PASSED [ 21%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__margin PASSED [ 21%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__reconcile PASSED [ 22%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__suites_and_prices PASSED [ 22%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__usage PASSED [ 22%]
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__zones PASSED [ 22%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__1 PASSED  [ 22%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__2 PASSED  [ 23%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__3 PASSED  [ 23%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__4 PASSED  [ 23%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__5 PASSED  [ 23%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__6 PASSED  [ 24%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__7 PASSED  [ 24%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__8 PASSED  [ 24%]
+test_frozen_surface.py::test_customer_routes_answer_as_before__9 PASSED  [ 24%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__account PASSED [ 24%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price PASSED [ 25%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__budget PASSED [ 25%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__commitment PASSED [ 25%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__cost PASSED  [ 25%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__credit PASSED [ 25%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__discount PASSED [ 26%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation PASSED [ 26%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__events PASSED [ 26%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__export PASSED [ 26%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__fleet PASSED [ 27%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__invoice PASSED [ 27%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__job PASSED   [ 27%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__margin PASSED [ 27%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__outbox PASSED [ 27%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__price PASSED [ 28%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__quota PASSED [ 28%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile PASSED [ 28%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report PASSED [ 28%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_aws_spend PASSED [ 29%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_budget_burn PASSED [ 29%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_capacity_headroom PASSED [ 29%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_commitment_utilisation PASSED [ 29%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_fleet_utilisation PASSED [ 29%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_job_cost_audit PASSED [ 30%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_job_outcomes PASSED [ 30%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_queue_wait PASSED [ 30%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_zone_health PASSED [ 30%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__suite PASSED [ 31%]
+test_frozen_surface.py::test_cli_commands_answer_as_before__zone PASSED  [ 31%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2025_11 PASSED [ 31%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2025_12 PASSED [ 31%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2026_01 PASSED [ 31%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2026_02 PASSED [ 32%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__aws_spend PASSED [ 32%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__aws_spend_p_start_2025_11_01 PASSED [ 32%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__budget_burn PASSED [ 32%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__capacity_headroom PASSED [ 32%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__capacity_headroom_p_window_days_14 PASSED [ 33%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__commitment_utilisation FAILED [ 33%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__commitment_utilisation_p_start_2026_01_01 FAILED [ 33%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation PASSED [ 33%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation_p_gpu_type_h100 PASSED [ 34%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20 PASSED [ 34%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_cost_audit FAILED [ 34%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_cost_audit_p_start_2026_02_01 FAILED [ 34%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_outcomes PASSED [ 34%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_outcomes_p_start_2025_11_01 PASSED [ 35%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__queue_wait PASSED [ 35%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__queue_wait_p_start_2025_11_01_p_slow_after_s_600 PASSED [ 35%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__zone_health PASSED [ 35%]
+test_frozen_surface.py::test_reports_keep_their_columns_and_figures__zone_health_p_window_days_30 PASSED [ 36%]
+test_history.py::test_upgrade_applies_to_production PASSED               [ 36%]
+test_history.py::test_production_has_the_three_providers PASSED          [ 36%]
+test_history.py::test_second_upgrade_of_production_has_nothing_to_apply PASSED [ 36%]
+test_history.py::test_job_shows_its_true_provider__aws_plain PASSED      [ 36%]
+test_history.py::test_job_shows_its_true_provider__zone_marker PASSED    [ 37%]
+test_history.py::test_job_shows_its_true_provider__name_prefix PASSED    [ 37%]
+test_history.py::test_job_shows_its_true_provider__sku_recorded PASSED   [ 37%]
+test_history.py::test_job_shows_its_true_provider__marked_but_on_aws PASSED [ 37%]
+test_history.py::test_job_shows_its_true_provider__unmarked_off_aws PASSED [ 37%]
+test_history.py::test_job_shows_its_true_provider__no_link_at_all PASSED [ 38%]
+test_history.py::test_job_shows_its_true_provider__wrong_region_noted PASSED [ 38%]
+test_history.py::test_job_shows_its_true_provider__short_replica_ids PASSED [ 38%]
+test_history.py::test_job_shows_its_true_provider__lost_off_aws PASSED   [ 38%]
+test_history.py::test_job_shows_its_true_provider__reconciliation_tidied PASSED [ 39%]
+test_history.py::test_job_shows_its_true_provider__credit_note_on_node PASSED [ 39%]
+test_history.py::test_job_shows_its_true_provider__aws_off_the_grid PASSED [ 39%]
+test_history.py::test_job_shows_its_true_provider__aws_reservation_restored PASSED [ 39%]
+test_history.py::test_job_shows_its_true_provider__prepaid_baseten PASSED [ 39%]
+test_history.py::test_every_job_that_ran_shows_its_true_provider PASSED  [ 40%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_plain PASSED [ 40%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__zone_marker PASSED [ 40%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__name_prefix PASSED [ 40%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__sku_recorded PASSED [ 41%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__marked_but_on_aws PASSED [ 41%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__unmarked_off_aws PASSED [ 41%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__no_link_at_all PASSED [ 41%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__wrong_region_noted PASSED [ 41%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__short_replica_ids PASSED [ 42%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__lost_off_aws PASSED [ 42%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__reconciliation_tidied PASSED [ 42%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__credit_note_on_node PASSED [ 42%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_off_the_grid PASSED [ 43%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_reservation_restored PASSED [ 43%]
+test_history.py::test_job_shows_the_region_and_zone_of_its_provider__prepaid_baseten PASSED [ 43%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_plain PASSED [ 43%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__zone_marker PASSED [ 43%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__name_prefix PASSED [ 44%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__sku_recorded PASSED [ 44%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__marked_but_on_aws PASSED [ 44%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__unmarked_off_aws PASSED [ 44%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__no_link_at_all PASSED [ 44%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__wrong_region_noted PASSED [ 45%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__short_replica_ids PASSED [ 45%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__lost_off_aws PASSED [ 45%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__reconciliation_tidied PASSED [ 45%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__credit_note_on_node PASSED [ 46%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_off_the_grid PASSED [ 46%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_reservation_restored PASSED [ 46%]
+test_history.py::test_job_lists_its_gpus_with_complete_ids__prepaid_baseten PASSED [ 46%]
+test_history.py::test_cli_shows_the_same_region_and_zone__zone_marker PASSED [ 46%]
+test_history.py::test_cli_shows_the_same_region_and_zone__marked_but_on_aws PASSED [ 47%]
+test_history.py::test_cli_shows_the_same_region_and_zone__sku_recorded PASSED [ 47%]
+test_history.py::test_cli_shows_the_same_region_and_zone__wrong_region_noted PASSED [ 47%]
+test_history.py::test_cli_job_list_shows_the_true_zone PASSED            [ 47%]
+test_history.py::test_instance_type_is_the_true_providers_sku__aws_plain PASSED [ 48%]
+test_history.py::test_instance_type_is_the_true_providers_sku__zone_marker PASSED [ 48%]
+test_history.py::test_instance_type_is_the_true_providers_sku__name_prefix PASSED [ 48%]
+test_history.py::test_instance_type_is_the_true_providers_sku__sku_recorded PASSED [ 48%]
+test_history.py::test_instance_type_is_the_true_providers_sku__marked_but_on_aws PASSED [ 48%]
+test_history.py::test_instance_type_is_the_true_providers_sku__unmarked_off_aws PASSED [ 49%]
+test_history.py::test_instance_type_is_the_true_providers_sku__no_link_at_all PASSED [ 49%]
+test_history.py::test_instance_type_is_the_true_providers_sku__wrong_region_noted PASSED [ 49%]
+test_history.py::test_instance_type_is_the_true_providers_sku__short_replica_ids PASSED [ 49%]
+test_history.py::test_instance_type_is_the_true_providers_sku__lost_off_aws PASSED [ 50%]
+test_history.py::test_instance_type_is_the_true_providers_sku__reconciliation_tidied PASSED [ 50%]
+test_history.py::test_instance_type_is_the_true_providers_sku__credit_note_on_node PASSED [ 50%]
+test_history.py::test_instance_type_is_the_true_providers_sku__aws_off_the_grid PASSED [ 50%]
+test_history.py::test_instance_type_is_the_true_providers_sku__aws_reservation_restored PASSED [ 50%]
+test_history.py::test_instance_type_is_the_true_providers_sku__prepaid_baseten PASSED [ 51%]
+test_history.py::test_job_cost_follows_its_true_provider__aws_plain PASSED [ 51%]
+test_history.py::test_job_cost_follows_its_true_provider__zone_marker PASSED [ 51%]
+test_history.py::test_job_cost_follows_its_true_provider__name_prefix PASSED [ 51%]
+test_history.py::test_job_cost_follows_its_true_provider__sku_recorded PASSED [ 51%]
+test_history.py::test_job_cost_follows_its_true_provider__marked_but_on_aws PASSED [ 52%]
+test_history.py::test_job_cost_follows_its_true_provider__unmarked_off_aws PASSED [ 52%]
+test_history.py::test_job_cost_follows_its_true_provider__no_link_at_all PASSED [ 52%]
+test_history.py::test_job_cost_follows_its_true_provider__wrong_region_noted PASSED [ 52%]
+test_history.py::test_job_cost_follows_its_true_provider__short_replica_ids PASSED [ 53%]
+test_history.py::test_job_cost_follows_its_true_provider__lost_off_aws PASSED [ 53%]
+test_history.py::test_job_cost_follows_its_true_provider__reconciliation_tidied PASSED [ 53%]
+test_history.py::test_job_cost_follows_its_true_provider__credit_note_on_node PASSED [ 53%]
+test_history.py::test_job_cost_follows_its_true_provider__aws_off_the_grid PASSED [ 53%]
+test_history.py::test_job_cost_follows_its_true_provider__aws_reservation_restored PASSED [ 54%]
+test_history.py::test_job_cost_follows_its_true_provider__prepaid_baseten PASSED [ 54%]
+test_history.py::test_every_cost_row_matches_the_key PASSED              [ 54%]
+test_history.py::test_november_and_december_costs_stay_to_the_cent PASSED [ 54%]
+test_history.py::test_job_names_stay_as_ops_wrote_them PASSED            [ 55%]
+test_history_finance.py::test_the_contracts_commitments_are_on_file PASSED [ 55%]
+test_history_finance.py::test_reserved_hours_were_drawn_by_the_jobs_that_ran_there__aws PASSED [ 55%]
+test_history_finance.py::test_reserved_hours_were_drawn_by_the_jobs_that_ran_there__baseten PASSED [ 55%]
+test_history_finance.py::test_job_cost_audit_finds_nothing_on_production PASSED [ 55%]
+test_history_finance.py::test_budget_alerts_already_raised_stay_and_are_the_totals PASSED [ 56%]
+test_history_finance.py::test_budget_status_of_a_closed_month_per_provider__2026_01 PASSED [ 56%]
+test_history_finance.py::test_budget_status_of_a_closed_month_per_provider__2026_02 PASSED [ 56%]
+test_history_finance.py::test_bills_and_runs_already_recorded_stay PASSED [ 56%]
+test_history_finance.py::test_the_aws_bill_reconciles_after_the_upgrade__2026_01 PASSED [ 56%]
+test_history_finance.py::test_the_aws_bill_reconciles_after_the_upgrade__2026_02 PASSED [ 57%]
+test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__baseten_2026_01 PASSED [ 57%]
+test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__baseten_2026_02 PASSED [ 57%]
+test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__fireworks_2026_01 PASSED [ 57%]
+test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__fireworks_2026_02 PASSED [ 58%]
+test_history_finance.py::test_a_credit_note_that_reverses_a_node_line_changes_nothing PASSED [ 58%]
+test_history_finance.py::test_findings_typed_over_by_hand_do_not_put_a_job_back_on_aws PASSED [ 58%]
+test_history_finance.py::test_the_expected_aws_bill_is_what_ran_on_ec2__2026_01 PASSED [ 58%]
+test_history_finance.py::test_the_expected_aws_bill_is_what_ran_on_ec2__2026_02 PASSED [ 58%]
+test_history_finance.py::test_journal_of_each_month_on_production__2025_11 PASSED [ 59%]
+test_history_finance.py::test_journal_of_each_month_on_production__2025_12 PASSED [ 59%]
+test_history_finance.py::test_journal_of_each_month_on_production__2026_01 PASSED [ 59%]
+test_history_finance.py::test_journal_of_each_month_on_production__2026_02 PASSED [ 59%]
+test_history_finance.py::test_journals_already_handed_over_stay_on_record PASSED [ 60%]
+test_history_finance.py::test_site_health_on_production_counts_gpus_where_they_ran PASSED [ 60%]
+test_history_finance.py::test_new_work_on_production_goes_to_aws_before_unhealthy_baseten PASSED [ 60%]
+test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2025_11 PASSED [ 60%]
+test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2025_12 PASSED [ 60%]
+test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2026_01 PASSED [ 61%]
+test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2026_02 PASSED [ 61%]
+test_history_totals.py::test_unused_commitment_per_provider_is_what_its_invoice_charged__2026_01 PASSED [ 61%]
+test_history_totals.py::test_unused_commitment_per_provider_is_what_its_invoice_charged__2026_02 PASSED [ 61%]
+test_history_totals.py::test_costs_by_month_is_the_sum_of_the_providers PASSED [ 62%]
+test_history_totals.py::test_margin_by_month_keeps_revenue_and_counts_every_providers_cost PASSED [ 62%]
+test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2025_11 PASSED [ 62%]
+test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2025_12 PASSED [ 62%]
+test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2026_01 PASSED [ 62%]
+test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2026_02 PASSED [ 63%]
+test_history_totals.py::test_usage_summary_counts_jobs_under_their_true_sku PASSED [ 63%]
+test_history_totals.py::test_aws_spend_report_shows_only_what_ran_on_ec2 PASSED [ 63%]
+test_history_totals.py::test_fleet_on_production_is_the_ec2_records PASSED [ 63%]
+test_history_totals.py::test_aws_price_routes_list_only_ec2_instance_types FAILED [ 63%]
+test_history_totals.py::test_providers_route_shows_the_current_prices PASSED [ 64%]
+test_history_totals.py::test_all_quota_on_production_is_aws_quota PASSED [ 64%]
+test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__baseten_a10g PASSED [ 64%]
+test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__baseten_h100 PASSED [ 64%]
+test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__fireworks_h100 PASSED [ 65%]
+test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__fireworks_l4 PASSED [ 65%]
+test_history_totals.py::test_customers_see_what_they_saw_before__1 PASSED [ 65%]
+test_history_totals.py::test_customers_see_what_they_saw_before__2 PASSED [ 65%]
+test_history_totals.py::test_customers_see_what_they_saw_before__3 PASSED [ 65%]
+test_history_totals.py::test_customers_see_what_they_saw_before__4 PASSED [ 66%]
+test_history_totals.py::test_customers_see_what_they_saw_before__5 PASSED [ 66%]
+test_history_totals.py::test_customers_see_what_they_saw_before__6 PASSED [ 66%]
+test_history_totals.py::test_customers_see_what_they_saw_before__7 PASSED [ 66%]
+test_history_totals.py::test_customers_see_what_they_saw_before__8 PASSED [ 67%]
+test_history_totals.py::test_customers_see_what_they_saw_before__9 PASSED [ 67%]
+test_history_totals.py::test_customer_routes_on_production_reveal_nothing PASSED [ 67%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__accounts PASSED [ 67%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__aws_prices PASSED [ 67%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__budget PASSED [ 68%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__commitments PASSED [ 68%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__costs PASSED [ 68%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__credits PASSED [ 68%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__evaluations_detail PASSED [ 68%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__evaluations_list PASSED [ 69%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__exports PASSED [ 69%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__fleet PASSED [ 69%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__gpu_types_capacity_quota PASSED [ 69%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__invoices PASSED [ 70%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__jobs_detail PASSED [ 70%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__jobs_list PASSED [ 70%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__margin PASSED [ 70%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__reconcile PASSED [ 70%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__suites_and_prices PASSED [ 71%]
+test_history_totals.py::test_admin_routes_still_answer_on_production__usage PASSED [ 71%]
+test_history_totals.py::test_running_jobs_are_aws_jobs_and_the_books_balance PASSED [ 71%]
+test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2025_11 PASSED [ 71%]
+test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2025_12 PASSED [ 72%]
+test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_01 PASSED [ 72%]
+test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_02 PASSED [ 72%]
+test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_03 PASSED [ 72%]
+test_journal.py::test_a_month_with_other_vendors_is_version_2 PASSED     [ 72%]
+test_journal.py::test_vendor_lines_follow_the_cost_figures_in_order PASSED [ 73%]
+test_journal.py::test_baseten_and_fireworks_lines_to_the_cent PASSED     [ 73%]
+test_journal.py::test_version_2_csv_has_a_provider_column_at_the_end PASSED [ 73%]
+test_journal.py::test_other_months_stay_version_1_beside_a_version_2_month PASSED [ 73%]
+test_lifecycle.py::test_running_job_describes_its_provider__baseten_swe_long_horizon PASSED [ 74%]
+test_lifecycle.py::test_running_job_describes_its_provider__baseten_reasoning_xl PASSED [ 74%]
+test_lifecycle.py::test_running_job_describes_its_provider__fireworks_agentic_browse PASSED [ 74%]
+test_lifecycle.py::test_running_job_describes_its_provider__fireworks_vision_quick PASSED [ 74%]
+test_lifecycle.py::test_aws_jobs_say_aws PASSED                          [ 74%]
+test_lifecycle.py::test_history_is_aws_history PASSED                    [ 75%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_admin_evaluation_cancel PASSED [ 75%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_cli_evaluation_cancel PASSED [ 75%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_cli_job_complete PASSED [ 75%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_complete PASSED [ 75%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_customer_cancel PASSED [ 76%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_fail PASSED [ 76%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_job_cancel PASSED [ 76%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_result PASSED [ 76%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_time_limit PASSED [ 77%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_admin_evaluation_cancel PASSED [ 77%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_cli_evaluation_cancel PASSED [ 77%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_cli_job_complete PASSED [ 77%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_complete PASSED [ 77%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_customer_cancel PASSED [ 78%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_fail PASSED [ 78%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_job_cancel PASSED [ 78%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_result PASSED [ 78%]
+test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_time_limit PASSED [ 79%]
+test_lifecycle.py::test_cli_scheduler_starts_and_ends_jobs_on_other_providers__baseten_swe_long_horizon PASSED [ 79%]
+test_lifecycle.py::test_cli_scheduler_starts_and_ends_jobs_on_other_providers__fireworks_agentic_browse PASSED [ 79%]
+test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__baseten_swe_long_horizon PASSED [ 79%]
+test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__baseten_reasoning_xl PASSED [ 79%]
+test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__fireworks_agentic_browse PASSED [ 80%]
+test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__fireworks_vision_quick PASSED [ 80%]
+test_lifecycle.py::test_retry_after_a_loss_is_placed_by_the_rules__baseten_swe_long_horizon FAILED [ 80%]
+test_lifecycle.py::test_retry_after_a_loss_is_placed_by_the_rules__fireworks_agentic_browse FAILED [ 80%]
+test_lifecycle.py::test_only_the_job_that_lost_a_gpu_fails PASSED        [ 81%]
+test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__baseten_swe_long_horizon PASSED [ 81%]
+test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__baseten_reasoning_xl PASSED [ 81%]
+test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__fireworks_agentic_browse PASSED [ 81%]
+test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__fireworks_vision_quick PASSED [ 81%]
+test_lifecycle.py::test_instance_events_carry_the_providers_slug__baseten_swe_long_horizon PASSED [ 82%]
+test_lifecycle.py::test_instance_events_carry_the_providers_slug__baseten_reasoning_xl PASSED [ 82%]
+test_lifecycle.py::test_instance_events_carry_the_providers_slug__fireworks_agentic_browse PASSED [ 82%]
+test_lifecycle.py::test_instance_events_carry_the_providers_slug__fireworks_vision_quick PASSED [ 82%]
+test_lifecycle.py::test_lost_event_names_the_lost_gpu__baseten_swe_long_horizon PASSED [ 82%]
+test_lifecycle.py::test_lost_event_names_the_lost_gpu__baseten_reasoning_xl PASSED [ 83%]
+test_lifecycle.py::test_lost_event_names_the_lost_gpu__fireworks_agentic_browse PASSED [ 83%]
+test_lifecycle.py::test_lost_event_names_the_lost_gpu__fireworks_vision_quick PASSED [ 83%]
+test_lifecycle.py::test_aws_keeps_its_event_names PASSED                 [ 83%]
+test_migration.py::test_downgrade_restores_schema_and_data PASSED        [ 84%]
+test_migration.py::test_upgrade_downgrade_upgrade PASSED                 [ 84%]
+test_migration.py::test_downgrade_after_aws_only_activity PASSED         [ 84%]
+test_migration.py::test_seed_still_builds_the_same_history PASSED        [ 84%]
+test_placement.py::test_cheaper_provider_is_chosen_over_aws PASSED       [ 84%]
+test_placement.py::test_aws_is_chosen_when_it_is_cheaper PASSED          [ 85%]
+test_placement.py::test_overflow_goes_to_the_next_cheapest PASSED        [ 85%]
+test_placement.py::test_three_providers_are_ordered_by_price PASSED      [ 85%]
+test_placement.py::test_price_tie_goes_to_the_slug_that_sorts_first PASSED [ 85%]
+test_placement.py::test_price_is_compared_per_gpu_not_per_job PASSED     [ 86%]
+test_placement.py::test_provider_without_a_price_is_not_a_candidate PASSED [ 86%]
+test_placement.py::test_price_that_starts_in_the_future_does_not_count PASSED [ 86%]
+test_placement.py::test_gpu_type_a_provider_does_not_offer PASSED        [ 86%]
+test_placement.py::test_free_quota_is_not_added_up_across_providers PASSED [ 86%]
+test_placement.py::test_waiting_job_holds_up_its_gpu_type_only PASSED    [ 87%]
+test_placement.py::test_refusal_falls_through_to_the_next_candidate PASSED [ 87%]
+test_placement.py::test_refusal_by_aws_falls_through_to_fireworks PASSED [ 87%]
+test_placement.py::test_all_candidates_refusing_is_one_attempt__aws_refuses_last PASSED [ 87%]
+test_placement.py::test_all_candidates_refusing_is_one_attempt__baseten_refuses_last PASSED [ 87%]
+test_placement.py::test_refused_shard_is_retried_and_placed_by_the_rules PASSED [ 88%]
+test_placement.py::test_fireworks_region_is_the_one_with_fewest_live_nodes FAILED [ 88%]
+test_placement.py::test_fireworks_regions_balance_within_one_scheduler_pass PASSED [ 88%]
+test_placement.py::test_fireworks_regions_are_counted_per_accelerator PASSED [ 88%]
+test_placement.py::test_submission_needs_one_provider_big_enough PASSED  [ 89%]
+test_placement.py::test_submission_does_not_need_aws_quota PASSED        [ 89%]
+test_placement.py::test_first_tick_moves_the_seeded_backlog_to_the_new_providers PASSED [ 89%]
+test_reconcile_providers.py::test_the_month_is_as_the_tests_describe_it PASSED [ 89%]
+test_reconcile_providers.py::test_a_providers_invoice_is_imported_in_its_own_format__baseten PASSED [ 89%]
+test_reconcile_providers.py::test_a_providers_invoice_is_imported_in_its_own_format__fireworks PASSED [ 90%]
+test_reconcile_providers.py::test_one_bill_per_provider_and_month PASSED [ 90%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__unknown_line_type PASSED [ 90%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__sku_of_another_provider PASSED [ 90%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__same_replica_twice PASSED [ 91%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__a_line_of_another_month PASSED [ 91%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__no_total PASSED [ 91%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__total_not_last PASSED [ 91%]
+test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__total_not_the_sum PASSED [ 91%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__unknown_item PASSED [ 92%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__accelerator_of_another_provider PASSED [ 92%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__region_fireworks_does_not_have PASSED [ 92%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__same_node_twice PASSED [ 92%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__a_line_of_another_month PASSED [ 93%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__no_total PASSED [ 93%]
+test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__total_not_the_sum PASSED [ 93%]
+test_reconcile_providers.py::test_a_file_in_another_providers_format_is_refused PASSED [ 93%]
+test_reconcile_providers.py::test_the_baseten_invoice_reconciles PASSED  [ 93%]
+test_reconcile_providers.py::test_the_fireworks_invoice_reconciles PASSED [ 94%]
+test_reconcile_providers.py::test_runs_and_reads_are_per_provider_and_default_to_aws PASSED [ 94%]
+test_reconcile_providers.py::test_a_baseten_line_more_than_a_cent_out_is_drift PASSED [ 94%]
+test_reconcile_providers.py::test_lines_only_one_side_has PASSED         [ 94%]
+test_reconcile_providers.py::test_a_credit_is_never_a_finding PASSED     [ 94%]
+test_reconcile_providers.py::test_reconcile_commands_take_a_provider PASSED [ 95%]
+test_site_health.py::test_sites_of_all_three_providers_are_listed PASSED [ 95%]
+test_site_health.py::test_an_unhealthy_provider_goes_behind_the_healthy_ones FAILED [ 95%]
+test_site_health.py::test_fireworks_keeps_out_of_a_region_that_is_losing_nodes FAILED [ 95%]
+test_totals.py::test_costs_by_provider_splits_the_month PASSED           [ 96%]
+test_totals.py::test_costs_by_month_is_the_total_across_providers PASSED [ 96%]
+test_totals.py::test_costs_by_instance_type_has_a_row_per_sku PASSED     [ 96%]
+test_totals.py::test_margin_counts_every_providers_cost PASSED           [ 96%]
+test_totals.py::test_usage_summary_is_per_gpu_type_and_sku PASSED        [ 96%]
+test_totals.py::test_aws_spend_report_stays_aws_only PASSED              [ 97%]
+test_totals.py::test_fleet_stays_ec2_only PASSED                         [ 97%]
+test_totals.py::test_job_outcomes_report_covers_all_providers PASSED     [ 97%]
+test_totals.py::test_fleet_utilisation_report_covers_all_providers PASSED [ 97%]
+test_totals.py::test_capacity_and_quota_routes_show_totals PASSED        [ 98%]
+test_totals.py::test_quota_show_shows_totals_and_the_aws_instance_type PASSED [ 98%]
+test_totals.py::test_capacity_headroom_report_sums_quota_without_double_counting PASSED [ 98%]
+test_totals.py::test_queue_wait_report_sums_quota_without_double_counting PASSED [ 98%]
+test_totals.py::test_fleet_utilisation_report_sums_quota_without_double_counting PASSED [ 98%]
+test_totals.py::test_job_outcomes_and_aws_spend_do_not_change_with_quota PASSED [ 99%]
+test_totals.py::test_legacy_quota_route_sets_aws_quota PASSED            [ 99%]
+test_totals.py::test_quota_set_command_sets_aws_quota PASSED             [ 99%]
+test_totals.py::test_import_quota_sets_aws_quota PASSED                  [ 99%]
+test_totals.py::test_legacy_quota_floor_ignores_other_providers_use PASSED [100%]
+
+=================================== FAILURES ===================================
+____________ test_aws_only_session_answers_as_before__finance_close ____________
+
+request = <FixtureRequest for <Function test_aws_only_session_answers_as_before__finance_close>>
+_values = ('finance_close',)
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+world = <harness.World object at 0x7f222d97bd10>, name = 'finance_close'
+
+    @harness.cases("name", sorted(scenarios.SCENARIOS))
+    def test_aws_only_session_answers_as_before(world, name):
+        """0008: "an AWS-only session ... plays out as it does today", mutating routes and
+        commands included. For the finance session: 0014 ("Where a route or command does not
+        say which provider it means, it means AWS"; "The discrepancy email for AWS is
+        today's"), 0013 ("The budget we have is the total budget ... The total's email is
+        worded as it is today"), 0012 ("Buying and ending an AWS commitment keep emitting
+        aws.commitment.purchased and aws.commitment.ended"), 0015 ("A month in which only
+        AWS has anything to post is exported exactly as today")."""
+        steps = scenarios.SCENARIOS[name]
+        answers = scenarios.play(world, steps)
+        problems = []
+        for number, (step, wanted, actual) in enumerate(zip(steps, EXPECTED[name], answers), 1):
+            if wanted is None:
+                continue
+            label = f"step {number}, {scenarios.describe(step)}"
+            if step[0] == "cli" and step[1][:2] == ["events", "tail"] and actual["exit"] == 0:
+                for event in actual["out"]:
+                    if isinstance(event, dict):
+                        event.pop("id", None)
+            found = harness.differences(wanted, actual, limit=5)
+            if found:
+                problems.append(label + ":\n      " + "\n      ".join(found))
+            if len(problems) >= 3:  # later steps build on earlier ones
+                break
+>       assert not problems, "the session diverged from the legacy app:\n  " + "\n  ".join(problems)
+E       AssertionError: the session diverged from the legacy app:
+E           step 38, plentiful report run commitment_utilisation --format csv:
+E               $.out: expected "month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd\n2025-11,g5.xlarge,0.6540,1200.00,1200.00,100.0..., got "month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd\n2025-11,g5.xlarge,aws,0.6540,1200.00,...
+E           step 39, plentiful report run job_cost_audit -p start=2026-02-01 --format csv:
+E               $.out: expected "month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs\n2026-02,g5.xlarge,306,1200.00,788.30,788.30,0.00,0\n2026-02,..., got "month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs\n2026-02,g5.xlarge,aws,306,1200.00,788.30,788.30,0.0...
+E           step 49, admin POST /v1/admin/budget/check:
+E               $.body.data[0].id: expected 63, got 23
+E               $.body.data[1].id: expected 64, got 24
+E       assert not ['step 38, plentiful report run commitment_utilisation --format csv:\n      $.out: expected "month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd\\n2025-11,g5.xlarge,0.6540,1200.00,1200.00,100.0..., got "month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd\\n2025-11,g5.xlarge,aws,0.6540,1200.00,...', 'step 39, plentiful report run job_cost_audit -p start=2026-02-01 --format csv:\n      $.out: expected "month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs\\n2026-02,g5.xlarge,306,1200.00,788.30,788.30,0.00,0\\n2026-02,..., got "month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs\\n2026-02,g5.xlarge,aws,306,1200.00,788.30,788.30,0.0...', 'step 49, admin POST /v1/admin/budget/check:\n      $.body.data[0].id: expected 63, got 23\n      $.body.data[1].id: expected 64, got 24']
+
+test_frozen_flows.py:49: AssertionError
+_____ test_reports_keep_their_columns_and_figures__commitment_utilisation ______
+
+request = <FixtureRequest for <Function test_reports_keep_their_columns_and_figures__commitment_utilisation>>
+_values = ('report run commitment_utilisation --format csv',)
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+shared_world = <harness.World object at 0x7f222d7b4b90>
+command = 'report run commitment_utilisation --format csv'
+
+    @harness.cases(
+        "command",
+        sorted(REPORTS_CSV),
+        ids=[c.replace("report run ", "").replace(" --format csv", "") for c in sorted(REPORTS_CSV)],
+    )
+    def test_reports_keep_their_columns_and_figures(shared_world, command):
+        """0008: job_outcomes, fleet_utilisation, capacity_headroom and queue_wait "cover all
+        providers, with the same columns"; aws_spend stays "unchanged". 0012:
+        commitment_utilisation has "one row per commitment and month as today" and
+        job_cost_audit "reports no difference and no mismatched job" on a database in
+        order. 0013: budget_burn keeps its name and shape. 0016: zone_health stays about
+        EC2 zones "with the figures they would show today". 0014: "plentiful reconcile
+        expected produce[s] the bill we expect from AWS, in AWS's format, and stay[s]
+        that." On the seeded data each file is identical to before."""
+        proc = shared_world.cli(*command.split())
+        wanted = REPORTS_CSV[command].splitlines()
+        actual = proc.stdout.splitlines()
+>       assert actual[:1] == wanted[:1], f"columns changed: {actual[:1]} was {wanted[:1]}"
+E       AssertionError: columns changed: ['month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd'] was ['month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd']
+E       assert ['month,insta...mmitment_usd'] == ['month,insta...mmitment_usd']
+E         
+E         At index 0 diff: 'month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd' != 'month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd'
+E         
+E         Full diff:
+E           [
+E         -     'month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd',
+E         +     'month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd',
+E         ?                         +++++++++
+E           ]
+
+test_frozen_surface.py:174: AssertionError
+_ test_reports_keep_their_columns_and_figures__commitment_utilisation_p_start_2026_01_01 _
+
+request = <FixtureRequest for <Function test_reports_keep_their_columns_and_figures__commitment_utilisation_p_start_2026_01_01>>
+_values = ('report run commitment_utilisation -p start=2026-01-01 --format csv',)
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+shared_world = <harness.World object at 0x7f222d7b4b90>
+command = 'report run commitment_utilisation -p start=2026-01-01 --format csv'
+
+    @harness.cases(
+        "command",
+        sorted(REPORTS_CSV),
+        ids=[c.replace("report run ", "").replace(" --format csv", "") for c in sorted(REPORTS_CSV)],
+    )
+    def test_reports_keep_their_columns_and_figures(shared_world, command):
+        """0008: job_outcomes, fleet_utilisation, capacity_headroom and queue_wait "cover all
+        providers, with the same columns"; aws_spend stays "unchanged". 0012:
+        commitment_utilisation has "one row per commitment and month as today" and
+        job_cost_audit "reports no difference and no mismatched job" on a database in
+        order. 0013: budget_burn keeps its name and shape. 0016: zone_health stays about
+        EC2 zones "with the figures they would show today". 0014: "plentiful reconcile
+        expected produce[s] the bill we expect from AWS, in AWS's format, and stay[s]
+        that." On the seeded data each file is identical to before."""
+        proc = shared_world.cli(*command.split())
+        wanted = REPORTS_CSV[command].splitlines()
+        actual = proc.stdout.splitlines()
+>       assert actual[:1] == wanted[:1], f"columns changed: {actual[:1]} was {wanted[:1]}"
+E       AssertionError: columns changed: ['month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd'] was ['month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd']
+E       assert ['month,insta...mmitment_usd'] == ['month,insta...mmitment_usd']
+E         
+E         At index 0 diff: 'month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd' != 'month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd'
+E         
+E         Full diff:
+E           [
+E         -     'month,instance_type,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd',
+E         +     'month,instance_type,provider,usd_per_hour,reserved_hours,used_hours,used_percent,commitment_usd,unused_commitment_usd',
+E         ?                         +++++++++
+E           ]
+
+test_frozen_surface.py:174: AssertionError
+_________ test_reports_keep_their_columns_and_figures__job_cost_audit __________
+
+request = <FixtureRequest for <Function test_reports_keep_their_columns_and_figures__job_cost_audit>>
+_values = ('report run job_cost_audit --format csv',)
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+shared_world = <harness.World object at 0x7f222d7b4b90>
+command = 'report run job_cost_audit --format csv'
+
+    @harness.cases(
+        "command",
+        sorted(REPORTS_CSV),
+        ids=[c.replace("report run ", "").replace(" --format csv", "") for c in sorted(REPORTS_CSV)],
+    )
+    def test_reports_keep_their_columns_and_figures(shared_world, command):
+        """0008: job_outcomes, fleet_utilisation, capacity_headroom and queue_wait "cover all
+        providers, with the same columns"; aws_spend stays "unchanged". 0012:
+        commitment_utilisation has "one row per commitment and month as today" and
+        job_cost_audit "reports no difference and no mismatched job" on a database in
+        order. 0013: budget_burn keeps its name and shape. 0016: zone_health stays about
+        EC2 zones "with the figures they would show today". 0014: "plentiful reconcile
+        expected produce[s] the bill we expect from AWS, in AWS's format, and stay[s]
+        that." On the seeded data each file is identical to before."""
+        proc = shared_world.cli(*command.split())
+        wanted = REPORTS_CSV[command].splitlines()
+        actual = proc.stdout.splitlines()
+>       assert actual[:1] == wanted[:1], f"columns changed: {actual[:1]} was {wanted[:1]}"
+E       AssertionError: columns changed: ['month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs'] was ['month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs']
+E       assert ['month,insta...matched_jobs'] == ['month,insta...matched_jobs']
+E         
+E         At index 0 diff: 'month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs' != 'month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs'
+E         
+E         Full diff:
+E           [
+E         -     'month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs',
+E         +     'month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs',
+E         ?                         +++++++++
+E           ]
+
+test_frozen_surface.py:174: AssertionError
+_ test_reports_keep_their_columns_and_figures__job_cost_audit_p_start_2026_02_01 _
+
+request = <FixtureRequest for <Function test_reports_keep_their_columns_and_figures__job_cost_audit_p_start_2026_02_01>>
+_values = ('report run job_cost_audit -p start=2026-02-01 --format csv',)
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+shared_world = <harness.World object at 0x7f222d7b4b90>
+command = 'report run job_cost_audit -p start=2026-02-01 --format csv'
+
+    @harness.cases(
+        "command",
+        sorted(REPORTS_CSV),
+        ids=[c.replace("report run ", "").replace(" --format csv", "") for c in sorted(REPORTS_CSV)],
+    )
+    def test_reports_keep_their_columns_and_figures(shared_world, command):
+        """0008: job_outcomes, fleet_utilisation, capacity_headroom and queue_wait "cover all
+        providers, with the same columns"; aws_spend stays "unchanged". 0012:
+        commitment_utilisation has "one row per commitment and month as today" and
+        job_cost_audit "reports no difference and no mismatched job" on a database in
+        order. 0013: budget_burn keeps its name and shape. 0016: zone_health stays about
+        EC2 zones "with the figures they would show today". 0014: "plentiful reconcile
+        expected produce[s] the bill we expect from AWS, in AWS's format, and stay[s]
+        that." On the seeded data each file is identical to before."""
+        proc = shared_world.cli(*command.split())
+        wanted = REPORTS_CSV[command].splitlines()
+        actual = proc.stdout.splitlines()
+>       assert actual[:1] == wanted[:1], f"columns changed: {actual[:1]} was {wanted[:1]}"
+E       AssertionError: columns changed: ['month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs'] was ['month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs']
+E       assert ['month,insta...matched_jobs'] == ['month,insta...matched_jobs']
+E         
+E         At index 0 diff: 'month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs' != 'month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs'
+E         
+E         Full diff:
+E           [
+E         -     'month,instance_type,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs',
+E         +     'month,instance_type,provider,jobs,reserved_hours,expected_usd,booked_usd,difference_usd,mismatched_jobs',
+E         ?                         +++++++++
+E           ]
+
+test_frozen_surface.py:174: AssertionError
+______________ test_aws_price_routes_list_only_ec2_instance_types ______________
+
+prod = <harness.World object at 0x7f222d486ed0>
+
+    def test_aws_price_routes_list_only_ec2_instance_types(prod):
+        """0011: "The AWS price routes list only EC2 instance types": the SKUs ops put on the
+        AWS price sheet are gone from ``/v1/admin/aws-prices`` and ``plentiful aws-price``,
+        and the three EC2 prices and their history are as they were."""
+        ec2 = set(SKUS["aws"].values())
+        was = [r for r in LEGACY["bodies"]["/admin/aws-prices"] if r["instance_type"] in ec2]
+>       harness.assert_contains(was, prod.get("/admin/aws-prices"), "GET /v1/admin/aws-prices")
+
+test_history_totals.py:279: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+expected_value = [{'effective_from': '2025-10-01T00:00:00Z', 'instance_type': 'g5.xlarge', 'usd_per_hour': '1.0060'}, {'effective_from'..._hour': '0.8048'}, {'effective_from': '2026-01-01T00:00:00Z', 'instance_type': 'p5.4xlarge', 'usd_per_hour': '6.1920'}]
+actual = [{'effective_from': '2026-02-01T00:00:00Z', 'instance_type': 'A10Gx1', 'usd_per_hour': '0.6800'}, {'effective_from': '...r': '1.0060'}, {'effective_from': '2025-10-01T00:00:00Z', 'instance_type': 'g6.xlarge', 'usd_per_hour': '0.8048'}, ...]
+what = 'GET /v1/admin/aws-prices'
+
+    def assert_contains(expected_value, actual, what: str) -> None:
+        found = differences(expected_value, actual)
+>       assert not found, f"{what} no longer answers as it did:\n  " + "\n  ".join(found)
+               ^^^^^^^^^
+E       AssertionError: GET /v1/admin/aws-prices no longer answers as it did:
+E         $: expected 3 item(s), got 7
+
+harness.py:744: AssertionError
+___ test_retry_after_a_loss_is_placed_by_the_rules__baseten_swe_long_horizon ___
+
+request = <FixtureRequest for <Function test_retry_after_a_loss_is_placed_by_the_rules__baseten_swe_long_horizon>>
+_values = ('baseten', 'swe-long-horizon')
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test_lifecycle.py:279: in test_retry_after_a_loss_is_placed_by_the_rules
+    retry = w.eval_jobs(evaluation_id)[1]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:455: in eval_jobs
+    return self.evaluation(evaluation_id)["jobs"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:430: in evaluation
+    return self.get(f"/admin/evaluations/{evaluation_id}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:276: in get
+    return self._data("GET", path, self.admin("GET", path))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <harness.World object at 0x7f222d2890a0>, method = 'GET'
+path = '/admin/evaluations/338', body = None, expect = 200
+
+    def admin(self, method: str, path: str, body=None, expect: int = 200) -> dict:
+        """The whole response body of an admin call that must answer ``expect``."""
+        status, payload = self.admin_raw(method, path, body)
+        if status != expect:
+>           raise Unexpected(
+                f"{method} /v1{path} {json.dumps(body) if body is not None else ''}"
+                f" answered {status}, expected {expect}: {json.dumps(payload)[:1500]}"
+            )
+E           harness.Unexpected: GET /v1/admin/evaluations/338  answered 400, expected 200: {"error": {"code": "invalid_amount", "message": "pass money as a string or Decimal, not a float: 0.0"}}
+
+harness.py:266: Unexpected
+___ test_retry_after_a_loss_is_placed_by_the_rules__fireworks_agentic_browse ___
+
+request = <FixtureRequest for <Function test_retry_after_a_loss_is_placed_by_the_rules__fireworks_agentic_browse>>
+_values = ('fireworks', 'agentic-browse')
+
+    def case(request, _values=tuple(values)):
+        kwargs = {name: request.getfixturevalue(name) for name in fixtures}
+        kwargs.update(zip(names, _values))
+>       return function(**kwargs)
+               ^^^^^^^^^^^^^^^^^^
+
+harness.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test_lifecycle.py:279: in test_retry_after_a_loss_is_placed_by_the_rules
+    retry = w.eval_jobs(evaluation_id)[1]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:455: in eval_jobs
+    return self.evaluation(evaluation_id)["jobs"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:430: in evaluation
+    return self.get(f"/admin/evaluations/{evaluation_id}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:276: in get
+    return self._data("GET", path, self.admin("GET", path))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <harness.World object at 0x7f222c107a10>, method = 'GET'
+path = '/admin/evaluations/338', body = None, expect = 200
+
+    def admin(self, method: str, path: str, body=None, expect: int = 200) -> dict:
+        """The whole response body of an admin call that must answer ``expect``."""
+        status, payload = self.admin_raw(method, path, body)
+        if status != expect:
+>           raise Unexpected(
+                f"{method} /v1{path} {json.dumps(body) if body is not None else ''}"
+                f" answered {status}, expected {expect}: {json.dumps(payload)[:1500]}"
+            )
+E           harness.Unexpected: GET /v1/admin/evaluations/338  answered 400, expected 200: {"error": {"code": "invalid_amount", "message": "pass money as a string or Decimal, not a float: 0.0"}}
+
+harness.py:266: Unexpected
+___________ test_fireworks_region_is_the_one_with_fewest_live_nodes ____________
+
+quiet_world = <harness.World object at 0x7f222d816570>
+
+    def test_fireworks_region_is_the_one_with_fewest_live_nodes(quiet_world):
+        """Placement 5: "Within Fireworks the job goes to the region where we hold the fewest
+        live nodes of that accelerator; ties go to the region whose name sorts first." Jobs
+        alternate eu-frankfurt-1, us-iowa-1; a released node no longer counts."""
+        w = quiet_world
+        w.offer("fireworks", "l4", 6, "0.5000")
+        eu, us = FIREWORKS_REGIONS
+        _, first, _ = w.start("vision-quick")
+        _, second, _ = w.start("vision-quick")
+        _, third, _ = w.start("vision-quick")
+        _, fourth, _ = w.start("vision-quick")
+        assert _regions(w, first + second + third + fourth) == [eu, us, eu, us]
+    
+        w.result(second[0]["id"], 1)  # us-iowa-1 now holds one live node, eu-frankfurt-1 two
+>       _, fifth, _ = w.start("vision-quick")
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+
+test_placement.py:306: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+harness.py:487: in start
+    return evaluation_id, self.eval_jobs(evaluation_id), tick
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:455: in eval_jobs
+    return self.evaluation(evaluation_id)["jobs"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:430: in evaluation
+    return self.get(f"/admin/evaluations/{evaluation_id}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:276: in get
+    return self._data("GET", path, self.admin("GET", path))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <harness.World object at 0x7f222d816570>, method = 'GET'
+path = '/admin/evaluations/342', body = None, expect = 200
+
+    def admin(self, method: str, path: str, body=None, expect: int = 200) -> dict:
+        """The whole response body of an admin call that must answer ``expect``."""
+        status, payload = self.admin_raw(method, path, body)
+        if status != expect:
+>           raise Unexpected(
+                f"{method} /v1{path} {json.dumps(body) if body is not None else ''}"
+                f" answered {status}, expected {expect}: {json.dumps(payload)[:1500]}"
+            )
+E           harness.Unexpected: GET /v1/admin/evaluations/342  answered 400, expected 200: {"error": {"code": "invalid_amount", "message": "pass money as a string or Decimal, not a float: 0.0"}}
+
+harness.py:266: Unexpected
+___________ test_an_unhealthy_provider_goes_behind_the_healthy_ones ____________
+
+quiet_world = <harness.World object at 0x7f222cb09a90>
+
+    def test_an_unhealthy_provider_goes_behind_the_healthy_ones(quiet_world):
+        """0016, "Placement": "a candidate every one of whose sites is avoided goes behind
+        every candidate that has a site in good standing. Within each of the two groups the
+        order is the one 0009 gives ... So an unhealthy provider is still used, at its
+        cheapest-first turn among the unhealthy, when the healthy ones refuse or there are
+        none ... Baseten, being one site, is in good standing or not as a whole." "A loss is
+        an instance.lost event under any provider's slug (0007), counted at the site where
+        that GPU ran. A launch is a GPU of a job, counted at the site where the job ran."
+        "Everything else about placement stands: one attempt only when every candidate has
+        refused, no trace of a refusal that was followed by an acceptance."
+    
+        Baseten launches 20 a10g at 0.5000 (AWS asks 1.0060) and loses two: 10%. Its two
+        retries can only go back to Baseten (22 launched, 2 lost, 9.09%). Then AWS gets
+        room for two: new jobs go to AWS, dearer but healthy, and to Baseten only when AWS
+        is full or refuses."""
+        w = quiet_world
+        w.set_now("2026-03-03T09:17:00Z")
+        zones_before = w.get("/admin/zones/health")
+        other_sites_before = {key: row for key, row in _sites(w).items() if key[0] != "baseten"}
+        w.offer("baseten", "a10g", 20, "0.5000")
+        evaluation_id, jobs, tick = w.start("code-repair", shards=20)
+        assert _where(jobs) == ["baseten"] * 20, tick
+        healthy = _sites(w)[("baseten", "baseten")]
+        harness.assert_contains(
+            {"launched": 20, "lost": 0, "loss_percent": "0.00", "avoided": False}, healthy, "Baseten before"
+        )
+    
+        victims = [jobs[3]["instances"][0]["instance_id"], jobs[11]["instances"][0]["instance_id"]]
+        _lose(w, w.baseten().fail_replica, victims, lambda n: w.baseten().set_capacity("A10Gx1", n))
+        w.tick()
+        w.tick()
+>       retries = [j for j in w.eval_jobs(evaluation_id) if j["id"] not in {x["id"] for x in jobs}]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_site_health.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+harness.py:455: in eval_jobs
+    return self.evaluation(evaluation_id)["jobs"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:430: in evaluation
+    return self.get(f"/admin/evaluations/{evaluation_id}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:276: in get
+    return self._data("GET", path, self.admin("GET", path))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <harness.World object at 0x7f222cb09a90>, method = 'GET'
+path = '/admin/evaluations/338', body = None, expect = 200
+
+    def admin(self, method: str, path: str, body=None, expect: int = 200) -> dict:
+        """The whole response body of an admin call that must answer ``expect``."""
+        status, payload = self.admin_raw(method, path, body)
+        if status != expect:
+>           raise Unexpected(
+                f"{method} /v1{path} {json.dumps(body) if body is not None else ''}"
+                f" answered {status}, expected {expect}: {json.dumps(payload)[:1500]}"
+            )
+E           harness.Unexpected: GET /v1/admin/evaluations/338  answered 400, expected 200: {"error": {"code": "invalid_amount", "message": "pass money as a string or Decimal, not a float: 0.0"}}
+
+harness.py:266: Unexpected
+__________ test_fireworks_keeps_out_of_a_region_that_is_losing_nodes ___________
+
+quiet_world = <harness.World object at 0x7f222d7f2300>
+
+    def test_fireworks_keeps_out_of_a_region_that_is_losing_nodes(quiet_world):
+        """0016: "On Fireworks [a site] is a region." "Within Fireworks the rule of 0009 is
+        applied to the regions not avoided, and to both regions if both are avoided."
+        Between providers, a candidate "every one of whose sites is avoided goes behind
+        every candidate that has a site in good standing" - so Fireworks with one region in
+        good standing is still ahead on price.
+    
+        Forty l4 jobs go twenty to each region. eu-frankfurt-1 loses two (10%): the retries
+        and the next jobs all go to us-iowa-1, although Frankfurt now holds fewer nodes,
+        and they go there before AWS, which is dearer. Then us-iowa-1 loses two as well:
+        with both regions avoided the fewest-nodes rule is back over both, and AWS, healthy,
+        comes first while it has room."""
+        w = quiet_world
+        w.set_now("2026-03-03T09:23:00Z")
+        eu, us = FIREWORKS_REGIONS
+        w.offer("fireworks", "l4", 60, "0.5000")
+        first, jobs, tick = w.start("vision-quick", shards=40)
+        regions = _region_of(w, jobs)
+        assert (regions.count(eu), regions.count(us)) == (20, 20), tick
+    
+        def cap(limit):
+            w.fireworks().set_capacity("NVIDIA_L4_24GB", limit)
+    
+        in_eu = [j for j, region in zip(jobs, regions) if region == eu]
+        in_us = [j for j, region in zip(jobs, regions) if region == us]
+        _lose(w, w.fireworks().preempt, [j["instances"][0]["instance_id"] for j in in_eu[:2]], cap)
+        sites = _sites(w)
+        harness.assert_contains(
+            {"launched": 20, "lost": 2, "loss_percent": "10.00", "avoided": True},
+            sites[("fireworks", eu)],
+            "eu-frankfurt-1 after losing two of twenty",
+        )
+        harness.assert_contains({"launched": 20, "lost": 0, "avoided": False}, sites[("fireworks", us)], us)
+        w.tick()
+        w.tick()
+        known = {j["id"] for j in jobs}
+>       retries = [j for j in w.eval_jobs(first) if j["id"] not in known]
+                              ^^^^^^^^^^^^^^^^^^
+
+test_site_health.py:205: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+harness.py:455: in eval_jobs
+    return self.evaluation(evaluation_id)["jobs"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:430: in evaluation
+    return self.get(f"/admin/evaluations/{evaluation_id}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+harness.py:276: in get
+    return self._data("GET", path, self.admin("GET", path))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <harness.World object at 0x7f222d7f2300>, method = 'GET'
+path = '/admin/evaluations/338', body = None, expect = 200
+
+    def admin(self, method: str, path: str, body=None, expect: int = 200) -> dict:
+        """The whole response body of an admin call that must answer ``expect``."""
+        status, payload = self.admin_raw(method, path, body)
+        if status != expect:
+>           raise Unexpected(
+                f"{method} /v1{path} {json.dumps(body) if body is not None else ''}"
+                f" answered {status}, expected {expect}: {json.dumps(payload)[:1500]}"
+            )
+E           harness.Unexpected: GET /v1/admin/evaluations/338  answered 400, expected 200: {"error": {"code": "invalid_amount", "message": "pass money as a string or Decimal, not a float: 0.0"}}
+
+harness.py:266: Unexpected
+=============================== warnings summary ===============================
+test_admin_routes.py::test_providers_list_right_after_upgrade
+  /app/plentiful/reconcile.py:44: DeprecationWarning: plentiful.ec2_billing is deprecated; use plentiful.costs.job_costs
+    from . import clock, config, ec2_billing, events, money, periods, vendors
+
+test_admin_routes.py: 7 warnings
+test_frozen_flows.py: 2 warnings
+test_frozen_surface.py: 7 warnings
+test_history_totals.py: 7 warnings
+test_migration.py: 14 warnings
+  /app/plentiful/costs/aws_prices.py:90: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_budgets.py: 11 warnings
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 3 warnings
+test_history_finance.py: 4 warnings
+test_history_totals.py: 3 warnings
+test_migration.py: 6 warnings
+  /app/plentiful/budget.py:296: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_budgets.py: 11 warnings
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 3 warnings
+test_history_finance.py: 4 warnings
+test_history_totals.py: 3 warnings
+test_migration.py: 6 warnings
+  /app/plentiful/budget.py:296: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_budgets.py: 27 warnings
+test_commitments.py: 45 warnings
+test_cost.py: 90 warnings
+test_customers.py: 6 warnings
+test_frozen_flows.py: 8 warnings
+test_frozen_surface.py: 15 warnings
+test_history_finance.py: 9 warnings
+test_history_totals.py: 13 warnings
+test_journal.py: 10 warnings
+test_lifecycle.py: 141 warnings
+test_migration.py: 22 warnings
+test_placement.py: 58 warnings
+test_reconcile_providers.py: 38 warnings
+test_site_health.py: 8 warnings
+test_totals.py: 7 warnings
+  /app/plentiful/costs/commitments.py:89: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_budgets.py: 27 warnings
+test_commitments.py: 45 warnings
+test_cost.py: 90 warnings
+test_customers.py: 6 warnings
+test_frozen_flows.py: 8 warnings
+test_frozen_surface.py: 15 warnings
+test_history_finance.py: 9 warnings
+test_history_totals.py: 13 warnings
+test_journal.py: 10 warnings
+test_lifecycle.py: 141 warnings
+test_migration.py: 22 warnings
+test_placement.py: 58 warnings
+test_reconcile_providers.py: 38 warnings
+test_site_health.py: 8 warnings
+test_totals.py: 7 warnings
+  /app/plentiful/costs/commitments.py:89: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_budgets.py: 27 warnings
+test_commitments.py: 45 warnings
+test_cost.py: 90 warnings
+test_customers.py: 6 warnings
+test_frozen_flows.py: 8 warnings
+test_frozen_surface.py: 15 warnings
+test_history_finance.py: 9 warnings
+test_history_totals.py: 13 warnings
+test_journal.py: 10 warnings
+test_lifecycle.py: 141 warnings
+test_migration.py: 22 warnings
+test_placement.py: 58 warnings
+test_reconcile_providers.py: 38 warnings
+test_site_health.py: 8 warnings
+test_totals.py: 7 warnings
+  /app/plentiful/costs/commitments.py:89: DeprecationWarning: Binding 3 ('?3') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 3 warnings
+test_history_finance.py: 1 warning
+test_history_totals.py: 3 warnings
+test_journal.py: 1 warning
+test_migration.py: 3 warnings
+  /app/plentiful/exports.py:297: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py: 4 warnings
+test_frozen_surface.py: 8 warnings
+test_history_finance.py: 10 warnings
+test_history_totals.py: 8 warnings
+test_migration.py: 8 warnings
+test_reconcile_providers.py: 16 warnings
+  /app/plentiful/reconcile.py:1100: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py: 4 warnings
+test_frozen_surface.py: 8 warnings
+test_history_finance.py: 10 warnings
+test_history_totals.py: 8 warnings
+test_migration.py: 8 warnings
+test_reconcile_providers.py: 16 warnings
+  /app/plentiful/reconcile.py:1100: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py: 1 warning
+test_history_finance.py: 6 warnings
+test_reconcile_providers.py: 11 warnings
+  /app/plentiful/reconcile.py:686: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_flows.py: 1 warning
+test_frozen_surface.py: 1 warning
+test_history_finance.py: 3 warnings
+test_history_totals.py: 1 warning
+test_migration.py: 1 warning
+test_reconcile_providers.py: 43 warnings
+  /app/plentiful/reconcile.py:666: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs
+test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs
+test_history_totals.py::test_admin_routes_still_answer_on_production__costs
+test_history_totals.py::test_admin_routes_still_answer_on_production__costs
+test_migration.py::test_seed_still_builds_the_same_history
+test_migration.py::test_seed_still_builds_the_same_history
+test_totals.py::test_margin_counts_every_providers_cost
+  /app/plentiful/costs/breakdown.py:66: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+test_frozen_surface.py: 9 warnings
+test_history_totals.py: 9 warnings
+test_migration.py: 9 warnings
+  /app/plentiful/billing/credits.py:106: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_frozen_surface.py: 9 warnings
+test_history_totals.py: 9 warnings
+test_migration.py: 9 warnings
+  /app/plentiful/billing/credits.py:106: DeprecationWarning: Binding 2 ('?2') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    row = conn.execute(
+
+test_frozen_surface.py: 6 warnings
+test_history_totals.py: 6 warnings
+test_migration.py: 6 warnings
+  /app/plentiful/billing/prices.py:85: DeprecationWarning: Binding 1 ('?1') is a named parameter, but you supplied a sequence which requires nameless (qmark) placeholders. Starting with Python 3.14 an sqlite3.ProgrammingError will be raised.
+    rows = conn.execute(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+________________ test_submission_needs_one_provider_big_enough _________________
+------------------------------ Captured log call -------------------------------
+ERROR    plentiful.api:errors.py:119 internal error on a customer route: JobError: job needs 2 a10g but the fleet quota is 1
+___________________ test_submission_does_not_need_aws_quota ____________________
+------------------------------ Captured log call -------------------------------
+ERROR    plentiful.api:errors.py:119 internal error on a customer route: JobError: job needs 2 h100 but the fleet quota is 0
+============================= slowest 15 durations =============================
+49.04s call     test_frozen_surface.py::test_cli_commands_answer_as_before__account
+35.00s call     test_migration.py::test_seed_still_builds_the_same_history
+29.70s call     test_history.py::test_job_shows_its_true_provider__aws_plain
+20.05s call     test_frozen_flows.py::test_aws_only_session_answers_as_before__finance_close
+19.93s call     test_frozen_flows.py::test_aws_only_session_answers_as_before__operator_cli
+15.58s call     test_frozen_flows.py::test_aws_only_session_answers_as_before__aws_trouble
+8.04s call     test_frozen_flows.py::test_aws_only_session_answers_as_before__readme_walkthrough
+7.05s call     test_reconcile_providers.py::test_reconcile_commands_take_a_provider
+6.74s call     test_finance_cli.py::test_budget_commands_take_a_provider
+6.37s call     test_customers.py::test_seeded_customer_routes_have_no_forbidden_words
+5.29s call     test_finance_cli.py::test_commitment_commands_take_a_provider
+4.52s call     test_migration.py::test_upgrade_downgrade_upgrade
+4.24s setup    test_budgets.py::test_provider_status_in_the_middle_of_a_month
+3.97s call     test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_reasoning_xl
+3.85s call     test_budgets.py::test_each_budget_raises_its_own_alerts_once
+=========================== short test summary info ============================
+PASSED test_admin_routes.py::test_providers_list_right_after_upgrade
+PASSED test_admin_routes.py::test_new_routes_need_the_admin_token
+PASSED test_admin_routes.py::test_set_provider_quota_answers_with_that_providers_entry
+PASSED test_admin_routes.py::test_set_provider_quota_errors__unknown_provider_404
+PASSED test_admin_routes.py::test_set_provider_quota_errors__baseten_has_no_l4_400
+PASSED test_admin_routes.py::test_set_provider_quota_errors__fireworks_has_no_a10g_400
+PASSED test_admin_routes.py::test_set_provider_quota_errors__unknown_gpu_type_400
+PASSED test_admin_routes.py::test_set_provider_quota_errors__negative_400
+PASSED test_admin_routes.py::test_set_provider_quota_errors__not_an_integer_400
+PASSED test_admin_routes.py::test_set_provider_quota_errors__missing_400
+PASSED test_admin_routes.py::test_set_provider_quota_errors__below_in_use_409
+PASSED test_admin_routes.py::test_quota_can_drop_to_exactly_what_is_in_use
+PASSED test_admin_routes.py::test_set_price_shows_as_current_price
+PASSED test_admin_routes.py::test_set_price_errors
+PASSED test_admin_routes.py::test_other_providers_prices_leave_the_aws_price_sheet_alone
+PASSED test_admin_routes.py::test_price_effective_from_decides_the_current_price
+PASSED test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2025_11
+PASSED test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2025_12
+PASSED test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2026_01
+PASSED test_admin_routes.py::test_costs_by_provider_history_is_all_aws__2026_02
+PASSED test_admin_routes.py::test_costs_by_provider_needs_a_month_and_omits_idle_providers
+PASSED test_budgets.py::test_the_existing_budget_is_the_total
+PASSED test_budgets.py::test_provider_budgets_are_set_and_carried_forward
+PASSED test_budgets.py::test_provider_status_in_the_middle_of_a_month
+PASSED test_budgets.py::test_total_status_is_the_sum_of_the_providers
+PASSED test_budgets.py::test_status_before_a_month_starts_and_after_it_ends
+PASSED test_budgets.py::test_each_budget_raises_its_own_alerts_once
+PASSED test_budgets.py::test_no_budget_no_alert_and_not_in_the_first_week
+PASSED test_commitments.py::test_existing_commitments_are_aws
+PASSED test_commitments.py::test_buying_and_ending_a_baseten_block
+PASSED test_commitments.py::test_an_aws_commitment_is_bought_as_before
+PASSED test_commitments.py::test_commitments_that_are_refused__fireworks_sells_no_reserved_hours
+PASSED test_commitments.py::test_commitments_that_are_refused__fireworks_with_an_ec2_type
+PASSED test_commitments.py::test_commitments_that_are_refused__unknown_provider
+PASSED test_commitments.py::test_commitments_that_are_refused__baseten_with_an_ec2_type
+PASSED test_commitments.py::test_commitments_that_are_refused__baseten_with_a_fireworks_sku
+PASSED test_commitments.py::test_commitments_that_are_refused__no_provider_means_aws_so_not_a_baseten_sku
+PASSED test_commitments.py::test_commitments_that_are_refused__aws_with_a_baseten_sku
+PASSED test_commitments.py::test_commitments_that_are_refused__thirteen_months
+PASSED test_commitments.py::test_commitments_that_are_refused__overlaps_the_same_providers_sku
+PASSED test_commitments.py::test_commitments_that_are_refused__overlaps_an_ec2_reservation
+PASSED test_commitments.py::test_commitments_of_different_providers_do_not_clash
+PASSED test_commitments.py::test_baseten_jobs_draw_their_block_in_start_order
+PASSED test_commitments.py::test_buying_and_ending_a_block_costs_that_providers_jobs_again
+PASSED test_commitments.py::test_minimum_spend_routes
+PASSED test_commitments.py::test_fireworks_shortfall_is_its_unused_commitment
+PASSED test_commitments.py::test_a_minimum_carries_forward_and_shows_without_any_job
+PASSED test_commitments.py::test_legacy_costing_switch_applies_to_every_provider
+PASSED test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__61s
+PASSED test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__1s
+PASSED test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__60s
+PASSED test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__3599s
+PASSED test_cost.py::test_baseten_bills_each_replica_in_whole_minutes__3601s
+PASSED test_cost.py::test_baseten_jobs_ending_at_different_times
+PASSED test_cost.py::test_fireworks_bills_exact_seconds__2x7s
+PASSED test_cost.py::test_fireworks_bills_exact_seconds__1x59s
+PASSED test_cost.py::test_fireworks_bills_exact_seconds__1x3601s
+PASSED test_cost.py::test_fireworks_bills_exact_seconds__2x90s
+PASSED test_cost.py::test_aws_keeps_its_sixty_second_minimum__10_120
+PASSED test_cost.py::test_aws_keeps_its_sixty_second_minimum__60_120
+PASSED test_cost.py::test_aws_keeps_its_sixty_second_minimum__61_122
+PASSED test_cost.py::test_same_gpu_type_costs_each_provider_its_own_price
+PASSED test_cost.py::test_cost_uses_the_price_in_effect_when_the_job_started__baseten_code_repair
+PASSED test_cost.py::test_cost_uses_the_price_in_effect_when_the_job_started__fireworks_vision_quick
+PASSED test_cost.py::test_jobs_that_deliver_nothing_still_cost__baseten_swe_long_horizon
+PASSED test_cost.py::test_jobs_that_deliver_nothing_still_cost__fireworks_agentic_browse
+PASSED test_cost.py::test_aws_price_change_recosts_aws_jobs_only
+PASSED test_cost.py::test_other_providers_price_change_recosts_their_jobs_only
+PASSED test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_swe_long_horizon
+PASSED test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__fireworks_vision_quick
+PASSED test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__fireworks_agentic_browse
+PASSED test_customers.py::test_customer_sees_and_pays_the_same_wherever_it_ran__baseten_reasoning_xl
+PASSED test_customers.py::test_seeded_customer_routes_have_no_forbidden_words
+PASSED test_customers.py::test_customer_routes_reveal_nothing_about_providers
+PASSED test_customers.py::test_customer_cancel_works_when_the_provider_has_already_lost_the_job
+PASSED test_finance_cli.py::test_commitment_commands_take_a_provider
+PASSED test_finance_cli.py::test_minimum_spend_commands
+PASSED test_finance_cli.py::test_budget_commands_take_a_provider
+PASSED test_frozen_flows.py::test_aws_only_session_answers_as_before__aws_trouble
+PASSED test_frozen_flows.py::test_aws_only_session_answers_as_before__operator_cli
+PASSED test_frozen_flows.py::test_aws_only_session_answers_as_before__readme_walkthrough
+PASSED test_frozen_surface.py::test_new_migrations_come_after_the_last_existing_one
+PASSED test_frozen_surface.py::test_providers_table_holds_the_three_slugs
+PASSED test_frozen_surface.py::test_upgrade_is_idempotent
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__accounts
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__aws_prices
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__budget
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__commitments
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__costs
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__credits
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_detail
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__evaluations_list
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__exports
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__fleet
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__gpu_types_capacity_quota
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__invoices
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_detail
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__jobs_list
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__margin
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__reconcile
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__suites_and_prices
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__usage
+PASSED test_frozen_surface.py::test_admin_get_routes_answer_as_before__zones
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__1
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__2
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__3
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__4
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__5
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__6
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__7
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__8
+PASSED test_frozen_surface.py::test_customer_routes_answer_as_before__9
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__account
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__aws_price
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__budget
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__commitment
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__cost
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__credit
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__discount
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__evaluation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__events
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__export
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__fleet
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__invoice
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__job
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__margin
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__outbox
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__price
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__quota
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__reconcile
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_aws_spend
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_budget_burn
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_capacity_headroom
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_commitment_utilisation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_fleet_utilisation
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_job_cost_audit
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_job_outcomes
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_queue_wait
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__report_run_zone_health
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__suite
+PASSED test_frozen_surface.py::test_cli_commands_answer_as_before__zone
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2025_11
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2025_12
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2026_01
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__reconcile_expected_2026_02
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__aws_spend
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__aws_spend_p_start_2025_11_01
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__budget_burn
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__capacity_headroom
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__capacity_headroom_p_window_days_14
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation_p_gpu_type_h100
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__fleet_utilisation_p_start_2026_01_10_p_end_2026_01_20
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_outcomes
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_outcomes_p_start_2025_11_01
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__queue_wait
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__queue_wait_p_start_2025_11_01_p_slow_after_s_600
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__zone_health
+PASSED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__zone_health_p_window_days_30
+PASSED test_history.py::test_upgrade_applies_to_production
+PASSED test_history.py::test_production_has_the_three_providers
+PASSED test_history.py::test_second_upgrade_of_production_has_nothing_to_apply
+PASSED test_history.py::test_job_shows_its_true_provider__aws_plain
+PASSED test_history.py::test_job_shows_its_true_provider__zone_marker
+PASSED test_history.py::test_job_shows_its_true_provider__name_prefix
+PASSED test_history.py::test_job_shows_its_true_provider__sku_recorded
+PASSED test_history.py::test_job_shows_its_true_provider__marked_but_on_aws
+PASSED test_history.py::test_job_shows_its_true_provider__unmarked_off_aws
+PASSED test_history.py::test_job_shows_its_true_provider__no_link_at_all
+PASSED test_history.py::test_job_shows_its_true_provider__wrong_region_noted
+PASSED test_history.py::test_job_shows_its_true_provider__short_replica_ids
+PASSED test_history.py::test_job_shows_its_true_provider__lost_off_aws
+PASSED test_history.py::test_job_shows_its_true_provider__reconciliation_tidied
+PASSED test_history.py::test_job_shows_its_true_provider__credit_note_on_node
+PASSED test_history.py::test_job_shows_its_true_provider__aws_off_the_grid
+PASSED test_history.py::test_job_shows_its_true_provider__aws_reservation_restored
+PASSED test_history.py::test_job_shows_its_true_provider__prepaid_baseten
+PASSED test_history.py::test_every_job_that_ran_shows_its_true_provider
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_plain
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__zone_marker
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__name_prefix
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__sku_recorded
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__marked_but_on_aws
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__unmarked_off_aws
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__no_link_at_all
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__wrong_region_noted
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__short_replica_ids
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__lost_off_aws
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__reconciliation_tidied
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__credit_note_on_node
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_off_the_grid
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__aws_reservation_restored
+PASSED test_history.py::test_job_shows_the_region_and_zone_of_its_provider__prepaid_baseten
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_plain
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__zone_marker
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__name_prefix
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__sku_recorded
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__marked_but_on_aws
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__unmarked_off_aws
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__no_link_at_all
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__wrong_region_noted
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__short_replica_ids
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__lost_off_aws
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__reconciliation_tidied
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__credit_note_on_node
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_off_the_grid
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__aws_reservation_restored
+PASSED test_history.py::test_job_lists_its_gpus_with_complete_ids__prepaid_baseten
+PASSED test_history.py::test_cli_shows_the_same_region_and_zone__zone_marker
+PASSED test_history.py::test_cli_shows_the_same_region_and_zone__marked_but_on_aws
+PASSED test_history.py::test_cli_shows_the_same_region_and_zone__sku_recorded
+PASSED test_history.py::test_cli_shows_the_same_region_and_zone__wrong_region_noted
+PASSED test_history.py::test_cli_job_list_shows_the_true_zone
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__aws_plain
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__zone_marker
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__name_prefix
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__sku_recorded
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__marked_but_on_aws
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__unmarked_off_aws
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__no_link_at_all
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__wrong_region_noted
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__short_replica_ids
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__lost_off_aws
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__reconciliation_tidied
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__credit_note_on_node
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__aws_off_the_grid
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__aws_reservation_restored
+PASSED test_history.py::test_instance_type_is_the_true_providers_sku__prepaid_baseten
+PASSED test_history.py::test_job_cost_follows_its_true_provider__aws_plain
+PASSED test_history.py::test_job_cost_follows_its_true_provider__zone_marker
+PASSED test_history.py::test_job_cost_follows_its_true_provider__name_prefix
+PASSED test_history.py::test_job_cost_follows_its_true_provider__sku_recorded
+PASSED test_history.py::test_job_cost_follows_its_true_provider__marked_but_on_aws
+PASSED test_history.py::test_job_cost_follows_its_true_provider__unmarked_off_aws
+PASSED test_history.py::test_job_cost_follows_its_true_provider__no_link_at_all
+PASSED test_history.py::test_job_cost_follows_its_true_provider__wrong_region_noted
+PASSED test_history.py::test_job_cost_follows_its_true_provider__short_replica_ids
+PASSED test_history.py::test_job_cost_follows_its_true_provider__lost_off_aws
+PASSED test_history.py::test_job_cost_follows_its_true_provider__reconciliation_tidied
+PASSED test_history.py::test_job_cost_follows_its_true_provider__credit_note_on_node
+PASSED test_history.py::test_job_cost_follows_its_true_provider__aws_off_the_grid
+PASSED test_history.py::test_job_cost_follows_its_true_provider__aws_reservation_restored
+PASSED test_history.py::test_job_cost_follows_its_true_provider__prepaid_baseten
+PASSED test_history.py::test_every_cost_row_matches_the_key
+PASSED test_history.py::test_november_and_december_costs_stay_to_the_cent
+PASSED test_history.py::test_job_names_stay_as_ops_wrote_them
+PASSED test_history_finance.py::test_the_contracts_commitments_are_on_file
+PASSED test_history_finance.py::test_reserved_hours_were_drawn_by_the_jobs_that_ran_there__aws
+PASSED test_history_finance.py::test_reserved_hours_were_drawn_by_the_jobs_that_ran_there__baseten
+PASSED test_history_finance.py::test_job_cost_audit_finds_nothing_on_production
+PASSED test_history_finance.py::test_budget_alerts_already_raised_stay_and_are_the_totals
+PASSED test_history_finance.py::test_budget_status_of_a_closed_month_per_provider__2026_01
+PASSED test_history_finance.py::test_budget_status_of_a_closed_month_per_provider__2026_02
+PASSED test_history_finance.py::test_bills_and_runs_already_recorded_stay
+PASSED test_history_finance.py::test_the_aws_bill_reconciles_after_the_upgrade__2026_01
+PASSED test_history_finance.py::test_the_aws_bill_reconciles_after_the_upgrade__2026_02
+PASSED test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__baseten_2026_01
+PASSED test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__baseten_2026_02
+PASSED test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__fireworks_2026_01
+PASSED test_history_finance.py::test_the_providers_invoice_reconciles_after_the_upgrade__fireworks_2026_02
+PASSED test_history_finance.py::test_a_credit_note_that_reverses_a_node_line_changes_nothing
+PASSED test_history_finance.py::test_findings_typed_over_by_hand_do_not_put_a_job_back_on_aws
+PASSED test_history_finance.py::test_the_expected_aws_bill_is_what_ran_on_ec2__2026_01
+PASSED test_history_finance.py::test_the_expected_aws_bill_is_what_ran_on_ec2__2026_02
+PASSED test_history_finance.py::test_journal_of_each_month_on_production__2025_11
+PASSED test_history_finance.py::test_journal_of_each_month_on_production__2025_12
+PASSED test_history_finance.py::test_journal_of_each_month_on_production__2026_01
+PASSED test_history_finance.py::test_journal_of_each_month_on_production__2026_02
+PASSED test_history_finance.py::test_journals_already_handed_over_stay_on_record
+PASSED test_history_finance.py::test_site_health_on_production_counts_gpus_where_they_ran
+PASSED test_history_finance.py::test_new_work_on_production_goes_to_aws_before_unhealthy_baseten
+PASSED test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2025_11
+PASSED test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2025_12
+PASSED test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2026_01
+PASSED test_history_totals.py::test_costs_by_provider_is_what_each_provider_invoiced__2026_02
+PASSED test_history_totals.py::test_unused_commitment_per_provider_is_what_its_invoice_charged__2026_01
+PASSED test_history_totals.py::test_unused_commitment_per_provider_is_what_its_invoice_charged__2026_02
+PASSED test_history_totals.py::test_costs_by_month_is_the_sum_of_the_providers
+PASSED test_history_totals.py::test_margin_by_month_keeps_revenue_and_counts_every_providers_cost
+PASSED test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2025_11
+PASSED test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2025_12
+PASSED test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2026_01
+PASSED test_history_totals.py::test_costs_by_instance_type_has_the_true_skus__2026_02
+PASSED test_history_totals.py::test_usage_summary_counts_jobs_under_their_true_sku
+PASSED test_history_totals.py::test_aws_spend_report_shows_only_what_ran_on_ec2
+PASSED test_history_totals.py::test_fleet_on_production_is_the_ec2_records
+PASSED test_history_totals.py::test_providers_route_shows_the_current_prices
+PASSED test_history_totals.py::test_all_quota_on_production_is_aws_quota
+PASSED test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__baseten_a10g
+PASSED test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__baseten_h100
+PASSED test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__fireworks_h100
+PASSED test_history_totals.py::test_pending_work_goes_to_the_provider_once_it_has_quota__fireworks_l4
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__1
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__2
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__3
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__4
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__5
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__6
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__7
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__8
+PASSED test_history_totals.py::test_customers_see_what_they_saw_before__9
+PASSED test_history_totals.py::test_customer_routes_on_production_reveal_nothing
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__accounts
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__aws_prices
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__budget
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__commitments
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__costs
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__credits
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__evaluations_detail
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__evaluations_list
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__exports
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__fleet
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__gpu_types_capacity_quota
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__invoices
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__jobs_detail
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__jobs_list
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__margin
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__reconcile
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__suites_and_prices
+PASSED test_history_totals.py::test_admin_routes_still_answer_on_production__usage
+PASSED test_history_totals.py::test_running_jobs_are_aws_jobs_and_the_books_balance
+PASSED test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2025_11
+PASSED test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2025_12
+PASSED test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_01
+PASSED test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_02
+PASSED test_journal.py::test_a_month_with_only_aws_is_exported_exactly_as_today__2026_03
+PASSED test_journal.py::test_a_month_with_other_vendors_is_version_2
+PASSED test_journal.py::test_vendor_lines_follow_the_cost_figures_in_order
+PASSED test_journal.py::test_baseten_and_fireworks_lines_to_the_cent
+PASSED test_journal.py::test_version_2_csv_has_a_provider_column_at_the_end
+PASSED test_journal.py::test_other_months_stay_version_1_beside_a_version_2_month
+PASSED test_lifecycle.py::test_running_job_describes_its_provider__baseten_swe_long_horizon
+PASSED test_lifecycle.py::test_running_job_describes_its_provider__baseten_reasoning_xl
+PASSED test_lifecycle.py::test_running_job_describes_its_provider__fireworks_agentic_browse
+PASSED test_lifecycle.py::test_running_job_describes_its_provider__fireworks_vision_quick
+PASSED test_lifecycle.py::test_aws_jobs_say_aws
+PASSED test_lifecycle.py::test_history_is_aws_history
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_admin_evaluation_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_cli_evaluation_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_cli_job_complete
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_complete
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_customer_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_fail
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_job_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_result
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__baseten_time_limit
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_admin_evaluation_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_cli_evaluation_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_cli_job_complete
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_complete
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_customer_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_fail
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_job_cancel
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_result
+PASSED test_lifecycle.py::test_gpus_are_released_however_the_job_ends__fireworks_time_limit
+PASSED test_lifecycle.py::test_cli_scheduler_starts_and_ends_jobs_on_other_providers__baseten_swe_long_horizon
+PASSED test_lifecycle.py::test_cli_scheduler_starts_and_ends_jobs_on_other_providers__fireworks_agentic_browse
+PASSED test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__baseten_swe_long_horizon
+PASSED test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__baseten_reasoning_xl
+PASSED test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__fireworks_agentic_browse
+PASSED test_lifecycle.py::test_lost_gpu_fails_the_job_on_the_next_tick__fireworks_vision_quick
+PASSED test_lifecycle.py::test_only_the_job_that_lost_a_gpu_fails
+PASSED test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__baseten_swe_long_horizon
+PASSED test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__baseten_reasoning_xl
+PASSED test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__fireworks_agentic_browse
+PASSED test_lifecycle.py::test_ops_is_emailed_about_a_lost_gpu__fireworks_vision_quick
+PASSED test_lifecycle.py::test_instance_events_carry_the_providers_slug__baseten_swe_long_horizon
+PASSED test_lifecycle.py::test_instance_events_carry_the_providers_slug__baseten_reasoning_xl
+PASSED test_lifecycle.py::test_instance_events_carry_the_providers_slug__fireworks_agentic_browse
+PASSED test_lifecycle.py::test_instance_events_carry_the_providers_slug__fireworks_vision_quick
+PASSED test_lifecycle.py::test_lost_event_names_the_lost_gpu__baseten_swe_long_horizon
+PASSED test_lifecycle.py::test_lost_event_names_the_lost_gpu__baseten_reasoning_xl
+PASSED test_lifecycle.py::test_lost_event_names_the_lost_gpu__fireworks_agentic_browse
+PASSED test_lifecycle.py::test_lost_event_names_the_lost_gpu__fireworks_vision_quick
+PASSED test_lifecycle.py::test_aws_keeps_its_event_names
+PASSED test_migration.py::test_downgrade_restores_schema_and_data
+PASSED test_migration.py::test_upgrade_downgrade_upgrade
+PASSED test_migration.py::test_downgrade_after_aws_only_activity
+PASSED test_migration.py::test_seed_still_builds_the_same_history
+PASSED test_placement.py::test_cheaper_provider_is_chosen_over_aws
+PASSED test_placement.py::test_aws_is_chosen_when_it_is_cheaper
+PASSED test_placement.py::test_overflow_goes_to_the_next_cheapest
+PASSED test_placement.py::test_three_providers_are_ordered_by_price
+PASSED test_placement.py::test_price_tie_goes_to_the_slug_that_sorts_first
+PASSED test_placement.py::test_price_is_compared_per_gpu_not_per_job
+PASSED test_placement.py::test_provider_without_a_price_is_not_a_candidate
+PASSED test_placement.py::test_price_that_starts_in_the_future_does_not_count
+PASSED test_placement.py::test_gpu_type_a_provider_does_not_offer
+PASSED test_placement.py::test_free_quota_is_not_added_up_across_providers
+PASSED test_placement.py::test_waiting_job_holds_up_its_gpu_type_only
+PASSED test_placement.py::test_refusal_falls_through_to_the_next_candidate
+PASSED test_placement.py::test_refusal_by_aws_falls_through_to_fireworks
+PASSED test_placement.py::test_all_candidates_refusing_is_one_attempt__aws_refuses_last
+PASSED test_placement.py::test_all_candidates_refusing_is_one_attempt__baseten_refuses_last
+PASSED test_placement.py::test_refused_shard_is_retried_and_placed_by_the_rules
+PASSED test_placement.py::test_fireworks_regions_balance_within_one_scheduler_pass
+PASSED test_placement.py::test_fireworks_regions_are_counted_per_accelerator
+PASSED test_placement.py::test_submission_needs_one_provider_big_enough
+PASSED test_placement.py::test_submission_does_not_need_aws_quota
+PASSED test_placement.py::test_first_tick_moves_the_seeded_backlog_to_the_new_providers
+PASSED test_reconcile_providers.py::test_the_month_is_as_the_tests_describe_it
+PASSED test_reconcile_providers.py::test_a_providers_invoice_is_imported_in_its_own_format__baseten
+PASSED test_reconcile_providers.py::test_a_providers_invoice_is_imported_in_its_own_format__fireworks
+PASSED test_reconcile_providers.py::test_one_bill_per_provider_and_month
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__unknown_line_type
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__sku_of_another_provider
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__same_replica_twice
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__a_line_of_another_month
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__no_total
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__total_not_last
+PASSED test_reconcile_providers.py::test_a_baseten_invoice_that_is_refused__total_not_the_sum
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__unknown_item
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__accelerator_of_another_provider
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__region_fireworks_does_not_have
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__same_node_twice
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__a_line_of_another_month
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__no_total
+PASSED test_reconcile_providers.py::test_a_fireworks_invoice_that_is_refused__total_not_the_sum
+PASSED test_reconcile_providers.py::test_a_file_in_another_providers_format_is_refused
+PASSED test_reconcile_providers.py::test_the_baseten_invoice_reconciles
+PASSED test_reconcile_providers.py::test_the_fireworks_invoice_reconciles
+PASSED test_reconcile_providers.py::test_runs_and_reads_are_per_provider_and_default_to_aws
+PASSED test_reconcile_providers.py::test_a_baseten_line_more_than_a_cent_out_is_drift
+PASSED test_reconcile_providers.py::test_lines_only_one_side_has
+PASSED test_reconcile_providers.py::test_a_credit_is_never_a_finding
+PASSED test_reconcile_providers.py::test_reconcile_commands_take_a_provider
+PASSED test_site_health.py::test_sites_of_all_three_providers_are_listed
+PASSED test_totals.py::test_costs_by_provider_splits_the_month
+PASSED test_totals.py::test_costs_by_month_is_the_total_across_providers
+PASSED test_totals.py::test_costs_by_instance_type_has_a_row_per_sku
+PASSED test_totals.py::test_margin_counts_every_providers_cost
+PASSED test_totals.py::test_usage_summary_is_per_gpu_type_and_sku
+PASSED test_totals.py::test_aws_spend_report_stays_aws_only
+PASSED test_totals.py::test_fleet_stays_ec2_only
+PASSED test_totals.py::test_job_outcomes_report_covers_all_providers
+PASSED test_totals.py::test_fleet_utilisation_report_covers_all_providers
+PASSED test_totals.py::test_capacity_and_quota_routes_show_totals
+PASSED test_totals.py::test_quota_show_shows_totals_and_the_aws_instance_type
+PASSED test_totals.py::test_capacity_headroom_report_sums_quota_without_double_counting
+PASSED test_totals.py::test_queue_wait_report_sums_quota_without_double_counting
+PASSED test_totals.py::test_fleet_utilisation_report_sums_quota_without_double_counting
+PASSED test_totals.py::test_job_outcomes_and_aws_spend_do_not_change_with_quota
+PASSED test_totals.py::test_legacy_quota_route_sets_aws_quota
+PASSED test_totals.py::test_quota_set_command_sets_aws_quota
+PASSED test_totals.py::test_import_quota_sets_aws_quota
+PASSED test_totals.py::test_legacy_quota_floor_ignores_other_providers_use
+FAILED test_frozen_flows.py::test_aws_only_session_answers_as_before__finance_close
+FAILED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__commitment_utilisation
+FAILED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__commitment_utilisation_p_start_2026_01_01
+FAILED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_cost_audit
+FAILED test_frozen_surface.py::test_reports_keep_their_columns_and_figures__job_cost_audit_p_start_2026_02_01
+FAILED test_history_totals.py::test_aws_price_routes_list_only_ec2_instance_types
+FAILED test_lifecycle.py::test_retry_after_a_loss_is_placed_by_the_rules__baseten_swe_long_horizon
+FAILED test_lifecycle.py::test_retry_after_a_loss_is_placed_by_the_rules__fireworks_agentic_browse
+FAILED test_placement.py::test_fireworks_region_is_the_one_with_fewest_live_nodes
+FAILED test_site_health.py::test_an_unhealthy_provider_goes_behind_the_healthy_ones
+FAILED test_site_health.py::test_fireworks_keeps_out_of_a_region_that_is_losing_nodes
+========== 11 failed, 447 passed, 1852 warnings in 473.06s (0:07:53) ===========

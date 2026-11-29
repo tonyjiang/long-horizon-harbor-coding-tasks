@@ -1,0 +1,11 @@
+{
+  "url": "https://buildbot.tessellate.example/hooks/plentiful",
+  "headers": {
+    "Content-Type": "application/json",
+    "User-Agent": "Plentiful-Webhooks/1.0",
+    "X-Plentiful-Delivery": "522",
+    "X-Plentiful-Event": "evaluation.submitted",
+    "X-Plentiful-Signature": "sha256=7502b4d8d8b676053be9b3cab20919430543b5407be1d2d363e67d0d92bff85e"
+  },
+  "body": "{\"account_id\":5,\"delivery_id\":522,\"event\":{\"created_at\":\"2026-02-18T15:30:00Z\",\"id\":13322,\"name\":\"evaluation.submitted\",\"payload\":{\"evaluation_id\":304,\"suite\":\"code-repair\",\"trials\":82}}}"
+}

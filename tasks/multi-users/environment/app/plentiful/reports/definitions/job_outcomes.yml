@@ -1,0 +1,50 @@
+name: job_outcomes
+title: Job outcomes and failure reasons by account
+description: >
+  How each account's jobs ended, by submission date, with failures split by
+  reason. launch_failed and instance_lost are failures on our side of EC2.
+  failed_gpu_hours is GPU time spent on jobs that failed.
+params:
+  start: {type: date, default: today-30d}
+  end: {type: date, default: today+1d, help: Day after the last day}
+from: accounts a
+joins:
+  - {table: jobs j, condition: j.account_id = a.id}
+  - {table: usage_records u, type: left, condition: u.job_id = j.id}
+where:
+  - j.submitted_at >= :start
+  - j.submitted_at < :end
+group_by: [account_id]
+columns:
+  - {name: account_id, expr: a.id, type: int, hidden: true}
+  - {name: account, expr: a.name}
+  - {name: jobs, expr: COUNT(*), type: int}
+  - {name: open, expr: "SUM(j.status IN ('pending', 'running'))", type: int}
+  - {name: succeeded, expr: SUM(j.status = 'succeeded'), type: int}
+  - {name: cancelled, expr: SUM(j.status = 'cancelled'), type: int}
+  - {name: failed, expr: SUM(j.status = 'failed'), type: int}
+  - {name: launch_failed, expr: "SUM(COALESCE(j.failure_reason = 'launch_failed', 0))", type: int}
+  - {name: instance_lost, expr: "SUM(COALESCE(j.failure_reason = 'instance_lost', 0))", type: int}
+  - name: timed_out
+    type: int
+    expr: SUM(COALESCE(j.failure_reason = 'max_runtime_exceeded', 0))
+  - name: other_failed
+    type: int
+    expr: >
+      SUM(j.status = 'failed' AND COALESCE(j.failure_reason, '') NOT IN
+          ('launch_failed', 'instance_lost', 'max_runtime_exceeded'))
+  - name: finished
+    type: int
+    hidden: true
+    expr: "SUM(j.status IN ('succeeded', 'failed', 'cancelled'))"
+  - {name: success_percent, op: percent, of: [succeeded, finished], type: percent}
+  - name: failed_gpu_seconds
+    type: seconds
+    hidden: true
+    expr: SUM(CASE WHEN j.status = 'failed' THEN u.gpu_seconds ELSE 0 END)
+  - {name: failed_gpu_hours, op: hours, of: [failed_gpu_seconds], type: hours}
+totals:
+  label: TOTAL
+  sum: [jobs, open, succeeded, cancelled, failed, launch_failed, instance_lost, timed_out,
+        other_failed, finished, failed_gpu_seconds]
+sort: [-jobs, account]

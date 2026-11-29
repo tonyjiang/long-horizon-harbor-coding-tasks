@@ -1,0 +1,41 @@
+invoice,INV-202512-000008
+bill_to,Halcyon AI
+currency,USD
+period,2025-12
+issued,2026-01-02
+due,2026-02-01
+trials,2516
+subtotal,16574.00
+discount_percent,5.00
+discount,828.70
+credit_applied,12893.20
+total,2852.10
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,code-repair,"Code repair, 1491 trials",9,1491,8946.00
+2,trials,swe-long-horizon,"Long-horizon SWE, 441 trials",6,441,5292.00
+3,trials,vision-quick,"Vision quick check, 584 trials",3,584,2336.00
+4,discount,,"Volume discount, 5.00% on $10000.00 or more",,,-828.70
+5,credit,,Account credit applied,,,-12893.20
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+80,swe-long-horizon,75,12.00,900.00
+89,swe-long-horizon,54,12.00,648.00
+97,vision-quick,174,4.00,696.00
+100,code-repair,122,6.00,732.00
+104,code-repair,113,6.00,678.00
+109,code-repair,175,6.00,1050.00
+117,vision-quick,298,4.00,1192.00
+122,code-repair,144,6.00,864.00
+124,code-repair,141,6.00,846.00
+129,swe-long-horizon,95,12.00,1140.00
+132,code-repair,185,6.00,1110.00
+137,vision-quick,112,4.00,448.00
+143,swe-long-horizon,53,12.00,636.00
+145,code-repair,181,6.00,1086.00
+146,swe-long-horizon,81,12.00,972.00
+153,swe-long-horizon,83,12.00,996.00
+155,code-repair,130,6.00,780.00
+158,code-repair,300,6.00,1800.00

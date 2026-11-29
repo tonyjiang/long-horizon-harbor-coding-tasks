@@ -1,0 +1,25 @@
+invoice,INV-202511-000004
+bill_to,Tessellate
+currency,USD
+period,2025-11
+issued,2025-12-02
+due,2026-01-01
+trials,276
+subtotal,1564.50
+discount_percent,0.00
+discount,0.00
+credit_applied,0.00
+total,1564.50
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,code-repair,"Code repair, 93 trials",1,93,558.00
+2,trials,doc-understanding,"Document understanding, 183 trials",4,183,1006.50
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+11,code-repair,93,6.00,558.00
+29,doc-understanding,34,5.50,187.00
+41,doc-understanding,44,5.50,242.00
+47,doc-understanding,63,5.50,346.50
+57,doc-understanding,42,5.50,231.00

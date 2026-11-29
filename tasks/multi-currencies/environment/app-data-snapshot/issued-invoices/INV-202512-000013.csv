@@ -1,0 +1,23 @@
+invoice,INV-202512-000013
+bill_to,Brightloop
+currency,GBP
+period,2025-12
+issued,2026-01-02
+due,2026-02-01
+trials,61
+subtotal,533.75
+discount_percent,0.00
+discount,0.00
+credit_applied,0.00
+total,533.75
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,swe-long-horizon,"Long-horizon SWE, 61 trials",4,61,533.75
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+93,swe-long-horizon,14,8.75,122.50
+127,swe-long-horizon,15,8.75,131.25
+133,swe-long-horizon,12,8.75,105.00
+156,swe-long-horizon,20,8.75,175.00

@@ -1,0 +1,4 @@
+# Keep captured runs and generated fixtures out of the default code review diff.
+evaluations/** linguist-generated=true
+tasks/*/environment/app-data-snapshot/** linguist-generated=true
+tasks/*/tests/expected/** linguist-generated=true

@@ -1,0 +1,11 @@
+{
+  "url": "https://research-ci.meridianlabs.example/hooks/plentiful",
+  "headers": {
+    "Content-Type": "application/json",
+    "User-Agent": "Plentiful-Webhooks/1.0",
+    "X-Plentiful-Delivery": "310",
+    "X-Plentiful-Event": "evaluation.submitted",
+    "X-Plentiful-Signature": "sha256=c9dd712f7ed056baa3028a90d0e17cfa77da60a1dcdbde4619627a5f4b7ef5fb"
+  },
+  "body": "{\"account_id\":9,\"delivery_id\":310,\"event\":{\"created_at\":\"2026-01-08T15:00:00Z\",\"id\":8432,\"name\":\"evaluation.submitted\",\"payload\":{\"evaluation_id\":183,\"suite\":\"swe-long-horizon\",\"trials\":188}}}"
+}

@@ -1,0 +1,9 @@
+credit_note,date,credit_id,account,kind,currency,amount,expires
+CN-0001,2025-11-03,1,Halcyon AI,prepaid,USD,25000.00,
+CN-0002,2025-11-04,2,Quillfeather,promotional,USD,2000.00,2026-06-30
+CN-0003,2025-12-08,3,Brightloop,promotional,GBP,225.00,2025-12-31
+CN-0004,2026-01-06,4,Pocket Inference,promotional,USD,1000.00,2026-12-31
+CN-0005,2026-01-06,5,Tessellate,promotional,USD,500.00,
+CN-0006,2026-01-22,6,Northwind Robotics,promotional,EUR,150.00,
+CN-0007,2026-02-05,7,Halcyon AI,prepaid,GBP,5000.00,
+CN-0008,2026-02-10,8,Tessellate,promotional,USD,200.00,

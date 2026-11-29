@@ -1,0 +1,13 @@
+key_fp,account_id,issued_on,handed_to,replaces,note
+8e8344f9b5332a20,8,2025-11-10,Dana.Whitfield@halcyon-ai.example,,"new account, opened by hand"
+8b97b994445d8326,9,2025-11-17,dario.costa@meridianlabs.example,,"new account, opened by hand"
+b4ba1e20fe4c0e84,10,2025-12-01,henrik.aas@northwind-robotics.example,,"new account, opened by hand"
+06f92647811a0e5d,2,2025-12-03,,efd4b73e3df37547,rotated by hand
+a24b471e5fd80214,12,2025-12-10,TARIQ.AZIZ@kestreldynamics.example,,"new account, opened by hand"
+423953b27dab53f8,13,2025-12-15,yuki@tessellate.example,,"new account, opened by hand"
+04795e2797a511e1,14,2026-01-05,,,"new account, opened by hand"
+33c6723a260c69b4,7,2026-01-08,,897b699313770e95,rotated by hand
+292b853208c8dbb7,16,2026-01-12,,,"new account, opened by hand"
+9f1be25ea530e638,8,2026-01-15,jun.park+billing@halcyon-ai.example,8e8344f9b5332a20,rotated by hand
+374eb162875c24eb,3,2026-01-20,,5481f0b6fc55b2c4,rotated by hand
+b1d8a06afcebf0b1,2,2026-02-09,,06f92647811a0e5d,rotated by hand

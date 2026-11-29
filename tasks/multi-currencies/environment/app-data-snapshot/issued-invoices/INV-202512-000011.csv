@@ -1,0 +1,28 @@
+invoice,INV-202512-000011
+bill_to,Quillfeather
+currency,USD
+period,2025-12
+issued,2026-01-02
+due,2026-02-01
+trials,472
+subtotal,2270.00
+discount_percent,0.00
+discount,0.00
+credit_applied,34.00
+total,2236.00
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,code-repair,"Code repair, 191 trials",4,191,1146.00
+2,trials,vision-quick,"Vision quick check, 281 trials",3,281,1124.00
+3,credit,,Account credit applied,,,-34.00
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+92,code-repair,26,6.00,156.00
+98,vision-quick,101,4.00,404.00
+106,code-repair,53,6.00,318.00
+112,code-repair,68,6.00,408.00
+125,code-repair,44,6.00,264.00
+139,vision-quick,66,4.00,264.00
+151,vision-quick,114,4.00,456.00

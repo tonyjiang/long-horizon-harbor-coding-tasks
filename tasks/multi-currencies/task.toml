@@ -1,0 +1,31 @@
+version = "1.0"
+
+[task]
+name = "tonyjiang/multi-currencies"
+
+[metadata]
+author_name = "Tony Jiang"
+difficulty = "hard"
+category = "software-engineering"
+tags = ["schema-migration", "one-to-many", "multi-currency", "legacy-codebase", "python", "sqlite", "flask"]
+reward_type = "binary"
+
+[verifier]
+timeout_sec = 1800.0
+
+[agent]
+# The existing suite alone takes about 80 seconds per run, and a careful agent
+# runs it many times.
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 900.0
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com"]
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+
+[environment.env]
+ANTHROPIC_BASE_URL = "https://api.anthropic.com"
+ANTHROPIC_API_BASE = "https://api.anthropic.com"

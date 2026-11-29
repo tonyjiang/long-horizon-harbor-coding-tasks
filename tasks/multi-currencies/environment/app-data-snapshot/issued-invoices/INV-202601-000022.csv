@@ -1,0 +1,24 @@
+invoice,INV-202601-000022
+bill_to,Pocket Inference
+currency,USD
+period,2026-01
+issued,2026-02-02
+due,2026-03-04
+trials,78
+subtotal,312.00
+discount_percent,0.00
+discount,0.00
+credit_applied,312.00
+total,0.00
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,vision-quick,"Vision quick check, 78 trials",4,78,312.00
+2,credit,,Account credit applied,,,-312.00
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+180,vision-quick,26,4.00,104.00
+181,vision-quick,13,4.00,52.00
+243,vision-quick,27,4.00,108.00
+248,vision-quick,12,4.00,48.00

@@ -1,0 +1,40 @@
+invoice,INV-202602-000024
+bill_to,Halcyon AI
+currency,GBP
+period,2026-02
+issued,2026-03-01
+due,2026-03-31
+trials,1448
+subtotal,8149.10
+discount_percent,5.00
+discount,407.45
+credit_applied,5000.00
+total,2741.65
+
+lines
+position,kind,suite,description,evaluations,trials,amount
+1,trials,code-repair,"Code repair, 744 trials",8,744,3236.40
+2,trials,swe-long-horizon,"Long-horizon SWE, 414 trials",7,414,4057.20
+3,trials,vision-quick,"Vision quick check, 290 trials",2,290,855.50
+4,discount,,"Volume discount, 5.00% on GBP 7000.00 or more",,,-407.45
+5,credit,,Account credit applied,,,-5000.00
+
+evaluations
+evaluation,suite,trials,price_per_trial,amount
+251,swe-long-horizon,61,9.80,597.80
+252,vision-quick,157,2.95,463.15
+260,code-repair,75,4.35,326.25
+270,swe-long-horizon,68,9.80,666.40
+273,code-repair,81,4.35,352.35
+275,code-repair,87,4.35,378.45
+278,code-repair,77,4.35,334.95
+284,swe-long-horizon,41,9.80,401.80
+288,code-repair,81,4.35,352.35
+291,swe-long-horizon,55,9.80,539.00
+296,vision-quick,133,2.95,392.35
+301,swe-long-horizon,78,9.80,764.40
+302,code-repair,97,4.35,421.95
+312,code-repair,118,4.35,513.30
+318,swe-long-horizon,58,9.80,568.40
+322,code-repair,128,4.35,556.80
+323,swe-long-horizon,53,9.80,519.40
